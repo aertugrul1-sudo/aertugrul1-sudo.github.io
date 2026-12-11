@@ -446,6 +446,23 @@ h2::before{content:"— ";color:var(--accent)}
 .pt::before{content:none}
 .plate{margin:0 auto clamp(1.75rem,4vw,2.75rem);max-width:26rem}
 .plate svg{display:block;width:100%;height:auto}
+.r-toc{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:clamp(1.5rem,4vw,2.5rem) clamp(1.25rem,3vw,2rem)}
+.r-toc a{display:grid;grid-template-columns:auto 1fr;gap:.7rem .75rem;align-items:baseline;text-decoration:none;font-size:1.22rem;line-height:1.22}
+.r-toc .th{grid-column:1/-1;display:block;aspect-ratio:4/3;background:var(--panel)}
+.r-toc img{display:block;width:100%;height:100%;object-fit:contain}
+.r-toc .no{font-family:var(--ui);font-size:.72rem;letter-spacing:.06em;color:var(--accent)}
+.r-toc a:hover .lb{font-style:italic}
+.photo{margin:0 0 clamp(1.75rem,4vw,2.75rem);max-width:46rem}
+.photo img{display:block;width:100%;height:auto}
+.photo.tall{max-width:25rem}
+.prose h3.sub{margin:2.2em 0 1em;font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.prose h3.sub:first-child{margin-top:0}
+.prose p.verse{padding-left:1.6em;font-style:italic}
+.photo.end{margin-top:clamp(1.25rem,3vw,2rem);margin-bottom:0}
+.photo figcaption{margin-top:.6rem;font-family:var(--ui);font-size:.74rem;line-height:1.45;color:var(--muted)}
+.pt .fm{font-style:normal;font-size:.5em;vertical-align:.75em;margin-left:.08em;color:var(--accent);text-decoration:none}
+.fnote{max-width:38rem;margin:clamp(1.5rem,4vw,2.25rem) 0 0;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.8rem;line-height:1.55;color:var(--muted)}
+.fnote::before{content:"* ";color:var(--accent)}
 .prose{max-width:38rem;font-size:1.2rem;line-height:1.68}
 .prose p{margin:0 0 1.05em;hanging-punctuation:first}
 .prose p.sms{font-family:var(--ui);font-size:.82rem;line-height:1.5;letter-spacing:.02em;padding:.7rem .9rem;background:var(--panel);margin-bottom:.6rem}
@@ -463,7 +480,7 @@ h2::before{content:"— ";color:var(--accent)}
 .blank::before{content:"Bu sayfa bilerek boş bırakılmıştır.";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;font-style:italic;font-size:clamp(1rem,2.4vw,1.3rem);color:var(--muted)}
 .blank p{margin:0;max-width:30rem;font-family:var(--ui);font-size:.82rem;line-height:1.5;color:var(--muted)}
 .blank p::before{content:"* ";color:var(--accent)}
-.blank.plain{min-height:9rem}.blank.plain::before{content:none}
+.blank.bare{min-height:9rem}.blank.bare::before{content:none}
 
 /* refs */
 .refs{margin:0;padding:0;list-style:none;display:grid;gap:.95rem}
@@ -555,11 +572,12 @@ h2::before{content:"— ";color:var(--accent)}
       <li><a href="#kitaplar" data-view="kitaplar"><span class="no">02</span><span class="lb">Kitaplar</span></a></li>
       <li><a href="#yazilar" data-view="yazilar"><span class="no">03</span><span class="lb">Yazılar</span></a></li>
       <li><a href="#sehirler" data-view="sehirler"><span class="no">04</span><span class="lb">Şehirler ve Şeyler</span></a></li>
-      <li><a href="#programlar" data-view="programlar"><span class="no">05</span><span class="lb">Programlar</span></a></li>
-      <li><a href="#yazilanlar" data-view="yazilanlar"><span class="no">06</span><span class="lb">Hakkında yazılanlar</span></a></li>
-      <li><a href="#basin" data-view="basin"><span class="no">07</span><span class="lb">Basın dosyası</span></a></li>
-      <li><a href="#english" data-view="english"><span class="no">08</span><span class="lb">English</span></a></li>
-      <li><a href="#iletisim" data-view="iletisim"><span class="no">09</span><span class="lb">İletişim</span></a></li>
+      <li><a href="#resimli" data-view="resimli"><span class="no">05</span><span class="lb">Resimli Hikâyeler Antolojisi</span></a></li>
+      <li><a href="#programlar" data-view="programlar"><span class="no">06</span><span class="lb">Programlar</span></a></li>
+      <li><a href="#yazilanlar" data-view="yazilanlar"><span class="no">07</span><span class="lb">Hakkında yazılanlar</span></a></li>
+      <li><a href="#basin" data-view="basin"><span class="no">08</span><span class="lb">Basın dosyası</span></a></li>
+      <li><a href="#english" data-view="english"><span class="no">09</span><span class="lb">English</span></a></li>
+      <li><a href="#iletisim" data-view="iletisim"><span class="no">10</span><span class="lb">İletişim</span></a></li>
     </ol>
   </nav>
   <p class="mark"><span style="color:var(--accent)">*</span> Mümkün sayfaların en iyisi.<br>İstanbul, 2026</p>
@@ -1332,9 +1350,385 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
   </article>
 </section>
 
-<section class="view" id="programlar" hidden>
+<section class="view" id="resimli" hidden>
+  <div class="s-index">
     <header class="vh">
       <span class="sec">§&#8202;05</span>
+      <h1>Resimli Hikâyeler Antolojisi</h1>
+      
+    </header>
+    <ol class="r-toc">
+      <li><a href="#r-vahsi"><span class="th"><img src="resimli/k/bir-vahsinin-savunmasi.jpg" width="640" height="427" alt="" loading="lazy"></span><span class="no">I</span><span class="lb">Bir Vahşi’nin Aniden Yön Değiştiren Savunması</span></a></li>
+      <li><a href="#r-bu"><span class="th"><img src="resimli/k/bunun-hikayesi.webp" width="640" height="899" alt="" loading="lazy"></span><span class="no">II</span><span class="lb">Boyutlararasında Kaybolan Bu’nun Hikâyesi</span></a></li>
+      <li><a href="#r-cevahir"><span class="th"><img src="resimli/k/cevahirin-kalbi.jpg" width="640" height="449" alt="" loading="lazy"></span><span class="no">III</span><span class="lb">Cevahir’in Kalbi</span></a></li>
+      <li><a href="#r-katipler"><span class="th"><img src="resimli/k/dunyanin-butun-katipleri.jpg" width="640" height="427" alt="" loading="lazy"></span><span class="no">IV</span><span class="lb">Dünyanın Bütün Kâtipleri</span></a></li>
+      <li><a href="#r-guzel"><span class="th"><img src="resimli/k/guzel-yeni-dunya.jpg" width="640" height="491" alt="" loading="lazy"></span><span class="no">V</span><span class="lb">Güzel Yeni Dünya</span></a></li>
+      <li><a href="#r-kafes"><span class="th"><img src="resimli/k/kafesin-biri.jpg" width="640" height="431" alt="" loading="lazy"></span><span class="no">VI</span><span class="lb">Kafesin Biri Kendine…</span></a></li>
+      <li><a href="#r-kayitlar"><span class="th"><img src="resimli/k/kayitlar-elimizde-olsaydi.jpg" width="640" height="561" alt="" loading="lazy"></span><span class="no">VII</span><span class="lb">Kayıtlar Elimizde Olsaydı</span></a></li>
+      <li><a href="#r-okuyucu"><span class="th"><img src="resimli/k/okuyucu.jpg" width="640" height="411" alt="" loading="lazy"></span><span class="no">VIII</span><span class="lb">Okuyucu</span></a></li>
+      <li><a href="#r-olan"><span class="th"><img src="resimli/k/olan-olmustur.jpg" width="640" height="508" alt="" loading="lazy"></span><span class="no">IX</span><span class="lb">Olan Olmuştur Olacak Olan da</span></a></li>
+      <li><a href="#r-hikayeci"><span class="th"><img src="resimli/k/on-dorduncu-hikayeci.jpg" width="640" height="425" alt="" loading="lazy"></span><span class="no">X</span><span class="lb">On Dördüncü Hikâyecinin Kayıtlara Geçmeyen Notları</span></a></li>
+      <li><a href="#r-perde"><span class="th"><img src="resimli/k/perde.jpg" width="640" height="302" alt="" loading="lazy"></span><span class="no">XI</span><span class="lb">Perde</span></a></li>
+      <li><a href="#r-pygmalion"><span class="th"><img src="resimli/k/pygmalion-kartpostali.jpg" width="640" height="360" alt="" loading="lazy"></span><span class="no">XII</span><span class="lb">Pygmalion Kartpostalı</span></a></li>
+      <li><a href="#r-tuhaf"><span class="th"><img src="resimli/k/tuhaf-olan-onlar.jpg" width="640" height="640" alt="" loading="lazy"></span><span class="no">XIII</span><span class="lb">Tuhaf Olan Onlar</span></a></li>
+      <li><a href="#r-uskudar"><span class="th"><img src="resimli/k/uskudarda-siradan-bir-ogleden-sonra.jpg" width="640" height="843" alt="" loading="lazy"></span><span class="no">XIV</span><span class="lb">Üsküdar’da Sıradan Bir Öğleden Sonra</span></a></li>
+    </ol>
+  </div>
+  <article class="piece" id="r-vahsi" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · I</a>
+      <h2 class="pt">Bir Vahşi’nin Aniden Yön Değiştiren Savunması<span class="fm">*</span></h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/bir-vahsinin-savunmasi.jpg" width="1322" height="883" alt="Siyah beyaz fotoğraf: başı sargılı, gözlüklü yaşlı bir adam koltukta oturuyor, elinde beyaz bir güvercin tutuyor; önündeki kafesin üstünde üç beyaz güvercin, arkada kuş kafesleri ve bir kilim var.">
+      <figcaption>Henri Cartier-Bresson, <i>Henri Matisse, “Le Rêve” villasındaki evinde</i>, Vence, Şubat 1944. © Fondation Henri Cartier-Bresson / Magnum Photos</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Af talep ediyorum, ne olduysa Akdeniz’le karşılaştıktan sonra oldu. Uçsuz bucaksız uzanan o parıltılı ve sakin suyun cazibesine kapılmayabilirdim. Direnebilirdim. Eserlerim yüce akademinizin gösterişli duvarlarında salınırken ben de hâlimden memnun, etrafımı saran işveli kadınlara ahkâm keserdim. Eserlerimin sahtekârca birbirini tekrar etmeleri umurumda bile olmazdı. Terbiye edilmiş bir dâhi olarak kararında serseriliklerle mazur görülen aşırılıklarımın ardından nihayet ölüm döşeğinde kendi kendimi “yokluk senden hep uzak oldu, mutlulukla kırışmış, günahla semirmiş şu bedeni uysallıkla terk et şimdi ruhum” diyerek teselli ederdim. Renklerin saf ve kışkırtıcı hâliyle tanışmayan, yeryüzünün ruhuyla bir kere bile kucaklaşmayan evcil bir ruh, neyi kaybettiğini bilmiyorsa mutlu sayılır mı? Size göre öyle. Peki.</p>
+      <p>Huzurlarınızda tövbe ediyorum, kahrolasıca Akdeniz’i görmeseydim; kıyılarından içeriye doğru gittikçe büyüyen, derinleşen, parlaklığı artan o coşkulu, büyüleyici renk cümbüşüne maruz kalmasaydım sizin sevginizi hak edebilirdim farkındayım. Efendiler bir saldırıya uğradım. İğfal edildim. Turuncunun, sarının, yeşilin, dingin mavinin ve arsız kırmızının büyüsüne kapıldım. Toprak ilk defa o gün asıl rengini gösterdi bana. Ve gökyüzü ve arasındakiler… Bir “vahşi”ye gösterdikleri yüzlerini -evet renklerin yüzleri vardır- görmeseydim, şimdi burada olmazdım. Beni hapsetmekte haklısınız. Buna dostum Bresson’u alet etmeseydiniz elbette daha az kırgın olurdum. Bu fotoğrafın içinden, bu sonsuz, renksiz şimdi’den; zebanilerden, bu kozmik yorgunluktan affımı talep ediyorum. Donmuş zamandan, sonsuza kadar yaptıklarımın silinip durmasından beyaz güvercinlerden azat edilmek istiyorum. Lütfen.</p>
+      <p>Beraat istiyorum, zira dayanmakta zorlanıyorum, ardımdaki şu kilim, asıl rengini fısıldıyor hiç durmadan kulaklarıma duymuyorsunuz, kafesler renkten renge giriyor görmüyorsunuz, elimde tuttuğum güvercinler, sıktıkça asıl renklerini kusuyorlar üstüme; yavrularını besleyen anneler gibi farkında değilsiniz. Renkler içimde dans ediyor, gözlerimin önünde, yüreğimde… Beni değil kendinizi hapsettiniz, sizden sizlerin iyiliği için, sizi kurtarmak için özgürlüğümü istiyorum. Ya da…</p>
+      <p>Ya da az sonra ışıltısına engel olduğunuzu sandığınız güneşle buluşacağım. Kanatlarımı yakmak pahasına ileriye doğru uzanacağım. İleriye, şu sehpanın üzerine dokunacağım. Doğrulacağım ve zaman da benimle doğrulacak, sonsuz cezanız, otoriteniz, klişeleriniz darmadağın olacak, saf renklerden yonttuğum kalemim ve güvercinler kanat çırpacak, kafeslerinizin kapıları birbirine çarpacak, siyah beyaz dünyanız üzerinize kapanacak, kilimler havalanacak, bir daha eskisi gibi olamayacaksınız. Hazırlansanız iyi olur, pervasızca geliyorum. Benim için inşa ettiğiniz cehennemden yeni renkler devşirerek…</p>
+    </div>
+    <p class="fnote">1905 yılında Paris’teki bir serginin ardından eleştirmen Louis Vauxcelles, Henri Matisse ve arkadaşlarını, “pervasız renk seçimleri nedeniyle Fauves (Vahşiler)” olarak niteledi. Matisse ve arkadaşları bu tanımı kabul ederek kendilerine “Fovist” demeye başladılar.</p>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><span></span><a class="nx" href="#r-bu"><span>Sonraki</span>Boyutlararasında Kaybolan Bu’nun Hikâyesi</a></nav>
+  </article>
+  <article class="piece" id="r-bu" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · II</a>
+      <h2 class="pt">Boyutlararasında Kaybolan Bu’nun Hikâyesi</h2>
+    </header>
+    <div class="prose">
+      <p>Dün bu saatlerde, dev gibi bir burnu olan ürkütücü bir adam, İstiklal Caddesi’ni meydandan Tünel’e kadar boydan boya kat etti. Önüne geleni durdurup elindeki resmi göstererek. Adamın, dev burnunu caddenin başından sonuna götürmesi neredeyse üç saatini aldı. Çünkü önüne geleni durdurup elindeki resmi gösteriyor ve soruyordu. Terliyordu. Dev burnundan soluyarak en yakındaki insana yaklaşıp yüksek sesle, bazen merak, bazen telaş bazen öfkeyle şöyle söylüyordu: “Bu?”</p>
+      <p>Bütün takım elbiselerini Beymen’den alan, yirmi yıldır İstanbul’da kendi hukuk bürosunu açmak için çalışan avukat, eli resimli dev burunlu adamın boynunda mavi mürekkeple yapılmış bir dövme olduğunu fark etti. Fakat bu bilgiyle yapacak bir şeyi yoktu, adamın dev burnundan ve sesindeki gizli homurdanmadan ürküp panikle yolunu değiştirdi.</p>
+      <p>Kasımpaşa’dan kız arkadaşıyla buluşmak için caddeye gelen deri montlu dar kotlu delikanlı, yampiri yürüyüşünü hiç bozmadan “ne ayaksın la sen?” deyip gülerek yoluna devam etti.</p>
+      <p>On yıl boyunca Karanfil Sokak’ta çalıp söyledikten sonra bir arkadaşının daveti üzerine İstanbul’a gelen sokak müzisyeni, yanına yaklaşan dev ayakkabıları gördü. Başını kaldırınca adamın gözleriyle karşılaştı. Elindeki tokmakla santura öyle hızlı vurdu ki, dev burunlu, dev paltolu dev ayakkabılı adam ne diyeceğini şaşırdı, şöyle diyebildi:</p>
+      <p>“Bu?”</p>
+      <p>Santurlu, sadece kafasını iki yana sallayabildi. Hayır anlamında.</p>
+      <p>Tinerciye, elindeki şemsiyeleri satmak için yağmur yağmasını bekleyen seyyar satıcıya, Cihangirli Makbule Teyze’ye, Adanalı Merve’ye, yazar Güray Süngü’ye, tezgâhtar Buse’ye, 4225 numaralı askerî öğrenciye, polis Hızır Selamsız’a, ithalat ihracat işleriyle uğraşan Mahmut Bey’e, bir ajansta üç yıldır grafiker olarak çalışan Selman’a, üç yıldır lise birden ikiye geçmenin yollarını arayan Berke’ye…</p>
+      <p>Dün bu saatlerde dev gibi burnunu nereye koyacağını şaşırmış dev paltolu adam elindeki resmi neredeyse elli kişiye gösterdi. Kimseden doğru dürüst cevap alamadı. Tünel’e ulaştığında artık sabrı kalmamıştı. Çaresizce müşteri bekleyen bir taksinin yanına, kaldırıma oturdu. Taksiciye baktı, ııh sormadı. Sadece resmi gösterdi. Taksici o sırada bagajındaki levyeye ne kadar sürede uzanabileceğini hesaplıyordu. Dev ayaklı, dev paltolu adam, elinde resim, ağlamaya başladı. Dev burnu, sırılsıklam olmuştu.</p>
+      <p>Başka bir boyutta ve başka bir zaman diliminde bir şamanın etrafı kabilenin ileri gelenleri tarafından sarılmıştı. Onu coşkuyla tebrik ediyorlardı. Tam bir yıldır kabileye musallat olan kaplanı, tam olarak ne yaptığını da bilmeden yok etmişti. Kaplan o kadar korkunç ve amansızdı ki onu görenler sadece tek bir şey söyleyebiliyorlardı: Bu. Çünkü kaplan, kurbanlarının ikinci kelimeyi söylemesine fırsat bırakmadan onların işini bitiriyordu. Kaplanın adı bu yüzden Bu’ydu. Şaman, evvelsi gün ormanda dolaşırken, -bir yıldır ormanda korkuyla dolaşıyorlardı- gökten önüne bir kâğıt düşmüştü. Bu mucizevi şeyin ne olduğunu anlamak için uzun süre inceledi Şaman. Sonunda kaplanı yok etmek için gönderilmiş bir silah olduğuna karar verdi. Aslında karar filan vermedi. Kabileye öyle anlattı. Doğrusu kâğıdı bulduğu sırada kaplan onun kokusunu almış ve birden ortaya çıkmıştı. Çıldırmış gibiydi. Şamanın üzerine saldırdı. Şaman kendini korumak için elini ve doğal olarak elindeki kâğıdı havaya kaldırdı. Kâğıdın üzerindeki mühür, üzerine atlayan kaplanın tam şah damarının üzerine geldi ve puf! Kaplan ortadan kayboldu.</p>
+      <p>Başka bir boyutta gerçek bir tılsım ustası, ertesi gün öğrencilerine göstermek için hazırladığı boyut ve şekil değiştirme tılsımını arıyordu. Geceden hazırladığı tılsım, sabah erken saatlerde birden ortadan kaybolmuştu. Bulamayınca öğrencilerine kendi bilinçleri olan tılsımlardan söz etmeye karar verdi. Yüzlerce yıl önce insanların icat edip sıkıldığı yapay zekâlara benzerler diye örnek verecekti.</p>
+      <p>Bu, ağlamaktan sıkılınca Dolapdere’ye doğru yürümeye başladı. Devasa burnu ve ürkütücü paltosuyla şimdiden en az yüz kişi onun fotoğrafını paylaşmış bir sosyal medya fenomeni olmuştu. Boynundaki mührün ya da dövmenin silinmesine, ormanına dönmesine daha nerden baksan yüz elli yıl vardı. Yüz elli yıl boyunca elindeki resmi İstanbullulara gösterip şöyle diyecekti: Bu?</p>
+      <p>Elindeki resim tahmin edeceğiniz gibi kendi resmiydi. Mizah duygusunu sonradan edinmiş her yapay zekâ gibi şakanın dozunu asla bilemeyen bilinç sahibi tılsım, Bu’nun eline kendi resmini ve boynundaki mührün resmini vesikalık gibi vermişti. Resim şuydu:</p>
+    </div>
+    <figure class="photo end tall">
+      <img src="resimli/bunun-hikayesi.webp" width="1100" height="1546" alt="Eski, kahverengi bir kâğıdın üstüne boyanmış, uzanmış bir kaplan; kâğıdın üst yarısında büyük, lacivert, yuvarlak bir damga ve el yazısı satırlar var.">
+      <figcaption>Anonim, eski bir Jaipur damga kâğıdı (“Jeypoor Government”) üzerine kaplan resmi, Hindistan, tarihsiz.</figcaption>
+    </figure>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-vahsi"><span>Önceki</span>Bir Vahşi’nin Aniden Yön Değiştiren Savunması</a><a class="nx" href="#r-cevahir"><span>Sonraki</span>Cevahir’in Kalbi</a></nav>
+  </article>
+  <article class="piece" id="r-cevahir" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · III</a>
+      <h2 class="pt">Cevahir’in Kalbi</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/cevahirin-kalbi.jpg" width="1280" height="898" alt="Siyah beyaz fotoğraf: taş bir duvarın önünde, koyu takım elbiseli ve fötr şapkalı iki adam yan yana oturuyor; iki yanlarında üç ayaklı sehpalar üstünde sandık biçimli fotoğraf makineleri duruyor.">
+      <figcaption>Fotoğrafçısı ve tarihi belirlenemedi.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Birbirine kavuşmak üzere salıverilmiş iki deniz gibi sokağın iki ayrı ucundan yanıma doğru yürüdüler. Doğdukları günden bu yana dargınmışçasına, dargın yaşamak için doğmuşçasına kusursuz bir ahenkle... Gözleri birbirleriyle kesişmeden, adımları bir kez bile uyuşmadan... Tüm bunlara rağmen büyüleyici bir şekilde, bir kâğıdın iki yüzüne mıknatısla tutturulmuş ataçlar gibi hizalarını katiyen bozmadan… Yürüdüler.</p>
+      <p>Yaşlarını bilen yoktu. Neden dargın olduklarını da. Onları barıştırmak için kimler araya girmemişti ki bugüne kadar; milletvekilleri, belediye başkanları, hâkimler, sıkıyönetim valileri… Hükümetler değişmiş, yöneticiler tayin olmuş, partiler kurulmuş, partiler yıkılmış, ama iki dargın kardeş inatlarından vazgeçmemişlerdi.</p>
+      <p>Cevahir abiyle kardeşi Muhtar’ın sır dolu suskunluğunun hikâyesi, kurallarını yalnızca kendilerinin bildiği bitmek bilmez bir satranç maçını andırıyordu.</p>
+      <p>Züccaciyeci Burhan’a bakarsan bu, olsa olsa kırık bir aşk hikâyesiydi. İki kardeş aynı kadına âşık olmuşlar fakat dünyalar güzeli Leyla, başkasına yâr olmuştu. Kadının adını nereden mi biliyordu? İki kardeşi birbirine düşürecek kadar çetin bir güzelin adı, Leyla’dan başka ne olacaktı ya?</p>
+      <p>Manifaturacı Ayhan, kardeşlerin, Kore gazisi olduklarını, savaş sırasında yaptıkları vahim bir hata yüzünden bir bölük askerin şehit olduğunu, o gün bugündür utançtan birbirlerinin yüzüne bile bakamadıklarını söylüyordu.</p>
+      <p>Terzi Kamuran Abla, Cevahir abiyle Muhtar’ın kendini bildi bileli aynı yaşta olduğuna yeminler ediyor, yarı şaka yarı ciddi; “Yecüc’le Mecüc bunlar olmasın ayol!” diye gergin kahkahalar atıyordu.</p>
+      <p>Kaymakam Bey, babaları ölüm döşeğindeyken miras için kavga ettiklerini, esasen Allah dostlarından olan Celalettin Bey’in bu ikisinin derdinden öldüğünü, aldıkları ah yüzünden iki yakalarının bir araya gelmediğini... söyleyip bir süre durakladıktan sonra, “Celalettin Bey, evlatlarına değil kendisine ah etmiş mirim, bir babanın iki yakası, canından aziz bildiği oğulları değil de nedir?” diye ekliyordu.</p>
+      <p>Muhtar ve Cevahir, o gün meydana toplanan kasabalıların önünden tek kelime etmeden, kimseye selam vermeden geçtiler. Haklarında anlatılan bütün hikâyeler, yanı başlarında onlarlaydı. İki kişi değil iki ordu yürüyor gibi yankılanıyordu caddenin taş kaldırımları. Mit ve gerçek, hayal ile hakikat her adımlarında biraz daha birbirine karışıyordu. Önlerinde geçit töreni yapan hikâyeler karşısında kasabalıların zihinlerinden tek bir soruyu geçiriyorlardı “Bu bayram barışacaklar mı acaba?”</p>
+      <p>Hünerimi göstermenin tam sırasıydı. Bu büyük hikâyeye dahil olmak benim kaderimde vardı. Öyle hissediyordum. Oturdular. Her yıl olduğu gibi birbirlerine bakmadan biri ötekine hafifçe yan dönmüş hâlde, konuşmadan. Fotoğraflarını bin bir soytarılık yaparak çektim. Onları konuşturmaya çalıştım ama nafile. Neyime güvenmiştim ki zaten?</p>
+      <p>Tam vazgeçmiştim ki birden Cevahir, kardeşine döndü. Yıllardır dilinde büyüttüğü, içinde şişirdiği, bugün için sakladığı o cümleyi söyledi:</p>
+      <p>“Bir fotoğrafa sığdık da birbirimizin kalplerine sığamadık Muhtar…”</p>
+      <p>Muhtar, bir an bile duraksamadı, hızla cevap verdi:</p>
+      <p>“Allah’ın bile sığdığı şu mümin kalbine öz kardeşini sığdıramadın Cevahir…”</p>
+      <p>Sanki defalarca prova edilmiş –belki de her sene tam burada- bir oyunu sahneliyor gibiydiler. İkisi de aynı anda ayağa kalktı. İnsanların şaşkın bakışları altında kucaklaştılar. Kimseyle konuşmadan aynı yöne doğru uzaklaştılar. Birbirine kavuşmuş iki denizdiler şimdi.</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-bu"><span>Önceki</span>Boyutlararasında Kaybolan Bu’nun Hikâyesi</a><a class="nx" href="#r-katipler"><span>Sonraki</span>Dünyanın Bütün Kâtipleri</a></nav>
+  </article>
+  <article class="piece" id="r-katipler" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · IV</a>
+      <h2 class="pt">Dünyanın Bütün Kâtipleri</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/dunyanin-butun-katipleri.jpg" width="1600" height="1067" alt="Siyah beyaz fotoğraf: eski bir duvarın dibinde alçak taburelere oturmuş üç adam konuşuyor; sağda semaverli bir çay ocağı ve elinde askılı tepsiyle bekleyen bir çırak var.">
+      <figcaption>Ara Güler, <i>Beyoğlu’nda bir çay ocağının yanında konuşanlar</i>, İstanbul, 1958. © Ara Güler Müzesi</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Sonra ben de ona dedim ki, dünyanın bütün kâtipleri kardeştir, birleşmelidir. Tam şu anda Paris’te bir kâtip, pekâlâ mesaisini bitirip çıkışta kart basıp henüz taksidini ödemediği üçüncü sınıf arabasına doğru bezgin bakışlarla yürüyor olabilir. Kardeşimizdir. Hong Kong’da bir başkası, müdürü sırf o sabah tersinden kalktı diye “daha sıkı çalışması gerektiğini” söyleyen on beş dakikalık azar seansını sineye çekmekle meşguldür. Kardeşimizdir. Londra’da bir başkası, hesapladığı vakitte emekli olabilmek ya da oğlunun üniversite taksidini ödeyebilmek için öğle yemeğinden vazgeçmiş, evden getirdiği yemeği genç memurların alaycı bakışlarından mahcup olarak yiyordur. Kardeşimizdir.</p>
+      <p>“Oğlum çay getirsene bize!”</p>
+      <p>“Getiriyorum Selim Abi!”</p>
+      <p>“Getiriyormuş… ulan dibindeyiz, getirsen görürüz herhalde! Acele et!”</p>
+      <p>Ne diyordum, ben kâtip efendinin bankosuna yaslanmışım, o da gittikçe artan bir dikkatle beni dinliyor. Aynı dertleri taşıdığımızın, aynı dünyada yaşadığımızın, ana dilimiz ne olursa olsun bize öğretilen bizi birleştiren bir başka dile tabi olduğumuzun ne demek olduğunu öğreniyor. Kâtip milleti yavaş öğrenir ama bir kere öğrendi mi, karar verdi mi kimse onları caydıramaz. Dünyanın bütün cihangirleri, diktatörleri, oturduğu yerden dünyanın öteki ucunda savaş çıkaran medya patronları, şirket yöneticileri bir araya gelse bir kâtip “Nuh” diyorsa ona “peygamber” dedirtemez. Anlıyordu, Eminönü’nde bir kâtip Hong Kong’u ona anlatırken babasının hikâyesini anlatıyormuşum gibi dikkatle dinliyordu.</p>
+      <p>“Hele şükür, hele şükür getirdin beyzadem.”</p>
+      <p>“Tavşan kanı abi!”</p>
+      <p>“Ya ya öyledir, bilirim”</p>
+      <p>Çay kâtibin mazotudur. Bununla çalışırız di mi Süleyman abi? Sizi tanıştırmadık kusura bakma! Süleyman abi de Beşiktaş Tapu Kadastro’dan emekli. Bu işte birlikteyiz. Karadeniz uşağıdır ha dikkat et.</p>
+      <p>Neyse sonra dedim ki ben de senin gibiydim, birkaç yıl önce bir kitap okudum evet bir kitap okudum ve hayatım değişti. Wall Street’te Bartleby isimli bir kardeşimizden bahsediyordu kitap. Okuyacağına söz verirsen hediye ederim. İşini her kâtip gibi kusursuz yapan bir kardeşimizin “yapmamayı tercih ederim” demesiyle başlıyor her şey. Sıradan insanlar için bir özgür irade manifestosu sayılıyor ama anlamıyorlar. İçinde yalnızca biz kâtiplerin anlayacağı sırlar var. Wall Street’ten dünyaya doğru yapılmış bir birleşme çağrısının bildirisi. Elimdeki çevirinin eksik olduğunu daha son sayfaya gelmeden sezmiştim, sırf bu yüzden İngilizce öğrendim, kitabı orijinal dilinden okudum. Galiba Melville’in –kitabın yazarı- yaptığı çağrıyı hiç kimse anlamadı, kimse anlamayınca da “Kâtipler Çağı” başlayamadı. Şimdi geç de olsa örgütlenmeye başlıyoruz. Melville daha doğrusu Bartleby yalnızdı oysa biz daha şimdiden üç kişiyiz, seninle dört olacağız dedim. Renk vermedi. Zaten iyi bir kâtip asla renk vermez.</p>
+      <p>Sonra ben de ona dedim ki; aslında şimdiden on iki kişiyiz. Her kâtip üç kişidir. Düşünsene kardeşim bugün ölsen senin cennete mi cehenneme mi gideceğine kim karar verecek? Hâşâ Allah karar verecek elbette yanlış anlama biz dinsiz anarşistler değiliz. Ama Allah neye bakacak, kayıtlara, o kayıtları kim tutuyor? Kiramen Kâtibin. Kâtip melekler. Anladın mı kâtipliğin önemini! Anladın mı kaç kişi olduğumuzu ha?</p>
+      <p>Ya Süleyman abi, kiramen kâtibin deyince gözleri fal taşı gibi açıldı. Kiminle meslektaş olduğundan haberi yok daha. Mesleğinin kutsallığından haberi yok. Ama sabredeceğiz, kardeşlerimizi bilinçlendireceğiz. Şimdi Mircea Eliade diye bir adam duydum, bütün dinlerdeki ortak sembollerden bahsediyor, ondan diğer dinlerdeki kutsal kâtipleri de öğrenebilirsem, evrenselleşmemiz işten bile değil.</p>
+      <p>Çaktırmayın bizim eski müdür yukarıdan buraya bakıyor. Başka şeyler konuşuyormuşuz gibi yapın. Şu kâtibi yanımıza çektik miydi, kâtipler birliğinin ilk operasyonunu yapacağız. Müdür, birazdan odacıyı gönderir yanımıza, iyisi mi dağılalım. Yarın aynı yerde aynı saatte buluşuyoruz tamam mı?</p>
+      <p>Sloganımız hazır: Yapmamayı tercih ederim.</p>
+      <p>Süleyman abi, acaba diyorum, “dünyanın bütün kâtipleri birleşin” gibi bir şey mi yapsak? Sanki daha orijinal ha!</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-cevahir"><span>Önceki</span>Cevahir’in Kalbi</a><a class="nx" href="#r-guzel"><span>Sonraki</span>Güzel Yeni Dünya</a></nav>
+  </article>
+  <article class="piece" id="r-guzel" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · V</a>
+      <h2 class="pt">Güzel Yeni Dünya</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/guzel-yeni-dunya.jpg" width="1024" height="785" alt="Yağlıboya resim: kızıl tonlarda bir kasaba; solda siyah giysili, şapkalı bir genç öne doğru eğiliyor, sağda açık renk paltolu ve şapkalı iki kadın yürüyor, biri omzunun üstünden bakıyor.">
+      <figcaption>Bruno Schulz, <i>Spotkanie. Żydowski młodzieniec i dwie kobiety w zaułku miejskim</i> (Karşılaşma: Bir kasaba sokağında Yahudi genç ve iki kadın), 1920, yağlıboya. Muzeum Literatury im. Adama Mickiewicza, Varşova.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Neredeler?</p>
+      <p>İnsanlar nereye gitti? Önce sağa sonra sola sonra tekrar sağa baktım. Yok kimse yok. Kiliseye koştum. Çanları çalmak için. Bir tehlike varsa insanları haberdar etmek… Hayır itiraf etmek gerekirse insanları görmek için. Etrafımda toplansınlar, bana soru sorsunlar, “Peder yardım edin, ne yapacağız?” desinler. Şehri ele geçiren akşam kızıllığını birlikte yenelim. Önce Zalipie’yi ardından tüm Krakov’u kurtaralım. El ele verelim, insanlığın karanlıkla olan savaşında bugüne kadar kazandığı zaferlerin yanına bir yenisini ekl… Hayır itiraf etmek gerekirse korkuyordum. Yalnız başına tuvalete gidemeyen küçük bir çocuk gibi korkuyor ve ne olursa olsun, kim olursa olsun yanımda insanlar olsun istiyordum. Kilise duvarları beyaz rengini muhafaza etse de içi ıssızdı, bahçesi de öyle. Sağa baktım sola da… Sonra tekrar sağa. Yok kimse yok. Yola çıkıp avazım çıktığı kadar bağırdım:</p>
+      <p>“Neredesiniz? Neden inandınız? Neden?”</p>
+      <p>Cevap yok. Sesim eko bile yapmadı. Kızıllık sesimi bir kara delik gibi yutuyordu. Yankıya dahi izin vermeyen bu ürkütücü, dehşet verici havayı delip geçmek için ufka doğru… Hayır itiraf etmek gerekirse, korkup şehrin içine doğru. İçine daha içine. Unutulmuş bir bebek sesi duyarım, hasta yatağında terk edilmiş bir ihtiyar, son nefesini vermek üzere olan bir kedicik, kanatları kırılmış bir serçe… Ne olursa. Kendimden başka bir canlıya ihtiyacım vardı. Şehrin evleri, dükkânları, devlet daireleri, ne varsa tek tek dolaştım.</p>
+      <p>Yok cevap yok. Bir sabah, itiraf etmek gerekirse bu sabah Krakov şehrinde yaşayan herkes yüreğinde o ürpertici uyarıyla uyandı. Uyarı mı dedim? Hayır itiraf etmek gerekirse tehdit! Kaynağı belli olmayan, tanrısal mı şeytani mi olduğu belli olmayan bir ültimatom!</p>
+      <p>“Şehri terk edin! Burası artık benim!”</p>
+      <p>İlk uyanan altı aylık bir bebekti. Avazı çıktığı kadar bağırmaya, ağlamaya başladı. Annesi ter içinde uyandı. Sesin dehşetine bebeğinin korkusu eklenince beklemeden eşyalarını toplamaya başladı. Gökyüzü şehri terk eden kuşların kanatlarıyla kapanmıştı. Bebek ve annesinden sonra yan evdeki kilisenin müdavimi yaşlı kadın uykusundan uyandı. Tereddüt bile etmeden üzerini giyinip… Şehrin en belalı adamı, herkesin yaka silktiği defalarca cinayet işlemiş onlarca kadını dağa kaçırmış bu azametli kötü, ilk defa korkunun ne olduğunu anladı. Yüreği ağzında dağa doğru koştu. Kimse konuşmuyordu, ya ağlıyor ya hızlı hızlı hızlı soluyor ya da kendi kendine mırıldanıyordu: “Gidiyoruz gidiyoruz gidiyoruz”</p>
+      <p>Hepsi böyle gittiler. Kimse kalmadı. Şehrin öteki ucuna geldiğimde bunun tanrının işi olmadığına ikna olmuştum, olsa olsa cehennem kaçkını zebanilerin, şeytani yaratıkların, cinlerin… Ne önemi var ki, herkes gitmişti! Merdivenleri çıkarken oturup cezamı beklemeye karar vermiştim. Ne olacaksa olsundu. Başıma gökten yıldırımlar mı düşecek? Yerin yedi kat altına mı çekileceğim, zebanilerin kölesi mi olacağım, iç organlarım dışarı mı fırlayacak? Son basamağı da çıkacak ve başıma gelecekleri cesurca göğüsleyecektim. Omuzlarımda bütün insanlığın yüküyle… Hayır! İtiraf etmek gerekirse yorulmuştum, bir adım daha atacak mecalim kalmamıştı.</p>
+      <p>Çıktım, fakat o da ne! İki kadın. Benim gibi sesten korkmayan iki kadın. Kol kola girmişler sanki nehir kenarında bir akşam gezintisine çıkmışlar gibi sakince yürüyorlardı. Tanımaya çalıştım, hayır kilise cemaatinden değiller. Hayır, Zalipie’den değiller, hayır Krakov’dan değiller. Olacaklardan habersizler turistler mi? Krakov’a arkadaşlarını görmeye gelen masum iki genç kız? Daha küçük bir kızken şehirden ayrılmış fakat yıllar yıllar sonra Krakov’u tekrar görmek için can atan şanssız bir çift kadın. Hayatının baharında hayatının aşkından hayatının kazığını yemiş acısını unutmak için dünyayı gezmeye karar vermiş zengin biraz şımarık kalbi yaralı bir genç kadın ve hizmetçisi? Onları uyarmalıydım. Yanlarına yaklaştım. Onları korumak bu şehrin tek cesur adamının elbette görevi… Hayır, itiraf etmek gerekirse kendimi çok çok fazla üşümüş bir civciv gibi hissediyordum. Onların cahil cesaretlerinden bir pay kapmak istiyordum. Onlara hiçbir şey söylemeyecektim. Yanlarına yaklaştım. Güzel olan, soylu görünen beni göstererek yanındakine şöyle fısıldadı:</p>
+      <p>“Şehir artık bizim, işte bu da seçtiğin hizmetkâr! Her zamanki aptal keşişlerden birini seçmek zorunda mıydın?”</p>
+      <p>Korktum, kaçmalıyım! Bütün şehri boşaltan ve şimdi eserlerini seyretmeye gelen insan suretinde bu iki şeytandan kaçmalıyım. Kaçmam gerektiğini her zerremde hissediyor… Hayır itiraf etmek gerekirse, onlara hizmet etmek istiyordum.</p>
+      <p>Neredeler?</p>
+      <p>İnsanlar nereye gitti? Efendilerim eğlenmek istiyor! Güzel yeni dünyamızda eğleneceğiz.</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-katipler"><span>Önceki</span>Dünyanın Bütün Kâtipleri</a><a class="nx" href="#r-kafes"><span>Sonraki</span>Kafesin Biri Kendine…</a></nav>
+  </article>
+  <article class="piece" id="r-kafes" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · VI</a>
+      <h2 class="pt">Kafesin Biri Kendine…</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/kafesin-biri.jpg" width="900" height="606" alt="Renkli fotoğraf: kerpiç bir duvara asılı hasır ve tel kuş kafesleri; solda bir kapının önünde konuşan iki adam, sağda kafeslerin altında yere çömelmiş, sarıklı, ak sakallı yaşlı bir adam.">
+      <figcaption>Steve McCurry, <i>Kuş satıcısı</i>, Kabil, Afganistan, 2002. © Steve McCurry / Magnum Photos</figcaption>
+    </figure>
+    <div class="prose">
+      <p><strong>Dündü ya da önceki gün emin değil, anası ölmüş.</strong> Allah taksiratını affetsin. Çocukcağız daha nasıl üzüleceğini bilmiyor. Nasıl üzüleceğini bilmediğinden annesinin ölümünün onun için sarsıcı olmadığını, kederlenmediğini sanıyor, acıdım. Bu hâliyle ölmüş anasından daha acınacak hâlde çünkü. Yanına yaklaştım. “Bayım” dedim, duymadı ya da duymazdan geldi: “Sir hey sir! Where are you from?” Soluk benzine, buz rengi gözlerine yakışmayan ama yüzünü az da olsa ısıtan bir gülümseme belirdi dudaklarında:</p>
+      <p>“I’m from Germany!”</p>
+      <p>Sohbeti ilerletecek kadar İngilizce bilmiyordum. Garip, onları uzaktan izlerken gülmeyi, eğlenmeyi hatta yaşamayı bile bilmiyorlar gibi geliyor. Bizden farkları yok biliyorum sadece garip takıntıları var; zamana karşı mücadele ediyorlar oysa zaman Allah’tır. <strong>Hep didiniyorlar, hep didiniyorlar bu yüzden hep yeniliyorlar.</strong> Doğanın, hayvanların hatta bitkilerin, nesnelerin sahibi olduklarını sanıyorlar. En garibi de duygularından korkuyorlar. Hislerin onları zayıf göstereceğini sanıyor olmalılar. Bilseler akıl yürümeni sağlar kalp sıçratır, akıl tarif eder his kuşatır. Akıl bakar tartar yanılır, kalp bakar bakmaz görür ve yanılmaz.</p>
+      <p>Gülümsediğini görünce elimi omzuna attım, içinden geldiği gibi davranmasını, anasına ağlamasını, rahatlamasını söyledim. Anlamadı. Arapça bilmiyordu. Nasıl anlatmalıydım? Kafeslerin önüne davet ettim. Kafeslere bakmasını sağlamaya çalıştım. Onu kandırmak, parasını almak istediğimi düşündü. Batılıların paraları çok kıymetlidir; acaba onlardan gülerek umursamadan aldığımız parayı aynı umursamazlıkla harcadığımızı; onları kandırırken de paralarını saçarken de yeterince eğlenceli bile saymadığımız bir oyunu oynadığımızı biliyorlar mı? Sanmam. Bir süre sonra fotoğraf makinesini gösterip maymun gibi davranmaya başladı. Ne? Ne istiyor olabilir? Fotoğraf çekmek mi? Bunlar böyledir. Yaşlı sakallı bir Doğulu görünce fotoğrafını çekmeye bayılırlar. En çok yaşlıları ve çocukları seviyorlar.</p>
+      <p>Geçip kafeslerimin altına oturdum. Bu durumdan hoşnut olmadığımı belli etmeye çalıştım. Anladı mı? Sanmam. Tam makinenin düğmesine basarken Hacı Ağa’yla oğlu Mahmut kapıda belirdiler. Hacı Ağa yine oğlunu azarlıyordu. Mahmut, yıllardır bir kıza âşık. Leyla. Vefasız Leyla! Mahmut’un yüzüne bile bakmıyor. Mahmut, ne yapsa ne etse kızın dikkatini bile çekemiyor. Halı alıp sattıkları dükkânda müşterilerle ilgilenirken yüreğinde güvercin gibi sakladığı sevdası ne zaman uyansa panter gibi ayağa fırlayıp çöle doğru koşuyor, koşuyor, koşuyor. Mahmut’a göre Leyla’nın saçları Mahmut’un bahtından bile daha siyahmış. Mahmut’a göre Leyla aklına düşünce kendisini çöle atmasa delirirmiş. Delilik şimdi olduğundan başka bir şeymiş gibi.</p>
+      <p>Batılı çocuk adam, fotoğrafını çekti. Hacı Ağa yanımızdan geçerken bana dik dik baktı. Arkasını dönünce Mahmut’a göz kırptım, karşılık verdi. İşime döndüm. Anasının ölümüne üzülemeyen şu çocuğu yeniden kafeslere yaklaştırmalıydım. Cebinden çıkardığı paraları… Elimin tersiyle ittim. Hiç anlamıyor! Kolundan tuttum, çektim. Kuşlara bak, kuşlara bak, kuşlara bak! Anlamıyor. Kafesin birini açtım, içinden güzelim kanaryalardan birini çıkarıp saldım. Kanatlanmasını izledi mi? İlk kanat darbelerinin kararsızlığını sonra mutlulukla özgürlüğe uçuşunu? Göğe yükselişini o mutlu ötüşü. Kanatlarının kuvvetlenişini. Iıh, anlamıyor. Yanındaki kafesi de açtım, hayır anlamıyor. Bülbülü, bıldırcınları, elimdeki bütün kuşları birer birer serbest bıraktım. Çocuk adamın yüzündeki ifade gittikçe donuklaşıyordu. Ne yapsam boş, anlamıyor. Sonunda yenilgiyi kabul ederek kafeslerin dibine az önce fotoğrafımı çektiği yere tekrar oturdum. O ne yaptı? Bir fotoğraf daha çekti. Yanlıştı biliyorum ama kendimi öfkeye kaptırdım. Mahmut yüzünden. Onu görmek beni duygusallaştırıyor. Ayağa fırladığım gibi boş kafeslerden birini alıp çocuk adamın eline tutuşturdum. “Yallah yallah” dedim. Anladı. Güneşin battığı yöne doğru yürümeye başladı. Kafesim de yanı başında. Ona bakarsan mutlaka kafes kendine bir kuş aramaya çıkmıştı. O da kafesin bekçisiydi. Hey Allah’ım! Sakalımı üzerimi başımı düzelttim, oturup beklemeye başladım. Az sonra Mahmut babasından kurtulup gelir, özgür bırakılan kuşların göğe yükselişindeki muhteşem kuvveti konuşuruz. Bekleriz. <strong>Çünkü Doğu, oturup beklemenin yeridir.</strong></p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-guzel"><span>Önceki</span>Güzel Yeni Dünya</a><a class="nx" href="#r-kayitlar"><span>Sonraki</span>Kayıtlar Elimizde Olsaydı</a></nav>
+  </article>
+  <article class="piece" id="r-kayitlar" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · VII</a>
+      <h2 class="pt">Kayıtlar Elimizde Olsaydı</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/kayitlar-elimizde-olsaydi.jpg" width="800" height="701" alt="Yağlıboya resim: sarı ve siyah eşkenar dörtgenlerden oluşan bir yüzey; parçalar birlikte, ağzı açık bir kaplan başını oluşturuyor.">
+      <figcaption>Salvador Dalí, <i>İki metreden bakınca Çinli kılığına girmiş üç Lenin’e dönüşen, altı metreden bakınca bir kral kaplanının başını oluşturan 50 soyut resim</i>, 1962, tuval üzerine yağlıboya, 200 × 229 cm. Fundació Gala-Salvador Dalí, Figueres. © Salvador Dalí, Fundació Gala-Salvador Dalí</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Selim Sezai ve Jean Paul Sartre 1905 yılında aynı gün hatta tam olarak aynı anda doğdular. Jean Paul Fransa’da, Selim İstanbul’da o gün fazla mesaiye kalmış hırçın ebelerin şaplaklarıyla hayata gözlerini açtılar. Jean Paul’un gözleri ameliyathane ışıklarından acıdı, Selim’in gözleri acıdı. Jean Paul gözlerini kapadı, Selim gözlerini kapadı, ciğerleri aldıkları ilk nefesle fena yandı. Selim ağladı, Jean Paul ağladı. Eğer, onları eş zamanlı izleyebilecek kayıtlar elimizde olsaydı, mutlaka kilometrelerce öteden birbirlerini ağlattıklarını, delice gelse de birbirlerine ayarlı ağladıklarını söyleyebilirdik.</p>
+      <p>Selim, hiç de mutlu denebilecek bir çocukluk geçirmedi, Jean Paul’un çocukluğu da nerden baksan kederliydi. Ailevi sorunlar, kimsenin anlam veremediği algı problemleri –daha sonra Sartre’ınki dehasına bağlanacaktı-, sebepsiz görünen gözyaşları, kahkahalar, monologlar… Jean Paul büyüdü, Selim büyüdü. Eğer, onları eş zamanlı izleyebilecek kayıtlar elimizde olsaydı, kilometrelerce öteden birbirlerini yaşattıklarını, delice gelse de birbirlerine ayarlı yaşadıklarını söyleyebilirdik.</p>
+      <p>Jean Paul okumayı, yazmayı düşünmeyi seviyordu. Selim okumayı yazmayı, düşünmeyi seviyordu. Jean Paul, kendini felsefe ve edebiyata vermeye karar verdi. Selim felsefe ve edebiyat olmadan yaşayamayacağını anladı. 1929 yılında Jean Paul <em>École normale supérieure</em>’da girdiği felsefe agregasyonu sınavında birinci oldu, felsefe öğretmenliği yaptı. Aynı yıl Selim, Darülfünun’u birincilikle bitirdi. Fransa’ya gitmeye kararlıydı. Eğer, onları eş zamanlı izleyebilecek kayıtlar elimizde olsaydı, Selim’in Fransa’ya gitme ihtimaliyle Sartre’ın İstanbul’a gitme ihtimalinin bir yere kadar aynı olduğunu görürdük. Fakat hangisinin ötekini nasıl ikna ettiğini anlamamız yine de imkânsız sayılırdı. Birbirlerine ayarlı karar verdiklerineyse yine de emin olurduk.</p>
+      <p>Selim mezuniyetinin ertesi günü Mihrimah Sultan Camii’nin, Üsküdar kıyılarını söğüt yaprakları arasından gören avlusunda karanlık bakışlı bir adamla karşılaştı. Jean Paul, Café de Flore’da oturmuş aldığı güzel haberin -birincilik- tadını çıkarıyordu. Selim Sezai ve Sartre, olabileceklerden henüz habersizlerdi. Dünya düşünce tarihini baştan başa değiştirebilirler, onlardan sonra bir daha hiçbir şey eskisi gibi olmayabilirdi. Biri Batı’da diğeri Doğu’da iki kardeş; biri İdris diğeri Promethe, kendi elleriyle hazırlayacakları yeni dünyaya adım adım yaklaşıyorlardı. Onları eş zamanlı izleyebilecek kayıtlar elimizde olsaydı da karşılaştıklarında çakacak olan yıldırımın parıltısını kimse öngöremezdi.</p>
+      <p>Belinden sustalısını çıkaran karanlık bakışlı külhanbeyi, para istedi Selim’den. Jean Paul, bacak bacak üstüne atıp sigara yaktı. Selim adamın gözbebeklerine baktı, karanlığın en koyu olduğu yere dikti gözlerini. Jean Paul cesurdu. Selim cesurdu. Jean Paul tam olarak yirmi dört yaşındaydı. Selim tam olarak yirmi dört yaşındaydı. Selim küfretti. Yumruğunu sıktı. Jean Paul’un elleri titredi. Kısa, küçücük bir an, gözlerine bir gölge yerleşti, kalbi sızladı, ayakları uyuştu, şakaklarından beynine doğru bir yıldırım... Selim karanlık bakışlı adamın üzerine yürüdü. Sustalıyı tutan bileğinden kavradı. Gençliğine, kuvvetine güvendi. Öne doğru hamle yaparken sebepsiz yere tökezledi. Eğer, onları eş zamanlı izleyebilecek kayıtlar elimizde olsaydı, aynı anda Paris ve İstanbul göğüne bakma şansımız da olurdu. Ve gökyüzünde hiç olmadığı kadar karmaşık hareketlenmeler tespit ederdik. Yeryüzünde asla parlayamayacak bir yıldırımın gökyüzündeki ağıtları belki…</p>
+      <p>Jean Paul susadı. Selim susadı. Jean Paul, lacivert gözlü, güzel garson Adele’den bir bardak su istedi. Selim, kanın mayhoş tadını alınca yüzünü buruşturdu. Bir saat sonra, Mihrimah Sultan Camii’nin şadırvanının su olukları Selim’in kanıyla dolarken Jean Paul, “iyi hissetmiyorum” diye mırıldanarak Adele’in şaşkın bakışları arasında koşarak kafeden çıktı. Selim Sezai o gece öldü.</p>
+      <p>O günden sonra Sartre yalnızdı. Berlin’de araştırmalar, ilk kitabı “İmgelem”, ikincisi “Ego’nun Alışkanlığı” sonra “Bulantı”, askerlik, Nazi esir kampı, Stalag 12 D, Nobel… Jean Paul Sartre, yaşamaya devam etti, Selim Sezai’den hiç haberi olmadı. Yaşamı boyunca bir şeylerin hep eksik kalacağını biliyordu. Sadece esir kampında, hayattan umudunu kesmiş, intiharı düşündüğü bir anda gerçek olamayacak bir şey gördü: Kırmızı fesli, gözleri zekâ dolu genç bir adam onu omuzlarından kavramış, bir şeyler söylüyordu. Kâh gizli bir sırrı söyler gibi fısıldayarak, kâh dertleşir gibi şefkatle, kâh kavga eder gibi öfkeyle, kâh umutsuzca homurdanarak… Sartre, o gün Selim Sezai öldüğünden beri ruhunu bir elma kurdu gibi içten içe tüketen eksiklik duygusundan kurtuldu. Eğer kayıtlar elimizde olsaydı, bu vakadan çıkara çıkara eş zamanlı ilerleyen garip, tekinsiz ve gereğinden hızlı ilerleyen bir öykü çıkarırdık.</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-kafes"><span>Önceki</span>Kafesin Biri Kendine…</a><a class="nx" href="#r-okuyucu"><span>Sonraki</span>Okuyucu</a></nav>
+  </article>
+  <article class="piece" id="r-okuyucu" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · VIII</a>
+      <h2 class="pt">Okuyucu<span class="fm">*</span></h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/okuyucu.jpg" width="1000" height="642" alt="Oryantalist resim: çini kaplı bir odada, kilim örtülü sedire uzanmış bir kadın ve sedirin dibinde yere oturmuş, elindeki kitabı okuyan başörtülü genç bir kadın.">
+      <figcaption>Rudolf Ernst (1854–1932), <i>The Reader</i> (Okuyan Kadın), tarihsiz.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Çağırmış. Koşarak gittim. Güldane Hanım beklemeyi sevmez. Hep söylediği gibi ellerimi önümde kavuşturup “buyrun” dedim. “Buyrun hanımım.”</p>
+      <p>“Nerde kaldın Dünyazat?”</p>
+      <p>“Burdayım hanımım!”</p>
+      <p>Kaşlarını kaldırdı. Azarlayacağı zaman böyle yapar. Gününün yarısı ev ahalisini azarlamak öteki yarısı ise azarlarken, gülerken, ağlarken, konuşurken kaşlarının nasıl göründüğünü ayna karşısında kontrol etmekle geçer. Güldane Hanım’ın kaşları, onun ve dolayısıyla bütün evin en önemli meselesidir. Bekçi Mustafa’nın sözüne pek güvenilmez ama Avrupa’dan özel yağlar, kremler getirttiğini söylüyor. Sadece kaşları için.</p>
+      <p>“Ben sana dün, hikâyelerini beğendiğimi söylemedim mi?”</p>
+      <p>Başımı salladım evet anlamında.</p>
+      <p>Birden kahkaha atmaya başladı. Fazla şımartılmış her konak kızı gibi gülüşünde saklı bir histeri, her an ortaya çıkmaya hazır gizli bir sinir krizi vardı. Ya da kendi kendime bile söylemeye korktuğum başka bir şey: Şeytan!</p>
+      <p>Kahkahası odanın duvarlarında, duvarlara asılı kilimlerde hızla dolaştı. Güzel memleketimin kısrakları gibi dolu dizgin. Dönüp yeniden kaşlarında birikti.</p>
+      <p>“Daha önemli bir işin mi var, aptal Dünyazat?”</p>
+      <p>Kırmızı pabuçlarını çıkarmadan sedirin üstüne attı kendini, kumral kıvırcık saçlarını toplayıp gözlerini yumdu, iyice bir gerindi.</p>
+      <p>“E hadi ama!”</p>
+      <p>Aceleyle kitabı elime aldım. Hatırlamaya çalıştım. Bu gece kaçıncı hikâyeyi okumalıyım? 63’ün ardından 856 ardından 234 sonra 25, 602, 940… Son gece ise 1001. Böyle olmalı.</p>
+      <p>Şu güzel, masum, gül dalını andıran narin kız. Küçük kötülükler yapmaktan hoşlansa da, bu sonu hak ediyor muydu? Anlatılanlar doğru değilse ya? Annemin ve onun annesinin ve onun annesinin ve onun annesinin nihayet Dünyazat Ninemizin anlattıkları.</p>
+      <p><em>Derler ki, Şehrazat, Şehriyar’a her gece hikâyelerini anlatırken kardeşi Dünyazat’ın kulağına gizli bir sır üflendi. Anlatılana göre, zalim kral Şehriyar’ın içinde bir şeytan vardı ve o şeytanı öldürmenin tek bir yolu...</em></p>
+      <p>Belli etmeden sağ bileğimin iç kısmına yapılan dövmeyi kontrol ettim. “63856234256029401001” Evet bugün 856. geceyi okumalıyım.</p>
+      <p><em>Dünyazat, kendisine bu sır söylendiğinde hemen ablası Şehrazat’la paylaştı. O da önceleri kabul etmek istemese de şeytana, emredilen sırayla hikâyeleri okudu. Şeytan içine girdiği Şehriyar’ın bedenini de kül ederek insanların dünyasını terk etti. Böylece insanoğlu, kendi kıyametini bir süreliğine ertelemiş oldu. Ancak o tehlikeli cin, dünyaya geri dönüp gazabını kusmak için sabırla dünyanın kıyısında beklemekte. Geceleyin yüksek bir ağacın dalında pusuya yatmış kara bir panter gibi. Bir gün başka bir beden bulduğunda…</em></p>
+      <p>Güldane’nin kaşlarının arasına dikkatle baktım. Siyah panterin gözleri. Korkuyla geriye doğru sıçradım. Daha fazla oyalanmamalıyım. Dünyayı kurtaracak tek şey hikâyelerimiz ve onu anlatan kadınlar.</p>
+      <p>“Okuyorum hanımım” dedim.</p>
+      <p>856. geceyi sonuna kadar okudum. Güldane Hanım’ın yorgun kaşları göz kapaklarının üzerine âdeta kapaklanmıştı.</p>
+      <p>Hanımım, içindeki karanlık yüzünden sadece beş gecesi kaldığını bilmeden mışıl mışıl uyuyordu.</p>
+    </div>
+    <p class="fnote">Hikâye, Rudolf Ernst’in The Reader isimli tablosundan ilhamla yazılmıştır.</p>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-kayitlar"><span>Önceki</span>Kayıtlar Elimizde Olsaydı</a><a class="nx" href="#r-olan"><span>Sonraki</span>Olan Olmuştur Olacak Olan da</a></nav>
+  </article>
+  <article class="piece" id="r-olan" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · IX</a>
+      <h2 class="pt">Olan Olmuştur Olacak Olan da</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/olan-olmustur.jpg" width="1280" height="1016" alt="Sepya fotoğraf: kesme taş duvarda sivri kemerli bir çeşme; solda elleri arkasında, sarıklı, sakallı bir adam, ortada çeşmeye eğilmiş bir adam, sağda elinde kovayla bekleyen çarşaflı bir kadın.">
+      <figcaption>Sébah &amp; Joaillier, <i>Ancienne Fontaine à Scutari</i> (Üsküdar’da eski çeşme), no. 562, İstanbul, 19. yüzyıl sonu.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Ne sandın? Kaplumbağa terbiyecisi mi? Sen de elinde değnek bir Osmanlı gördün mü hemen… Hay Allah! Hayat veren Allah, rızık veren Allah, kurban olduğum Allah! Hayır efendim, ben kaplumbağaların terbiye edilmesiyle ilgilenmiyorum. Karıncalar, martılar, kedi ya da köpeklere de karışmam. Onların terbiye edeni var nasılsa. Su terbiyecisi mi? Nerde o günler! İstedim ama olmadı, kısmet… Amma velakin yine de yaklaştım sayılır, sonuçta yine çeşme başındayım sular için olmasa da âşıklar için! He ya, bu benim en gizli mesleğim: Âşık Terbiyecisi!</p>
+      <p>Sizin zamanınızı bilmem; bizim zamanımızda çeşmeler, sadece evlere su vermeye yaramaz; hayat verir, muhabbet verir, hikâyeler verir, en çok da sevda verir. Çeşmelerimiz mahcup âşıkların buluşma yeridir. Şu arkamda gördüğünüz duvar var ya, orada nice göz izi vardır. Kederli, hülyalı, ümitli, korkulu, coşkulu, tedirgin bakışlar, maşukun gözlerinden sekip Yeni Valide Camii’nin duvarlarına çarpar da iz bırakmaz mı hiç? Yoksa siz duvarları taştan, topraktan yapılır mı sanırsınız; görmediklerimi bilmem gördüğümü de saklamam; Üsküdar’ın duvarları, âşıkların göz izleriyle örülmüştür. Duvarlarındaki her çatlak bir ahtır! Eh birkaçında benim de payım olduğunu söylemesem olmaz şimdi. Hay Allah! Hayat veren Allah, rızık veren Allah, kurban olduğum Allah!</p>
+      <p>Şu solumdaki Gülnuş Hatun’dur mesela. Maşrapasına çeşmeden su dolduran garip de Çarıksız Ahmet. Az sonra başını kaldırınca Gülnuş’un gözlerine takılacak gözleri, donup kalacak, elleri titreyecek, elindeki su dolu maşrapayı yere düşürecek; Gülnuş utancından peçeyle örtülü yüzünü çevirip koşarak uzaklaşsa da ertesi gün aynı saatte buraya gelecek. Âşıklığın şanındandır, gönlün nereye düştüyse dönüp dolaşıp kendini orada bulursun. Ertesi gün yine gelecek, sonraki gün, ondan sonraki gün ve ondan sonraki günlerde de. Gülnuş Hatun’la Çarıksız Ahmet’in gözleri birbirine bir kere daha değince mühür vurulmuş, sözler verilmiş olacak. Sonra? Sonrası, kader!</p>
+      <p>Ne diyorduk? Evet, Çarıksız Ahmet’in gözleri Gülnuş’un gözleriyle buluşursa büyük bir aşk doğacak. Üsküdar karışacak. Duvarımda yeni izler, yeni çatlaklar oluşacak. İzin verirsem… Ki vermeyeceğim. Çarıksız Ahmet kafasını kaldırdığı gibi değneği yiyecek. Onlar daha ne olduğunu anlamadan Gülnuş Hatun’la aralarına gireceğim, naralar atarak Ahmet Efendi’nin kaşını gözünü patlatacağım. Gönül yarası kadar derin olmayacak elbet onun kadar acıtmayacak. Üç beş güne atlatacak. Gülnuş Hatun da böylece aşkından verem olmaktan, narin elleriyle tuttuğu mendilinde kan izleri görmekten kurtulacak. Bugünden hatırladığı tek şey bir meczubun bir adama saldırdığı olacak. Kovasını doldurup evine götürecek. Hayatına devam edecek. Sadece ben bileceğim gerçeği. Üsküdar âşıklarının bekçisi olan ben. Umutsuz aşkları meydana gelmeden durduran ben. Peki kıymetim bilinecek mi? Hayır! Görevine sadık her derviş gibi bir gün su terbiyeciliğine terfi edene kadar kıymetim bilinmese de sadakatle işimi yapacağım. Durun durun maşrapa doldu, hele şu değneğimi kaldırayım: Bizim mübarek Amiş Efendi’nin de hep söylediği gibi; “Olan olmuştur, olacak olan da.”</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-okuyucu"><span>Önceki</span>Okuyucu</a><a class="nx" href="#r-hikayeci"><span>Sonraki</span>On Dördüncü Hikâyecinin Kayıtlara Geçmeyen Notları</a></nav>
+  </article>
+  <article class="piece" id="r-hikayeci" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · X</a>
+      <h2 class="pt">On Dördüncü Hikâyecinin Kayıtlara Geçmeyen Notları</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/on-dorduncu-hikayeci.jpg" width="1600" height="1063" alt="Siyah beyaz fotoğraf: beyaz bir duvardaki büyük bir gediğin ardında, yıkıntılar arasında oynayan çocuklar; önde koltuk değnekli bir çocuk gülerek yürüyor.">
+      <figcaption>Henri Cartier-Bresson, <i>Sevilla, İspanya</i>, 1933. © Fondation Henri Cartier-Bresson / Magnum Photos</figcaption>
+    </figure>
+    <div class="prose">
+      <p>Görüyorum. Gördüğümü sanıyorum. Gördüğümü sandığım şeyi yazmak için kaleme sarılıyorum.</p>
+      <p>“Belirlenen noktalara yerleştirilen hikâyeciler vardiya usulüyle çalışacak; sorumluluk sahasında gördüklerini hikâye etmekten sorumlu olacaklardır.”</p>
+      <p>Sol üst ceplerimizde taşımamız emredilen bir sayfalık görev kâğıtlarının amaç hanesinde bu ve buna benzer cümleler yazıyor. Neredeyiz bilmiyorum, bizden sadece, gözetleme istikametimiz boyunca olan biteni dikkatle gözlemleyip hikâye-raporlar sunmamızı istiyorlar. İlk söyledikleri, gerçeğe yakın tahminlerin peşinde olmadıkları. Ne işlerine yarayacak bilmiyorum, burasıyla ilgili yazılabilecek bütün hikâyeleri çıkarmamızı istiyorlar. Bunun için onlarca hikâyeci, alanın etrafına yerleştirilmiş baktıkları yerden görünenleri harıl harıl raporluyorlar. Çeşitli dedikodular var; ama dedikoduların kaynağı da yine bizler olduğumuz için çok itimat edilebileceğini söyleyemem. İşimiz kurmaca değil mi sonuçta? Görüneni çarpıtıp olduğundan farklı göstermek. On dört çocuk, on dört hayat, on dört hayal; ve bir öncekinin aynısı gibi görünse de aynı kalamayan benzersiz anlar… Bir ceza mı bu? Bir sınav mı? Bitecek mi?</p>
+      <p>Bu duvarın arkasına sanırım beşinci defa aynı açıdan bakıyorum. Daha önce biri tepeden olmak üzere farklı saatlerde pek çok yönden bu çocuklara baktım. Anlayamadığım şeyler var: Çocuklar neden bu kadar çok gülüyorlar? Neden mutlular? Tepeden ilk baktığımda onların “artık inananı kalmayan unutulmuş pagan bir dine ait cinler” olduğunu rapor ettim. Elinde kova tutanın arkasındaki minik adam, liderleri gibi görünüyor. Herkes gülerken o dikkatle bana bakmayı hep sürdürüyor. Hangi cepheden bakarsam bakayım, bu değişmiyor. Belki yalnızca onu hatırlamalı yalnızca onu yazmalıyım.</p>
+      <p>Bir yetimhanenin avlusunda mıyız? Çocuklar için bir sığınma kampı mı yoksa? Savaş mağdurları? Haddinden fazla steril bir toplumun “işe yaramaz” bulup kurtulmak için gönderdiği gözden çıkarılmış “artık”ların bulunduğu sürgün adalarından biri? Vakitsiz ölenlerin hayaletleri? Bir film! Bir film platosu? Hani şu Hayat Güzeldir filmindeki gibi büyük trajedilerin zekice hazırlanmış evet hazırlanmış bir tebessümün içine gömüldüğü; izleyicilere eksiksiz bir katharsis vadeden bağımsız filmlerden birinin setine bakıyor olmalıyım. Film fikri güzel. Yazıyorum. Bir nöbeti daha en azından öncekileri tekrar etmeyen bir kurguyla bitirdim.</p>
+      <p>Çocuklara son bir kez daha baktıktan sonra yemeğe ayrılıyorum. Gece gündüz çalışmaya devam eden ötekilere soğuk, mesafeli selamlar vererek yemeğimi bitirdikten sonra odama gidiyorum. Dinleneceğim. Sol üst cebimdeki görev kâğıdını komodinin üstüne koyup uzanıyorum. Ne kadar zamandır buradayım? Ne zaman getirilmiştim? Bütün o hikâye anlatıcıları, aynı hikâyeleri mi anlatıyoruz acaba? Neye bakıyoruz tam olarak? Düşünceler, kurgular, hikâyeler üzerinde Uzak Doğu filmlerinde yapraklar üzerinde koşan dövüşçüler gibi sekerken uyuyakalıyorum.</p>
+      <p>Gözümü açtığımda bana bakan onlarca göze korkmadan bakarken buluyorum kendimi. Yanımda on üç arkadaşım, yıkık duvarın önündeyiz. Uyumadan önceki benliğim mırıldanıyor: “Uzaklar hiç bu kadar yakından saldırmamıştı.” Görevim, cebimde taşıdığım kâğıtlar, daha önce yazdığım hikâyeler kızgın tavaya düşmüş bir yağ damlası gibi yavaş yavaş eriyerek, cızırdayarak siliniyorlar. Birine olsun tutunmak için dişlerimi sıkıyorum. Elimde bulduğum ceketi, son bir gayretle. Gözlerden birini, bana en yakın olan ve en doğrudan bakanı yakalıyorum. Gözlerimi ayırmadan onu hafızamda tutmaya çalışıyorum. Gelecek zaman yakalanabilir mi? Onu hafızamda tutmaya çalışıyorum. Tamamen silinmeden önce dilimin ucundaki bir söz gibi, bir düşünce yuvarlanıp gidiyor. Kendi çocukluğuna baktığını unutan kendine bakar gibi. Bu karmaşık düşünce, anlamı üzerinde düşünemeden yıkık tuğlalar arasında kalıyor. Kayboluyor. Şimdi sadece elimde bir ceket ve bakmam gereken bir yerler var.</p>
+      <p>Görüyorum. Gördüğümü sanıyorum. Gördüğümü sandığım şeyi hatırlamak için elimdeki ceketi ısırıyorum.</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-olan"><span>Önceki</span>Olan Olmuştur Olacak Olan da</a><a class="nx" href="#r-perde"><span>Sonraki</span>Perde</a></nav>
+  </article>
+  <article class="piece" id="r-perde" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · XI</a>
+      <h2 class="pt">Perde</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/perde.jpg" width="1402" height="662" alt="Eski bir albüm yaprağı: ellerinde uzun kumaş şeritlerle dans eden koyu tenli, boynuzlu devler; sağda oturmuş bir dev def çalıyor.">
+      <figcaption>Mehmed Siyah Kalem’e atfedilir, <i>Dans eden devler</i>, 14. yüzyıl sonu – 15. yüzyıl başı. Topkapı Sarayı Müzesi Kütüphanesi, Hazine 2153.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>İnsan, bilmediği görmediği duymadığı oranda rahat yaşayabilir kâinat üzerinde. Bildikçe unutur, gördükçe başını çevirir, duydukça huzuru bozulur. Mutluluğun şartı, görmemek duymamak bilmemektir.</p>
+      <p>Peki ya bir gün duymayıp görmeyip bilmedikleriniz sizin kendilerini fark etmenizi isterlerse? Görülmeyen görülmeye, duyulmayan sesini duyurmaya, bilinmeyen artık bilinmeye unutulan hatırlanmaya karar verirse.</p>
+      <p>Olmaz demeyin, oldu. Boyutlar arası geçiş mi dersiniz, insanların gözlerinin önündeki perde kalktı mı, ne derseniz deyin, oldu.</p>
+      <p>O sabah uyandığımda insanoğlunun büyülü zamanlarına ait olan ne varsa etrafımda buldum.</p>
+      <p>Etrafım sarılmıştı. Merkezinde bendenizin olduğu ürkütücü bir dans, bir eğlence, bir şölen bir ayin tüm hızıyla devam ediyordu. Dehşetle ayağa fırlamaya çalıştım. Ayaklarım birbirine dolandı, yere yuvarlandım. Daha doğrusu kendimi havada buldum. Onlara bakmaya çalıştım; elindeki şerit hâlinde kesilmiş portakal rengi kumaşı omzunun etrafında dolaştıran en az beş yüz yıl önce unutulmuştu; şu dazlak kafalı gece kadar kara tenli olanın hikâyesi anlatılıp dursa da varlığına inanan kalmamıştı. Şu def çalan, iki yüz yıl önce doğan çocukların korkulu rüyasıydı… Arkalarında saf saf dizilmiş bekleyen binlerce milyonlarca büyülü yaratık! Asırlardır dünyayı koruyan perdeye ne olmuştu?</p>
+      <p>Dehşetle olduğum yerde büzüldüm, genişledim; ne olmuştu da birdenbire hatırlanmaya bilinmeye karar vermişlerdi? Olacakları düşününce yeniden telaşlandım, kendi başıma gelecekleri düşününce daha da çok… Kaçmak için ayaklarımı… Olmadı, yine yuvarlandım. Yine havadaydım.</p>
+      <p>Dazlak, Kafkas dansını andıran figürlerle yanıma yaklaşıyordu. Nefesinin kokusu, kalbi ya da orada ne varsa onun atışlarını duyuyordum, korkuyla büzüldüm. Müzik sesi gittikçe yükseliyor, gökyüzünü nağmesiyle dolduruyordu. Yaklaşıyordu. Bacaklarımı açmaya, kaçmaya çalıştım ama sanki olduğum yere düğümlenmiştim, dazlak gülüyordu. Yecüc’le Mecüc’ü durduran duvar neyse ecinniler taifesini durduran perde de öyle aşılamaz, geçit vermez yapılmıştı oysa. Öyle anlatılmıştı bizlere.</p>
+      <p>İğrenç dişleri, iğrenç dişleri… Allah’ım neden kaçamıyorum, bu rüya mı yoksa? Diğerleri de gittikçe yaklaşıyor, etrafımdaki çember her an biraz daha daralıyordu. Deften çıkan her tok seste dazlak bir adım daha… Yaklaştı, yaklaştı yaklaştı. Ağzı, kulaklarımdaydı. Görüntüsünden beklenmeyecek kibarlıkta bir sesle dua eder gibi saygıyla fısıldadı:</p>
+      <p>“Sensin!”</p>
+      <p>Önümde eğildi.</p>
+      <p>Müzik sustu.</p>
+      <p>Arkasında dizilmiş binlerce milyonlarca yaratık da onunla birlikte eğildi.</p>
+      <p>O sırada bana unutturulanı hatırladım. İki dünya arasındaki perde bendim. Birini ötekinden korumak için yapılmıştım. Cinlerin tabiatına uygun şekilde bir duvar gibi katı değil bir perde gibi şeffaf, esnek, yırtılamaz, kavranamaz kayganlıkta. Bir perde olduğunu bilmezsen açılamazsın. Bu yüzden beni yapan, bana “ol” diyen ne olduğumu da unutturmuştu. Bugüne kadar. İnsanların eliyle ne olduğum unutturulmuş ecinniler eliyle yeniden hatırlatılmıştı. Vakit gelmişti.</p>
+      <p>Genişledim, genişledim, iki dünyayı birden gördüm; insanları ve cinleri.</p>
+      <p>Ateş ve toprak taifesini. Hatırladıkça genişledim, genişledikçe korkum geçti; daha doğrusu varlıklara has duyguları unuttum.</p>
+      <p>Düğüm çözüldü. Bir perdeydim. Açılmak istedim.</p>
+      <p>Açıldım.</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-hikayeci"><span>Önceki</span>On Dördüncü Hikâyecinin Kayıtlara Geçmeyen Notları</a><a class="nx" href="#r-pygmalion"><span>Sonraki</span>Pygmalion Kartpostalı</a></nav>
+  </article>
+  <article class="piece" id="r-pygmalion" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · XII</a>
+      <h2 class="pt">Pygmalion Kartpostalı</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/pygmalion-kartpostali.jpg" width="1366" height="768" alt="Oryantalist resim: çölde bir su kıyısında, doru atının üstünde tüfeğini havaya doğrultmuş beyaz giysili bir süvari; karşısında biri beyaz biri doru iki atı sulayan kırmızı başlıklı bir çocuk, uzakta kubbeli beyaz yapılar.">
+      <figcaption>John Alexander Harrington Bird (1846–1936), adı ve tarihi belirlenemedi.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>İsmail deyin bana... Çünkü bu, on yaşında kurban edildiğini ancak ellisinde anlayan bir adamın hikâyesi. Tam kırk yıl varlığından habersizce bir labirentin içinde ömür süren, kaçarken savaşan, savaşarak kaçan ama hep kaçan bir Allah kulunun… Daha ağzı süt kokarken hakkında hüküm verilen bir kurbanın hikâyesi.</p>
+      <p>Adım bir kere gerçekten söylendi bana. O gün. Şehrin dışında babamın gözdesi atları suluyordum. Önce bir el ateş sesi duydum, sonra yanık barut kokusu geldi burnuma ardından süvarinin atının kuma girip çıkan ayak sesleri; nihayet onun, insanın içine işleyen derin bakışları... Yanıma yaklaştı. Adımı söyledi. Üç kere. Duyar duymaz kavradım. Bugüne kadar insanların beni çağırdığı o cılız söz öbeği değil şimdi kulağıma söylenendi gerçek adım.</p>
+      <p>Beni bilen, benden iyi tanıyan yabancıyı görmek için başımı kaldırmaya çalıştım, beceremedim. Sanki bir güç engel oluyordu. Ensemde dev bir kaya var gibiydi. Alnımın ortasında ise onun kayaları delecek kadar güçlü gözleri. Atının yakıcı soluğunu hissedene kadar yaklaştı yanıma. Titriyordum. Başımı okşadı. Bir iç çekiş duydum: “Ah demek öyle…” Aynı anda hem aslan kükremesine hem kuş cıvıltısına hem kurt ulumasına hem su sesine benzeyen ses tonuyla; “Sakın açma. Yola çık bir daha geri dönme. Yoksa burada öleceksin” dedi. Önüme bir zarf düştü. Ensemde ağırlığı gittikçe azalan hayali kayanın baskısından kurtulup başımı kaldırdığımda süvari çoktan gözlerini yummuştu. Hayata. Atının üzerinden ayaklarımın ucuna doğru içi boş bir su kırbası gibi çözülerek yere yuvarlandı.</p>
+      <p>İsmail deyin bana; çünkü bu kimin yazdığını bile bilmediği idam fermanını kırk yıl cebinde taşıyan; ölüm korkusuyla, yurdundan, ailesinden kaçan ama o an geldiğinde kendini kendi kaderine gömülmüş olarak bulan bir adamın hikâyesi. Bir kehanetten uzaklaşmak için başka yurtlarda yaşayan, başkalarının savaşlarında ter döken bir adamın hikâyesi. Oysa kişi ne yapıyorsa evi için yapmalı. Çünkü “bütün yolculuklar ancak evedir.”</p>
+      <p>Nice savaşlar, nice uzaklaşmalar, nice pişmanlıklardan sonra işte dönüş yolundayım. Ufukta, yaşadığım şehir görünüyor. Bütün yüklerimden, korkularımdan arınmış hâlde. Tüfeğimi havaya doğrultup ateşliyorum. Az ötede biri beyaz öteki doru iki güzel atı sulayan çocuğa doğru rahvan ilerliyorum. Çocuk benden ürküyor. Seziyorum. Yaklaşıyorum. Hatıralarım da bana. Yaklaşıyorum, hakikat de bana. Savaşlarda pişmiş atımın her soluğu nerede olduğumu biraz daha açıklıyor. Yeryüzünün bütün meydanlarında savaşıp adımı cihana ezberlettikten sonra aslında sonunda ölümüm olan bir labirentin içinde dolaşıp durduğumu; her bir küçük savaşı anında toz zerresine dönüştüren büyük savaştan az sonra mağlup ayrılacağımı anlıyorum. Çocuğun yanındayım. Vakit geldi. Eğilip adımı fısıldıyorum: İsmail… İsmail… İsmail…</p>
+      <p>Kırk yıldır koynumda sakladığım zarfı çıkarıyorum, içinde bir kartpostal: eli silahlı bir süvari ve önünde korkuyla dikilen bir at çobanı çocuk. Ben… Biz. Çocuğun başını okşuyorum. Gayri ihtiyari fısıldıyorum: “Ah demek öyle…” Fazla vaktim yok. Telaşla anlatmaya çalışıyorum; “Sakın açma…” Hayır hayır bunu söylemiştim. Başka bir şey, çemberi kıracak başka bir söz:</p>
+      <p>“Yola çık bir daha geri dönme!” Başka bir şey söylemeye gücüm yetmiyor. Yıllar önce duyduğum sözleri tekrar ettiğimi ancak söylerken fark ediyorum. “Yoksa burada öleceksin” Yenilgiyi kabul ediyorum. Gözlerimi yumup teslim oluyorum. Kendi ölümümü çocuk bilincimin nasıl tanımladığını hatırlayıp gülüyorum ölürken: içi boş bir su kırbası gibi çözülerek…</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-perde"><span>Önceki</span>Perde</a><a class="nx" href="#r-tuhaf"><span>Sonraki</span>Tuhaf Olan Onlar</a></nav>
+  </article>
+  <article class="piece" id="r-tuhaf" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · XIII</a>
+      <h2 class="pt">Tuhaf Olan Onlar</h2>
+    </header>
+    <figure class="photo">
+      <img src="resimli/tuhaf-olan-onlar.jpg" width="960" height="960" alt="Siyah beyaz fotoğraf: karlı bir sokakta, üstünde bir adamın oturduğu yüklü bir deve; önde kameraya bakan paltolu bir çocuk, sağda deveye bakan başka bir çocuk, kaldırımda seyreden adamlar.">
+      <figcaption>Foto Hayri (Abdülhalim Durmuş) arşivi, Beykoz, 1970’ler.</figcaption>
+    </figure>
+    <div class="prose">
+      <p>O sabah babam beni erkenden uyandırdı. Gemilerin getirdiği yükü taşımak için Beykoz sahiline gideceğimizi söyledi. Pencereden baktım, gece hafif hafif yağan kar, bahçemizi beyaza bürümüştü. Annem çoktan sobayı yakmış, sofrayı sermişti. Kahvaltımı yapıp, Sürmeli’yi hazırlamaya çıkan babamın yanına gittim. Sürmeli benim tek arkadaşım.</p>
+      <p>Ahıra gittiğimde babam, Sürmeli’nin sırtına havutu çoktan bağlamıştı. Sürmeli bizim eve gelmeden önce, baş deveymiş. Katıldığı güreşlerde rakibini yıkar geçermiş. “Ben de kuru üzüm, kuru incirle beslensem, tuttuğumu yıkarım” diye gülerek anlatırdı babam onun macera dolu günlerini. Sürmeli bir gün rakibiyle güreşirken birden inat edip dövüşmeyi bırakınca sahibinin gözünden düşmüş. “Yeni evliydim, ben de doğru dürüst bir iş tutturamadığım için hanımın gözünden düşmek üzereydim” der hikâyenin bu kısmında babam, annemin gözünün içine bakarak. Annem susar, bir şey demez. Neyse, sahibi Sürmeli’yi kasaba satmayı düşünürken, cebindeki üç beş kuruşla ona talip olmuş babam. Yük taşır, evimin geçimini sağlarım deyip yularından tutup eve getirmiş.</p>
+      <p>O gün bugün bizimle Sürmeli. Bazen yük taşırken babama inat ettiği olur ama bana hiç inat etmez. Yük taşırken bir yetişkine benzeyen yüzü ben onu bahçede sağa sola çekiştirirken yaramaz bir çocuğun yüzüne benzer.</p>
+      <p>Hava soğuktu, ceketime sarındım, yola düştük. Sürmeli üşümez, ben üşürsem beni bile ısıtır onun kürkü. Babam beni Sürmeli’nin sırtına oturttu, kendi de arkama oturdu. Gittiğimiz yoldan henüz kimse geçmemişti, Sürmeli’nin ayak izlerini ardımızda bırakarak bir saat kadar yol aldık. Şehre yaklaşınca, yük gemisinin geleceğini haber alan başka deve sahipleriyle karşılaştık. Beykoz’a yanaşınca, ben inip yürüyeyim dedim babama. Yerler buzdur, kayarım diye önce izin vermek istemedi babam. Deve gibi inat edince mecbur kaldı indirdi. Tuttum hemen Sürmeli’nin yularından, öyle girdim şehre.</p>
+      <p>Şehirdeki çocukların tam da okula gitme vakti şimdi. Onlar, beni bir devenin sırtında ne zaman görseler tuhaf tuhaf bakarlar. Babamın bir devenin sırtında olması tuhaf gelmez ama benim olmam... Tuhaf olan onlar. Utanmam utanmasına da, beni çocuk gibi, arkadaş gibi görmemelerine üzülürüm. Belki onlara yukarıdan baktığım için beni yadırgıyorlardır diye düşünüp, şehre girince Sürmeli’nin sırtından hemen inerim. Bir devenin sırtına oturamaz o çocuklar. Hörgüçlerinden de korkarlar. Sürmeli’den korkulur mu be? Tuhaf. Hâlbuki bilseler, Sürmeli çocuklara inat etmez hiç. Bilmezler. Sadece büyüklerle inatlaşır Sürmeli.</p>
+      <p>İşte tam o sırada, önde ben, arkada babamla Sürmeli Beykoz sokaklarında ilerlerken devemiz homurdanmaya başladı. Ne oluyor demeye kalmadan babamı sırtından attı. Meğer arkamızdan yanaşan deve, yıllar önce Sürmeli’nin güreşin ortasında inat edip geri çekilmesiyle galip gelen deveymiş. Meğer Sürmeli, deveyi görür görmez hatırlamış, yularını tutan da ben olunca güreşmeme inadını bırakmaya karar verip… Kızılca kıyamet koptu, çarşı birbirine girdi. Sürmeli’nin böğürtüleri yük gemilerinin sirenlerini bile bastırıyordu. Çocuklar, koca koca adamlar, kadınlar korkuyla sağa sola kaçıştılar hatta babam bile.</p>
+      <p>Sürmeli’ye sadece ben yaklaşabildim. Her zamanki gibi konuştum onunla, yaklaştım, yularını çekiştirdim, her zamanki gibi dinledi. “Yanlış anlamışım” der gibi yaramaz çocuklar gibi baktı hatta. Babamı da diğer deveyi de Beykoz’u da kurtardım. Diğer çocuklarsa benden iyice uzaklaştı. Sürmeli’nin beni görünce inadının kırılması, bir deveyle bu kadar iyi anlaşmam tuhafmış güya. Tuhaf olan onlar!</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-pygmalion"><span>Önceki</span>Pygmalion Kartpostalı</a><a class="nx" href="#r-uskudar"><span>Sonraki</span>Üsküdar’da Sıradan Bir Öğleden Sonra</a></nav>
+  </article>
+  <article class="piece" id="r-uskudar" hidden>
+    <header class="ph">
+      <a class="kick" href="#resimli">Resimli Hikâyeler Antolojisi · XIV</a>
+      <h2 class="pt">Üsküdar’da Sıradan Bir Öğleden Sonra</h2>
+    </header>
+    <figure class="photo tall">
+      <img src="resimli/uskudarda-siradan-bir-ogleden-sonra.jpg" width="1443" height="1900" alt="Sepya fotoğraf: serviler altında bir mezarlık; başında çiçek sepeti oyması olan uzun, yazılı bir mezar taşına yaslanıp oturmuş, yüzü örtülü, bastonlu yaşlı bir kadın.">
+      <figcaption>Fotoğrafçısı belirlenemedi. Karacaahmet Mezarlığı, Üsküdar, 1895.</figcaption>
+    </figure>
+    <div class="prose">
+      <h3 class="sub">Öğle</h3>
+      <p>Aşkın, coşkunun, tutkunun, inancın ve elbette Girit’in yüce ruhlu yazarı Nikos Kazancakis’in, El Greco’ya Mektuplar’ını okuyorum. Dost Nikos, bir rahiple birlikte Girit’te bir Mevlevi tekkesini ziyaretlerini anlatıyordu. Sonrasını olduğu gibi aktaracağım:</p>
+      <p>— Raksedemeyen kimse, dedi, ibadet edemez. Meleklerin ağzı var, sesi yoktur; Tanrı’yla raksederek konuşurlar. (Sanki Aleksis Zorba konuşuyor ha?)</p>
+      <p>Rahip sordu:</p>
+      <p>— Tanrıya ne isim verirsiniz derviş?</p>
+      <p>— Onun adı yoktur, Tanrı isimlere sığmaz. İsim hapistir, Tanrıysa özgürdür.</p>
+      <p>— Ama ona seslenmeniz gerektiğinde yani zorunlu olduğunuz zaman, onu nasıl çağıracaksınız?</p>
+      <p>Derviş başını eğdi, düşündü, sonunda ağzını açtı:</p>
+      <p>— Ah… Allah değil “Ah” diye çağırırım.</p>
+      <p>Rahip irkildi:</p>
+      <p>— Doğru söylüyor.</p>
+      <p>Öyleyse ah… Derinden, daha derinden daha derinden, kalbinin en ücra köşelerinden bile ah…</p>
+      <h3 class="sub">Sonra</h3>
+      <p>Elimde kitap, Üsküdar’ın dar sokaklarında avare yürüyorum. Çünkü bir şehrin ara sokaklarında yürümek onunla raks etmek demektir. Çünkü onunla şöyle canın çıkasıya raks etmeden şehir, sırrını sana vermez. Şakaklarımdan, sırtımdan terler boşanırken hava birden değişiyor, tanıdık ama adını bir türlü koyamadığım bir esinti. Yolun sonunda sebebini anlıyorum. Faniliğin ve vahdetin sembolü servi ağaçlarının mırıltısıydı esinti sandığım. Servi yapraklarının sesine kulak verdim: Huu…</p>
+      <p>Bir dakika yoksa “ah” mı?</p>
+      <p>Olduğum yerde oturup uzun uzun dinliyorum. Didem Madak’ın o şiirinden dizeler üşüşüyor zihnime:</p>
+      <p class="verse">“Güçlü bir el silkeledi beni sonra<br>
+Sanırım tanrının eliydi,<br>
+Sayamadım kaç ah döküldü dallarımdan<br>
+Çok şey geçmiş gibi başımdan<br>
+Ah dedim sonra<br>
+Ah!”</p>
+      <h3 class="sub">Daha Sonra</h3>
+      <p>Yürümeye devam ettim. İçimde garip bir his. Bir nehri parmaklarımla kavramaya çalışıyormuşum gibi; hızla kayan bir yıldızı takip etmeye çalışıyor gibi; uykudan yeni uyanmışım da zihnimden koşar adım uzaklaşan bir rüyayı hatırlamaya çalışıyor gibi; dilimin ucundaki kelimeler gibi…</p>
+      <p>Onu gördüm. Asırlık mezar taşına kucağında en az onun kadar eski bastonuyla yaslanmış ihtiyar kadın. İlerledikçe bir ses daha. İhtiyar kadının kırılgan görünüşünün aksine alabildiğine güçlü ve yoğun bir mırıltı. Biraz daha yaklaşıyorum. Ayak seslerimi duymalıydı, duymuyor. Mırıltı gittikçe artıyor. Servilerin yaprakları tam o sırada esen kuvvetli bir rüzgârla hışırdıyor: Huu…</p>
+      <p>Bir dakika yoksa ah mı?</p>
+      <p>Biraz daha yaklaşıyorum. Artık yanındayım. Eğiliyorum, kadının gözleri açık. Yüzlerce yıl önce granitten yapılmış tanrıça heykellerini andırıyor yüzü. Hayret, hem granit kadar sert hem de esrarengiz bir şeffaflık hâkim yüzünün görünen kısmına. Kirpikleri hafifçe ıslanmış. Gözlerini gözlerime dikiyor. Bir kere kırpıyor. Başımı biraz daha yaklaştırıyorum. Kalbim deli gibi atıyor. İşte diyor içimde bir ses: Şehrin sırrını arıyordun, karşısındasın.</p>
+      <p>Ben son adımımı atıp iyice yaklaşırken kadın vücudunu hiç hareket ettirmeden, usulca yüzünü örten peçeyi indiriyor. Yaşlı dudaklarına bakıyorum, deminden beri duyduğum mırıltının kaynağı orası:</p>
+      <p>“Ah…”</p>
+      <p>Ne olduğunu nasıl olduğunu anlamadan yere çöküyorum. Yüreğimde tarifsiz bir kabarma. Kadının yanı başına oturup ben de sırtımı mezar taşına yaslıyorum. “Çok şey geçmiş gibi başımdan.” Hazırım. Duyuyorum. Serviler, rüzgâr, ben ve kadın bir ağızdan iç çekiyoruz:</p>
+      <p>“Ah…”</p>
+      <p>Bir dakika yoksa “hu” mu?</p>
+    </div>
+    <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-tuhaf"><span>Önceki</span>Tuhaf Olan Onlar</a><span></span></nav>
+  </article>
+</section>
+
+<section class="view" id="programlar" hidden>
+    <header class="vh">
+      <span class="sec">§&#8202;06</span>
       <h1>Programlar</h1>
       <p class="sub">Televizyon programları ve söyleşi dizileri.</p>
     </header>
@@ -1349,7 +1743,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
 
 <section class="view" id="yazilanlar" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;06</span>
+      <span class="sec">§&#8202;07</span>
       <h1>Hakkında yazılanlar</h1>
       <p class="sub">Ansiklopedi maddesi, kitap bölümleri, tezler, makaleler, eleştiriler, söyleşiler ve haberler: 59 kayıt.</p>
     </header>
@@ -1451,7 +1845,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
 
 <section class="view" id="basin" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;07</span>
+      <span class="sec">§&#8202;08</span>
       <h1>Basın dosyası</h1>
       <p class="sub">Biyografi metinleri, fotoğraflar ve kitap kapakları. Serbestçe kullanılabilir; fotoğraflarda yazarın adını anmanız yeterli.</p>
     </header>
@@ -1489,13 +1883,13 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
         <li><a href="press/kapak-anlat.jpg" download><img src="covers/anlat.jpg" width="440" height="688" alt="" loading="lazy"><span>Anlat Onlara</span></a></li>
       </ul>
     </div>
-    <p class="note">Uzun biyografi için <a href="#biyografi">§&#8202;01</a>; söyleşi ve etkinlik talepleri için <a href="#iletisim">§&#8202;09</a>.</p>
+    <p class="note">Uzun biyografi için <a href="#biyografi">§&#8202;01</a>; söyleşi ve etkinlik talepleri için <a href="#iletisim">§&#8202;10</a>.</p>
   </div>
 </section>
 
 <section class="view" id="english" lang="en" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;08</span>
+      <span class="sec">§&#8202;09</span>
       <h1>English</h1>
       <p class="sub">For publishers, festivals and translators.</p>
     </header>
@@ -1564,12 +1958,12 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       </ul>
     </div>
   </div>
-  <p class="note">Translation rights and festival invitations: <a href="mailto:aertugrul1@gmail.com">aertugrul1@gmail.com</a>. A press kit with photographs and covers is in <a href="#basin">§&#8202;07</a>.</p>
+  <p class="note">Translation rights and festival invitations: <a href="mailto:aertugrul1@gmail.com">aertugrul1@gmail.com</a>. A press kit with photographs and covers is in <a href="#basin">§&#8202;08</a>.</p>
 </section>
 
 <section class="view wide" id="iletisim" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;09</span>
+      <span class="sec">§&#8202;10</span>
       <h1>İletişim</h1>
       
     </header>
@@ -1598,18 +1992,19 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
   var links = document.querySelectorAll('.toc a[data-view]');
   function show(scroll) {
     var h = decodeURIComponent((location.hash || '').slice(1)), piece = null;
-    if (/^s-[a-z]+$/.test(h) && document.getElementById(h)) { piece = h; h = 'sehirler'; }
+    if (/^[sr]-[a-z]+$/.test(h) && document.getElementById(h)) { piece = h; h = h.charAt(0) === 's' ? 'sehirler' : 'resimli'; }
     if (views.indexOf(h) < 0) h = 'biyografi';
-    var ps = document.querySelectorAll('#sehirler .piece');
+    var ps = document.querySelectorAll('.piece');
     for (var j = 0; j < ps.length; j++) ps[j].hidden = (ps[j].id !== piece);
-    document.querySelector('#sehirler .s-index').hidden = !!piece;
+    var ix = document.querySelectorAll('.s-index');
+    for (var k = 0; k < ix.length; k++) ix[k].hidden = !!piece;
     views.forEach(function (v) { document.getElementById(v).hidden = (v !== h); });
     for (var i = 0; i < links.length; i++) {
       var on = links[i].getAttribute('data-view') === h;
       if (on) { links[i].setAttribute('aria-current', 'page'); if (links[i].scrollIntoView && window.innerWidth <= 900) links[i].scrollIntoView({block: 'nearest', inline: 'center'}); }
       else links[i].removeAttribute('aria-current');
     }
-    document.title = (piece ? document.querySelector('#' + piece + ' .pt').textContent + ' · ' : h === 'biyografi' ? '' : document.querySelector('#' + h + ' h1').textContent + ' · ') + 'Aykut Ertuğrul';
+    document.title = (piece ? document.querySelector('#' + piece + ' .pt').textContent.replace(/\*$/, '') + ' · ' : h === 'biyografi' ? '' : document.querySelector('#' + h + ' h1').textContent + ' · ') + 'Aykut Ertuğrul';
     if (scroll) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', function () { show(true); });
