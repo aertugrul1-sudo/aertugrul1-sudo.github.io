@@ -508,7 +508,8 @@ h2::before{content:"— ";color:var(--accent)}
 .btn{font:500 .72rem/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:none;border:1px solid var(--ink);padding:.5rem .7rem;cursor:pointer}
 .btn:hover{background:var(--ink);color:var(--paper)}
 .btn.ok{border-color:var(--accent);color:var(--accent);background:none}
-.photos{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:1rem;align-items:end}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem 1rem;align-items:start}
+.photos a.wide{grid-column:span 2}
 .photos a{text-decoration:none;display:block}
 .photos img{display:block;width:100%;height:auto;background:var(--panel)}
 .dl{display:block;margin-top:.45rem;font-family:var(--ui);font-size:.75rem;color:var(--muted)}
@@ -566,7 +567,8 @@ h2::before{content:"— ";color:var(--accent)}
  .cv{padding:.45rem .4rem}.cv-a{font-size:.4rem}.cv-t{font-size:.68rem}
  .bk h3{font-size:1.3rem}
  .rows li{grid-template-columns:minmax(0,1fr)}
- .photos{grid-template-columns:minmax(0,1fr)}
+ .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photos a.wide{grid-column:1/-1}
  .enb{grid-template-columns:4.5rem minmax(0,1fr)}
  .blank::before{white-space:normal;width:80%;text-align:center}
 }
@@ -1899,7 +1901,10 @@ Ah!”</p>
       <h2>Fotoğraflar</h2>
       <div class="photos">
         <a href="press/aykut-ertugrul-portre.jpg" download><img src="aykut-ertugrul.jpg" width="880" height="1100" alt="Aykut Ertuğrul, siyah beyaz portre" loading="lazy"><span class="dl">Portre · 1553×1942 · indir</span></a>
-        <a href="press/aykut-ertugrul-soylesi.jpg" download><img src="press/aykut-ertugrul-soylesi.jpg" width="2400" height="1597" alt="Aykut Ertuğrul bir söyleşide" loading="lazy"><span class="dl">Söyleşide · 2400×1597 · indir</span></a>
+        <a class="wide" href="press/aykut-ertugrul-soylesi.jpg" download><img src="press/aykut-ertugrul-soylesi.jpg" width="2400" height="1597" alt="Aykut Ertuğrul bir söyleşide" loading="lazy"><span class="dl">Söyleşide · 2400×1597 · indir</span></a>
+        <a href="press/aykut-ertugrul-soylesi-2.jpg" download><img src="press/k/aykut-ertugrul-soylesi-2.jpg" width="600" height="900" alt="Aykut Ertuğrul bir kitapçıdaki söyleşide, elinde açık bir kitap ve dolma kalemle konuşurken" loading="lazy"><span class="dl">Söyleşide · 1066×1600 · indir</span></a>
+        <a href="press/aykut-ertugrul-portre-2.jpg" download><img src="press/k/aykut-ertugrul-portre-2.jpg" width="675" height="900" alt="Aykut Ertuğrul, siyah gömlekle, loş ışıklı bir restoranda masada" loading="lazy"><span class="dl">Portre, iç mekân · 1800×2400 · indir</span></a>
+        <a href="press/aykut-ertugrul-portre-3.jpg" download><img src="press/k/aykut-ertugrul-portre-3.jpg" width="675" height="900" alt="Aykut Ertuğrul, gülümseyerek, ahşap ve tuğla bir avluda masada oturuyor" loading="lazy"><span class="dl">Portre, dış mekân · 1800×2400 · indir</span></a>
       </div>
     </div>
     <div>
