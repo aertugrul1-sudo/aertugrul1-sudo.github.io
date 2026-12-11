@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitaplar · Aykut Ertuğrul</title>
+<meta name="description" content="Beş öykü kitabı, üç deneme, bir çocuk kitabı ve dört ortak öykü kitabı. Bir yazarın ilk kitabını dikkatle inceleyen “örnek okur”, orada onun kalan ömrü…">
+<meta name="author" content="Aykut Ertuğrul">
+<link rel="canonical" href="https://aykutertugrul.com/kitaplar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aykut Ertuğrul">
+<meta property="og:title" content="Kitaplar · Aykut Ertuğrul">
+<meta property="og:description" content="Beş öykü kitabı, üç deneme, bir çocuk kitabı ve dört ortak öykü kitabı. Bir yazarın ilk kitabını dikkatle inceleyen “örnek okur”, orada onun kalan ömrü…">
+<meta property="og:url" content="https://aykutertugrul.com/kitaplar/">
+<meta property="og:image" content="https://aykutertugrul.com/aykut-ertugrul.jpg">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary">
+
+<style>
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-wdth-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Newsreader";font-style:normal;font-display:swap;font-weight:200 800;src:url(/fonts/newsreader-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Newsreader";font-style:normal;font-display:swap;font-weight:200 800;src:url(/fonts/newsreader-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Newsreader";font-style:italic;font-display:swap;font-weight:200 800;src:url(/fonts/newsreader-latin-ext-opsz-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Newsreader";font-style:italic;font-display:swap;font-weight:200 800;src:url(/fonts/newsreader-latin-opsz-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* Dipnot: kitap gibi bir site. Solda içindekiler, sağda metin; her bölüm bir paragraf işaretiyle açılır.
+   Kâğıt grisi, mürekkep siyahı, tek kırmızı yıldız. */
+:root{--paper:#f2f1ed;--ink:#111110;--muted:#6d6c67;--rule:#d6d4cd;--panel:#e6e4de;--accent:#d7261e;
+--ui:"Archivo","Helvetica Neue",Arial,sans-serif;--body:"Newsreader","Iowan Old Style",Georgia,"Times New Roman",serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#121211;--ink:#ecebe6;--muted:#9a9993;--rule:#2c2c2a;--panel:#1d1d1b;--accent:#ff5a4a;color-scheme:dark}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.62;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--muted);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+[hidden]{display:none!important}
+.en{display:none!important}
+::selection{background:var(--accent);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* frame */
+.page{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:0 clamp(2rem,5vw,5rem);max-width:84rem;margin:0 auto;padding-inline:clamp(1.15rem,4vw,3rem)}
+.side{position:sticky;top:0;align-self:start;height:100vh;height:100dvh;display:flex;flex-direction:column;padding-block:clamp(1.75rem,4vw,3rem) 2rem}
+.name{display:block;text-decoration:none;font-size:1.75rem;line-height:1.02;font-weight:400;letter-spacing:-.015em}
+.name i{font-style:italic}
+.name:hover{color:inherit}
+.name sup{color:var(--accent);font-size:.6em;margin-left:.06em;font-style:normal}
+.role{margin:.55rem 0 0;font-family:var(--ui);font-size:.78rem;line-height:1.4;color:var(--muted);font-stretch:88%}
+.toc{margin-top:clamp(2.25rem,7vh,4.5rem)}
+.toc .cap{display:block;font-family:var(--ui);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
+.toc ol{margin:0;padding:0;list-style:none}
+.toc a{display:flex;align-items:baseline;gap:.6rem;padding:.28rem 0;text-decoration:none;font-size:1.02rem;line-height:1.3}
+.toc .no{font-family:var(--ui);font-size:.72rem;font-variant-numeric:tabular-nums;color:var(--muted);width:1.3rem;flex:none}
+.toc .lb{flex:none}
+.toc a::after{content:"";flex:1;min-width:1rem;border-bottom:1px dotted var(--rule);transform:translateY(-.25em);order:2}
+.toc .lb{order:1}
+.toc a[aria-current="page"]{font-style:italic}
+.toc a[aria-current="page"] .no{color:var(--accent)}
+.toc a[aria-current="page"]::after{border-bottom-color:var(--ink)}
+.side .mark{margin-top:auto;font-family:var(--ui);font-size:.72rem;line-height:1.5;color:var(--muted)}
+.side .mark a{text-decoration:none}
+
+main{min-width:0;padding-block:clamp(1.75rem,4vw,3rem) 0}
+.view{padding-bottom:clamp(3.5rem,9vw,7rem);max-width:46rem}
+.view.wide{max-width:58rem}
+
+/* section head */
+.vh{margin-bottom:clamp(2rem,5vw,3.5rem);padding-bottom:clamp(1.25rem,3vw,2rem);border-bottom:1px solid var(--ink)}
+.vh .sec{display:block;font-family:var(--ui);font-size:.78rem;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.vh h1{margin:.35rem 0 0;font-weight:300;font-style:italic;font-size:clamp(2.6rem,7vw,5rem);line-height:.98;letter-spacing:-.025em;text-wrap:balance}
+.vh .sub{margin:1rem 0 0;max-width:34rem;color:var(--muted);font-size:1.05rem;line-height:1.5}
+h2{margin:0 0 1.1rem;font-family:var(--ui);font-weight:500;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h2::before{content:"— ";color:var(--accent)}
+
+/* bio */
+.bio{display:grid;grid-template-columns:minmax(0,1fr) 13rem;gap:2rem clamp(1.5rem,4vw,3rem);align-items:start}
+.bio p{margin:0 0 1.05em}
+.bio p:first-child::first-letter{float:left;font-size:4.1em;line-height:.82;font-style:italic;font-weight:300;padding:.06em .08em 0 0}
+.fig{margin:0}
+.fig img{display:block;width:100%;height:auto;background:var(--panel);filter:grayscale(1)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem clamp(2rem,4vw,3.5rem);margin-top:clamp(2.5rem,6vw,4rem);padding-top:clamp(1.75rem,4vw,2.5rem);border-top:1px solid var(--rule)}
+.list{margin:0;padding:0;list-style:none;display:grid;gap:1.05rem}
+.list .yr{display:block;font-family:var(--ui);font-size:.75rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.list .t{display:block;font-size:1.08rem;line-height:1.35}
+.list .n{display:block;font-size:.95rem;line-height:1.45;color:var(--muted)}
+
+/* books */
+.shelf{padding-top:clamp(1.25rem,3vw,2rem);margin-top:clamp(2.25rem,5vw,3.5rem);border-top:1px solid var(--rule)}
+.shelf:first-child{margin-top:0;border-top:0;padding-top:0}
+.book{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem clamp(1.25rem,4vw,2.25rem);align-items:start;padding-block:1.4rem}
+.book+.book{border-top:1px dotted var(--rule)}
+.cover{display:block;width:100%;height:auto;background:var(--panel);box-shadow:0 0 0 1px var(--rule),0 .6rem 1.2rem -.7rem rgba(0,0,0,.4)}
+.cv{aspect-ratio:2/3;display:flex;flex-direction:column;justify-content:space-between;padding:.7rem .65rem;overflow:hidden}
+.cv-a{font-family:var(--ui);font-size:.54rem;letter-spacing:.12em;text-transform:uppercase}
+.cv-t{font-size:1rem;line-height:1.12;font-style:italic;overflow-wrap:anywhere;hyphens:auto}
+.cv.f{background:var(--ink);color:var(--paper)}.cv.e{background:var(--panel);color:var(--ink)}.cv.c{background:var(--accent);color:#fff}.cv.k{border:1px solid var(--ink);color:var(--ink)}
+.bk h3{margin:0;font-size:1.55rem;line-height:1.15;font-weight:400;font-style:italic;text-wrap:balance}
+.bk .meta{margin:.3rem 0 .8rem;font-family:var(--ui);font-size:.75rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.bk p{margin:0}
+.blurb p+p{margin-top:.75em}
+.blurb p.hook{font-style:italic}
+.bk .bnote{margin-top:.8rem;font-family:var(--ui);font-size:.8rem;line-height:1.45}
+.bk .bnote::before{content:"* ";color:var(--accent)}
+.bk .more{margin-top:.6rem;font-family:var(--ui);font-size:.8rem;color:var(--muted)}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:0 1rem;align-items:baseline;padding:.6rem 0}
+.rows li+li{border-top:1px dotted var(--rule)}
+.rows .yr{font-family:var(--ui);font-size:.8rem;color:var(--muted)}
+.rows .t{display:block;font-size:1.12rem;line-height:1.35}
+.rows .n{display:block;font-size:.95rem;color:var(--muted)}
+.note{margin:2rem 0 0;font-size:.95rem;color:var(--muted)}
+
+/* şehirler ve şeyler */
+.s-toc{margin:0;padding:0;list-style:none}
+.s-toc a{display:flex;align-items:baseline;gap:.9rem;padding:.62rem 0;text-decoration:none;font-size:1.3rem;line-height:1.25;border-bottom:1px dotted var(--rule)}
+.s-toc .no{flex:none;width:2.6rem;font-family:var(--ui);font-size:.72rem;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.s-toc a:hover .lb{font-style:italic}
+.ph{margin-bottom:clamp(1.5rem,4vw,2.5rem);padding-bottom:clamp(1rem,3vw,1.5rem);border-bottom:1px solid var(--ink)}
+.kick{display:inline-block;font-family:var(--ui);font-size:.74rem;letter-spacing:.08em;color:var(--accent);text-decoration:none}
+.kick:hover{text-decoration:underline}
+.pt{margin:.4rem 0 0;font-family:var(--body);font-weight:300;font-style:italic;font-size:clamp(2.1rem,5.5vw,3.6rem);line-height:1.02;letter-spacing:-.02em;text-transform:none;color:var(--ink);text-wrap:balance}
+.pt::before{content:none}
+.plate{margin:0 auto clamp(1.75rem,4vw,2.75rem);max-width:26rem}
+.plate svg{display:block;width:100%;height:auto}
+.r-toc{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:clamp(1.5rem,4vw,2.5rem) clamp(1.25rem,3vw,2rem)}
+.r-toc a{display:grid;grid-template-columns:auto 1fr;gap:.7rem .75rem;align-items:baseline;text-decoration:none;font-size:1.22rem;line-height:1.22}
+.r-toc .th{grid-column:1/-1;display:block;aspect-ratio:4/3;padding:.5rem;background:var(--panel);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:3px;margin:4px}
+.r-toc img{display:block;width:100%;height:100%;object-fit:contain}
+.r-toc .no{font-family:var(--ui);font-size:.72rem;letter-spacing:.06em;color:var(--accent)}
+.r-toc a:hover .lb{font-style:italic}
+.photo{margin:0 0 clamp(1.75rem,4vw,2.75rem);max-width:46rem}
+.photo .mat{display:block;padding:clamp(.6rem,1.6vw,1rem);background:var(--panel);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:4px;margin:5px}
+.photo img{display:block;width:100%;height:auto;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.photo.tall{max-width:25rem}
+.prose h3.sub{margin:2.2em 0 1em;font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.prose h3.sub:first-child{margin-top:0}
+.prose p.verse{padding-left:1.6em;font-style:italic}
+.photo.end{margin-top:clamp(1.25rem,3vw,2rem);margin-bottom:0}
+.photo figcaption{margin-top:.95rem;font-family:var(--ui);font-size:.74rem;line-height:1.45;color:var(--muted)}
+.pt .fm{font-style:normal;font-size:.5em;vertical-align:.75em;margin-left:.08em;color:var(--accent);text-decoration:none}
+.fnote{max-width:38rem;margin:clamp(1.5rem,4vw,2.25rem) 0 0;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.8rem;line-height:1.55;color:var(--muted)}
+.fnote::before{content:"* ";color:var(--accent)}
+.po-intro{margin-bottom:clamp(2rem,5vw,3rem)}
+.po-h{margin:0 0 1rem;padding-bottom:.6rem;border-bottom:1px solid var(--rule);font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.po-h::before{content:none}
+.po-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:clamp(1.5rem,4vw,2.5rem)}
+.po-list li{display:grid;grid-template-columns:8.5rem 1fr;gap:1.1rem;align-items:start}
+.po-cv img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.po-meta{display:grid;gap:.25rem;align-content:start}
+.po-no{font-size:1.3rem;line-height:1.2}
+.po-dt{font-family:var(--ui);font-size:.74rem;letter-spacing:.06em;color:var(--accent)}
+.po-n{margin-top:.35rem;font-size:.98rem;line-height:1.45;color:var(--muted)}
+.po-dl{margin-top:.6rem;font-family:var(--ui);font-size:.82rem}
+.po-sz{font-family:var(--ui);font-size:.7rem;color:var(--muted)}
+.prose{max-width:38rem;font-size:1.2rem;line-height:1.68}
+.prose p{margin:0 0 1.05em;hanging-punctuation:first}
+.prose p.sms{font-family:var(--ui);font-size:.82rem;line-height:1.5;letter-spacing:.02em;padding:.7rem .9rem;background:var(--panel);margin-bottom:.6rem}
+.prose strong{font-weight:600}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2rem;margin-top:clamp(2.5rem,6vw,4rem);padding-top:1.25rem;border-top:1px solid var(--rule);max-width:38rem;font-size:1.05rem;line-height:1.3}
+.pn a{text-decoration:none}
+.pn .up{grid-column:1/-1;font-family:var(--ui);font-size:.74rem;letter-spacing:.08em;color:var(--accent)}
+.pn .up::before{content:"← "}
+.pn span span,.pn a span{display:block;font-family:var(--ui);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+.pn .nx{text-align:right}
+.pn a:hover{font-style:italic;color:inherit}
+
+/* empty page */
+.blank{position:relative;min-height:22rem;border:1px dotted var(--rule);display:flex;align-items:flex-end;padding:clamp(1.25rem,4vw,2.25rem)}
+.blank::before{content:"Bu sayfa bilerek boş bırakılmıştır.";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;font-style:italic;font-size:clamp(1rem,2.4vw,1.3rem);color:var(--muted)}
+.blank p{margin:0;max-width:30rem;font-family:var(--ui);font-size:.82rem;line-height:1.5;color:var(--muted)}
+.blank p::before{content:"* ";color:var(--accent)}
+.blank.bare{min-height:9rem}.blank.bare::before{content:none}
+
+/* refs */
+.refs{margin:0;padding:0;list-style:none;display:grid;gap:.95rem}
+.refs li{font-size:1.06rem;line-height:1.4}
+.refs .src{display:block;font-family:var(--ui);font-size:.78rem;line-height:1.45;color:var(--muted)}
+
+/* press */
+.kit{display:grid;gap:clamp(2.25rem,5vw,3.25rem)}
+.copy{position:relative;padding:1.1rem 1.25rem 1.25rem;background:var(--panel)}
+.copy p{margin:0;font-size:1.02rem;line-height:1.55}
+.copy .bar{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.6rem;font-family:var(--ui);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.btn{font:500 .72rem/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:none;border:1px solid var(--ink);padding:.5rem .7rem;cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.ok{border-color:var(--accent);color:var(--accent);background:none}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem 1rem;align-items:start}
+.photos a.wide{grid-column:span 2}
+.photos a{text-decoration:none;display:block}
+.photos img{display:block;width:100%;height:auto;background:var(--panel)}
+.dl{display:block;margin-top:.45rem;font-family:var(--ui);font-size:.75rem;color:var(--muted)}
+.photos a:hover .dl{color:var(--accent)}
+.covers{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(6.5rem,1fr));gap:1.25rem 1rem}
+.covers a{text-decoration:none;display:block}
+.covers img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;background:var(--panel);box-shadow:0 0 0 1px var(--rule)}
+.covers span{display:block;margin-top:.4rem;font-family:var(--ui);font-size:.7rem;line-height:1.3;color:var(--muted)}
+.covers a:hover span{color:var(--accent)}
+
+/* english */
+#english p{margin:0 0 1.05em}
+.enb-list{margin:0;padding:0;list-style:none}
+.enb{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:1.25rem;align-items:start;padding-block:1.25rem}
+.enb+.enb{border-top:1px dotted var(--rule)}
+.enb h3{margin:0 0 .35rem;font-size:1.3rem;line-height:1.2;font-weight:400;font-style:italic}
+.enb h3 .yr{font-style:normal;font-family:var(--ui);font-size:.75rem;color:var(--muted);margin-left:.35rem}
+#english .enb p{margin:0;font-size:1rem;line-height:1.55}
+#english .enb .bnote{margin-top:.5rem;font-family:var(--ui);font-size:.78rem}
+#english .enb .bnote::before{content:"* ";color:var(--accent)}
+.plain{margin:0;padding:0;list-style:none;display:grid;gap:.6rem}
+.plain .yr{font-family:var(--ui);font-size:.75rem;color:var(--muted);margin-right:.6rem;font-variant-numeric:tabular-nums}
+.plain .n{display:block;color:var(--muted);font-size:.95rem}
+.en-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem;margin-top:clamp(2.25rem,5vw,3.5rem);padding-top:clamp(1.5rem,4vw,2.25rem);border-top:1px solid var(--rule)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:2.5rem clamp(2rem,5vw,4rem);align-items:start}
+.ch{margin:0;padding:0;list-style:none;display:grid;gap:1.5rem}
+.ch .k{display:block;font-family:var(--ui);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.ch .v{display:block;font-size:clamp(1.45rem,3.2vw,2.15rem);line-height:1.25;font-style:italic;overflow-wrap:anywhere}
+.contact .hint{margin:2rem 0 0;color:var(--muted);max-width:30rem}
+
+/* foot */
+.foot{margin-top:0;padding:1.25rem 0 2.5rem;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;font-family:var(--ui);font-size:.72rem;color:var(--muted);max-width:58rem}
+.foot .star{color:var(--accent)}
+
+@media (max-width:900px){
+ .page{grid-template-columns:minmax(0,1fr)}
+ .side{position:static;height:auto;padding-bottom:0}
+ .toc{margin:1.5rem calc(-1*clamp(1.15rem,4vw,3rem)) 0;border-block:1px solid var(--ink)}
+ .toc .cap,.side .mark{display:none}
+ .toc ol{display:flex;overflow-x:auto;scrollbar-width:none;padding-inline:clamp(1.15rem,4vw,3rem);gap:1.25rem}
+ .toc ol::-webkit-scrollbar{display:none}
+ .toc a{white-space:nowrap;padding:.7rem 0;font-size:.98rem;gap:.35rem}
+ .toc .no{width:auto}
+ .toc a::after{display:none}
+ main{padding-top:2rem}
+ .bio,.contact{grid-template-columns:minmax(0,1fr)}
+ .bio .fig{max-width:16rem;order:-1}
+ .contact .fig{max-width:18rem}
+}
+@media (max-width:560px){
+ .facts,.en-cols{grid-template-columns:minmax(0,1fr)}
+ .book{grid-template-columns:5.5rem minmax(0,1fr)}
+ .cv{padding:.45rem .4rem}.cv-a{font-size:.4rem}.cv-t{font-size:.68rem}
+ .bk h3{font-size:1.3rem}
+ .rows li{grid-template-columns:minmax(0,1fr)}
+ .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photos a.wide{grid-column:1/-1}
+ .enb{grid-template-columns:4.5rem minmax(0,1fr)}
+ .blank::before{white-space:normal;width:80%;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<aside class="side">
+  <a class="name" href="/">Aykut<br><i>Ertuğrul</i><sup>*</sup></a>
+  <p class="role">Öykü yazarı, editör, yayıncı.<br>Post Öykü'nün yayın yönetmeni.</p>
+  <nav class="toc" aria-label="İçindekiler">
+    <span class="cap">İçindekiler</span>
+    <ol>
+      <li><a href="/" data-view="biyografi"><span class="no">01</span><span class="lb">Biyografi</span></a></li>
+      <li><a href="/english/" data-view="english"><span class="no">02</span><span class="lb">English</span></a></li>
+      <li><a href="/kitaplar/" data-view="kitaplar" aria-current="page"><span class="no">03</span><span class="lb">Kitaplar</span></a></li>
+      <li><a href="/programlar/" data-view="programlar"><span class="no">04</span><span class="lb">Programlar</span></a></li>
+      <li><a href="/post-oyku/" data-view="postoyku"><span class="no">05</span><span class="lb">Post Öykü</span></a></li>
+      <li><a href="/hakkinda-yazilanlar/" data-view="yazilanlar"><span class="no">06</span><span class="lb">Hakkında yazılanlar</span></a></li>
+      <li><a href="/basin-dosyasi/" data-view="basin"><span class="no">07</span><span class="lb">Basın dosyası</span></a></li>
+      <li><a href="/sehirler-ve-seyler/" data-view="sehirler"><span class="no">08</span><span class="lb">Şehirler ve Şeyler</span></a></li>
+      <li><a href="/resimli-hikayeler/" data-view="resimli"><span class="no">09</span><span class="lb">Resimli Hikâyeler Antolojisi</span></a></li>
+      <li><a href="/seyir-gunlugu/" data-view="seyir"><span class="no">10</span><span class="lb">Seyir Günlüğü</span></a></li>
+      <li><a href="/iletisim/" data-view="iletisim"><span class="no">11</span><span class="lb">İletişim</span></a></li>
+    </ol>
+  </nav>
+  <p class="mark"><span style="color:var(--accent)">*</span> Mümkün sayfaların en iyisi.<br>İstanbul, 2026</p>
+</aside>
+
+<main>
+
+<section class="view" id="kitaplar">
+    <header class="vh">
+      <span class="sec">§&#8202;03</span>
+      <h1>Kitaplar</h1>
+      <p class="sub">Beş öykü kitabı, üç deneme, bir çocuk kitabı ve dört ortak öykü kitabı.</p>
+    </header>
+    <div class="shelf">
+      <h2><span class="tr">Öykü</span><span class="en" lang="en">Short fiction</span></h2>
+      <article class="book">
+        <img class="cover" src="/covers/keyfekader.jpg" width="440" height="689" alt="Keyfekader Kahvesi kitap kapağı">
+        <div class="bk">
+          <h3>Keyfekader Kahvesi</h3>
+          <p class="meta"><span class="tr">2011 · 124 sayfa</span><span class="en" lang="en">2011 · 124 pages</span></p>
+          <div class="blurb tr"><p>Bir yazarın ilk kitabını dikkatle inceleyen “örnek okur”, orada onun kalan ömrü boyunca yazdıklarının izlerini de bulabilir. Keyfekader Kahvesi işte bu yüzden Aykut Ertuğrul'un, öykülerinde etrafında dolaşıp durduğu temaların en saf hâlde bulunabileceği kitaptır.</p><p>Labirentler, birbirine bakan aynalar, Doğu ve Batı edebiyatının klasik metinleriyle kurulan akrabalık bağları, kahramanlık, deliliğin sınırları, rüyalar ve bütün bu hikâyeleri bir sis gibi kuşatan ölüm, ayrılık ve kader…</p><p class="hook">“Hamle sırası bende! Başından beri kaçıp durduğum, görmezden geldiğim bu çetrefil oyunun zoraki oyuncusuyum artık. Kaçacak yerim yok. Kâtip ile Kara Köpek avluda sabırsızca volta atıyor, kararımı bekliyorlar. Ayak sesleri: Biri serseri bir kurşunun ete saplanışı gibi hoyrat ve tok, diğeri keskin bir kılıcın, ipek bir eşarbı ortadan ikiye ayırışı kadar tekinsiz, yumuşak… Bir an önce karar vermeliyim.”</p></div><div class="blurb en" lang="en"><p>The “model reader” who studies a writer's first book closely may find there the traces of everything the writer will go on to write. That is why Keyfekader Kahvesi is the book in which the themes Aykut Ertuğrul keeps circling in his stories can be found in their purest form.</p><p>Labyrinths, mirrors facing one another, ties of kinship with the classic texts of Eastern and Western literature, heroism, the borders of madness, dreams, and, wrapped around all these stories like a fog, death, parting and fate…</p><p class="hook">“It is my move! I am now the reluctant player of this tangled game I have run from and ignored from the start. There is nowhere left to run. The Scribe and the Black Dog pace the courtyard impatiently, waiting for my decision. Their footsteps: one coarse and heavy, like a stray bullet sinking into flesh; the other soft and uncanny, like a sharp sword parting a silk scarf in two… I must decide, and soon.”</p></div>
+          <p class="bnote"><span class="tr">Ömer Seyfettin Öykü Ödülü</span><span class="en" lang="en">Ömer Seyfettin Short Story Award</span></p>
+          <p class="more"><a href="https://www.ketebe.com/keyfekader-kahvesi"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/mumkun.jpg" width="440" height="690" alt="Mümkün Öykülerin En İyisi kitap kapağı">
+        <div class="bk">
+          <h3>Mümkün Öykülerin En İyisi</h3>
+          <p class="meta"><span class="tr">2013 · 112 sayfa</span><span class="en" lang="en">2013 · 112 pages</span></p>
+          <div class="blurb tr"><p class="hook">Bu dünya, mümkün dünyaların en iyisi mi? Gazzâlî'nin ve Leibniz'in yüzyıllar önce sorduğu soru, bu kez öyküye soruluyor.</p><p class="hook">“Güneş Yaralarımızı Yakıyor” bölümünde bugünün yaraları açılır. “İntihaller, İhtimaller ve Başka Acayip Şeyler”de ise yolları çatallanan bir bahçede kör bir kuyu bekler; Yedi Uyurlar, Habil ile Kabil, Yusuf'un hikâyesi oyunbaz bir anlatıcının elinde yeniden kurulur.</p><p>Okura doğrudan seslenen, kurmacayla oynarken hakikatten vazgeçmeyen öyküler.</p></div><div class="blurb en" lang="en"><p class="hook">Is this the best of all possible worlds? The question al-Ghazali and Leibniz asked centuries ago is now put to the short story.</p><p>In “Güneş Yaralarımızı Yakıyor” the wounds of the present are opened. In “İntihaller, İhtimaller ve Başka Acayip Şeyler” a blind well waits in a garden of forking paths, and the Seven Sleepers, Cain and Abel and the story of Joseph are rebuilt by a playful narrator.</p><p>Stories that speak straight to the reader and play with fiction without giving up on truth.</p></div>
+          <p class="bnote"><span class="tr">Türkiye Yazarlar Birliği 2013 Yılın Hikâye Kitabı · Farsçaya çevrildi</span><span class="en" lang="en">Writers' Union of Türkiye Story Book of 2013 · Translated into Persian</span></p>
+          <p class="more"><a href="https://www.ketebe.com/mumkun-oykulerin-en-iyisi"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/ikidunya.jpg" width="440" height="686" alt="İki Dünyanın Ustası kitap kapağı">
+        <div class="bk">
+          <h3>İki Dünyanın Ustası</h3>
+          <p class="meta"><span class="tr">2014 · 124 sayfa</span><span class="en" lang="en">2014 · 124 pages</span></p>
+          <div class="blurb tr"><p class="hook">Bir yolculuğu dinlemeye değil, bir yolculuğa çıkmaya çağrılıyorsunuz.</p><p>Denizler, kuyular, her kum fırtınasında biraz daha büyüyen bir çöl ve Babil Kütüphanesi'nin bitmeyen rafları. Babasını arayan yaşlı bir oğul, avıyla yer değiştiren bir avcı, Hasret Kuyusu'nun başında bekleyenler… Dede Korkut ile Joseph K., Hallac ile Raskolnikov, Deli Dumrul ile Don Juan aynı yolda karşılaşır.</p><p>İki Dünyanın Ustası, rüyanın ve uyanıklığın işaretlerini birlikte okuyan, iki dünya arasında yürümeyi göze alanların kitabı.</p></div><div class="blurb en" lang="en"><p class="hook">You are not asked to listen to a journey, but to set out on one.</p><p>Seas, wells, a desert that grows a little with every sandstorm, the endless shelves of the Library of Babel. An old son looking for his father, a hunter who changes places with his prey, those who wait by the Well of Longing… Dede Korkut meets Joseph K., Hallaj meets Raskolnikov, Deli Dumrul meets Don Juan on the same road.</p><p>İki Dünyanın Ustası reads the signs of dream and waking together: a book for those willing to walk between two worlds.</p></div>
+          <p class="bnote"><span class="tr">Farsçaya çevrildi</span><span class="en" lang="en">Translated into Persian</span></p>
+          <p class="more"><a href="https://www.ketebe.com/iki-dunyanin-ustasi"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/baslangic.jpg" width="440" height="709" alt="Başlangıçların Sonsuz Mutluluğu kitap kapağı">
+        <div class="bk">
+          <h3>Başlangıçların Sonsuz Mutluluğu</h3>
+          <p class="meta"><span class="tr">2018 · 138 sayfa</span><span class="en" lang="en">2018 · 138 pages</span></p>
+          <div class="blurb tr"><p>Kökleri çok derinde olan hikâyeler yazıyor Aykut Ertuğrul. Zamanlar arası dolaşan bir gezgine benziyor. Kahramanları seviyor; muhtemelen kendisi bir kahraman ve kendi kahramanlığını bu şekilde gizliyor. Elindeki kılıcı kalem gibi gösterecek kadar mahir bu konuda. Dördüncü öykü kitabında yeni bir serüvene başlıyor. Dinlenmiş, atını mahmuzlamış, kalemini kuşanmış. Başlangıçların Sonsuz Mutluluğu'nu yaşamaya hazır.</p><p>Onun öyküleri; ileri çağırarak geri döndüren, durmanı isteyerek hareket ettiren, susmanı söyleyerek konuşturan harikulade bir çemberdir. Nihayetinde anlamın, dağın zirvesinde kümelenmiş bekleyişini bir çığ gibi okurunun üzerine düşürecek olan sesi de başlangıçların sonsuzluğunda yankılanır durur. Şüphe yok ki, çığın altında kalmak mutluluktur diyenlerin yazarıdır Aykut Ertuğrul.</p></div><div class="blurb en" lang="en"><p>Aykut Ertuğrul writes stories whose roots run very deep. He is like a traveller wandering between ages. He loves heroes; perhaps he is one himself and hides his own heroism this way, skilled enough to make the sword in his hand pass for a pen. In his fourth collection he sets out on a new adventure. Rested, he has spurred his horse and girded on his pen. He is ready to live the endless happiness of beginnings.</p><p>His stories are a marvellous circle that brings you back by calling you forward, sets you moving by asking you to stop, makes you speak by telling you to be silent. And the voice that will at last bring meaning, gathered and waiting on the mountain's peak, down on its reader like an avalanche keeps echoing in the endlessness of beginnings. Without doubt, Aykut Ertuğrul is the writer of those who say that being buried under the avalanche is happiness.</p></div>
+          <p class="more"><a href="https://www.ketebe.com/baslangiclarin-sonsuz-mutlulugu-aykut-ertugrul"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/evrenin.jpg" width="440" height="685" alt="Evrenin Yatışmaz Yapısı ve Diğer Öyküler kitap kapağı">
+        <div class="bk">
+          <h3>Evrenin Yatışmaz Yapısı ve Diğer Öyküler</h3>
+          <p class="meta"><span class="tr">2022 · 164 sayfa</span><span class="en" lang="en">2022 · 164 pages</span></p>
+          <div class="blurb tr"><p>Evrenin Yatışmaz Yapısı'nda Aykut Ertuğrul, okurlarını yine metinlerarası bir şenliğe çağırıyor. Muzip bir başlangıcın neşesini ve beklenmedik bir vedanın kederini aynı anda içinde barındıran bu görkemli şenlik, aslında kim için düzenlendi?</p><p>Yazarın mütemadiyen seslendiği sahici okurlar için mi? Selam vermekten bıkmadığı; cümlelerine, dizelerine hatta eser adlarına musallat olduğu büyük ustalar için mi? Eleştirmenler, akademisyenler ya da çağdaşları için mi? Yoksa bu tuhaf ve rahatsız edici şölenin, düzenleyeni de davetlisi de yalnızca yazarın kendisi mi?</p><p>Maharetini geleneğin coşkulu ve sonsuz ırmağına, muhayyilenin müphemliğine ve şimdiki zamanın insanı hep şaşırtan tekinsiz oyunlarına bağlayan yazarın gerçek niyeti ne? Kim bilir? Belki hepsi, belki hiçbiri.</p><p>Türk öyküsünde fantastik, mitoloji ve postmodernizme dair konularda 2000'li yılların başından beri yazıları, hazırladığı kolektif kitaplar ve öyküleriyle hatırı sayılır çalışmalara imza atan Aykut Ertuğrul, yeni öykü kitabıyla okurun karşısında.</p></div><div class="blurb en" lang="en"><p>In Evrenin Yatışmaz Yapısı Aykut Ertuğrul once again invites his readers to an intertextual festival. This grand festival, which holds at once the joy of a mischievous beginning and the grief of an unexpected farewell: for whom was it really thrown?</p><p>For the genuine readers the author never stops addressing? For the great masters he never tires of greeting, who haunt his sentences, his lines, even his titles? For critics, academics or his contemporaries? Or is this strange, unsettling feast thrown by the author and attended by the author alone?</p><p>What is the real intention of a writer who binds his craft to the exuberant, endless river of tradition, to the ambiguity of the imagination and to the uncanny games of the present that never stop surprising us? Who knows? Perhaps all of them, perhaps none.</p><p>Aykut Ertuğrul, who since the early 2000s has done considerable work on the fantastic, mythology and postmodernism in the Turkish short story through his essays, the collective books he has edited and his own stories, returns to his readers with a new collection.</p></div>
+          <p class="bnote"><span class="tr">Uluslararası Kahramanmaraş Edebiyat Ödülleri 2023, Yılın Öykü Kitabı</span><span class="en" lang="en">International Kahramanmaraş Literature Awards 2023, Short Story Book of the Year</span></p>
+          <p class="more"><a href="https://www.ketebe.com/evrenin-yatismaz-yapisi-ve-diger-oykuler-aykut-ertugrul"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+    </div>
+    <div class="shelf">
+      <h2><span class="tr">Deneme ve eleştiri</span><span class="en" lang="en">Essays and criticism</span></h2>
+      <article class="book">
+        <img class="cover" src="/covers/kusurlu.jpg" width="440" height="680" alt="Kusurlu Rüya kitap kapağı">
+        <div class="bk">
+          <h3>Kusurlu Rüya: Tuhaf Zamanlarda Öykü</h3>
+          <p class="meta"><span class="tr">2019 · 164 sayfa</span><span class="en" lang="en">2019 · 164 pages</span></p>
+          <div class="blurb tr"><p>İnsan neden hikâye anlatma ihtiyacı hisseder? Öykünün kökenleri, doğası bugünün yazarı için imkân mıdır yoksa aşması gereken bir engel mi? Hikâyeyi gören, öyküyü kuran, en sonunda bütün bu birikimi okura emanet eden öykü yazarı, bu modern edebî formla hesaplaşmalı mıdır?</p><p>Aykut Ertuğrul, öykü yazma deneyimini örnekler etrafında tartışarak, bir yandan çağdaş Türk öykücülüğünü yorumlarken, diğer yandan geleneksel dönemin hikâye anlatıcılarının bugünün dünyasındaki anlamı ve karşılığı üzerine düşünüyor. Öykü kuramı ve kitap eleştirisi yazılarını derlediği Kusurlu Rüya'da, kendisine ve okura yönelttiği sorularla içinde yaşadığımız tuhaf zamanlarda hikâyenin ruhunu arıyor.</p></div><div class="blurb en" lang="en"><p>Why do people feel the need to tell stories? Are the origins and nature of the short story an opening for today's writer, or an obstacle to be overcome? Should the story writer, who sees the tale, builds the story and finally entrusts all of it to the reader, settle accounts with this modern literary form?</p><p>Discussing his own experience of writing through examples, Aykut Ertuğrul reads contemporary Turkish short fiction on the one hand and, on the other, reflects on what the storytellers of the traditional age mean and stand for in today's world. In Kusurlu Rüya, which gathers his writings on the theory of the short story and his book criticism, he looks for the soul of the story in the strange times we live in, through the questions he puts to himself and to the reader.</p></div>
+          <p class="bnote"><span class="tr">Poetika dizisi</span><span class="en" lang="en">Poetika series</span></p>
+          <p class="more"><a href="https://www.ketebe.com/kusurlu-ruya"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/bellek.jpg" width="440" height="692" alt="Bellek ve Başka Tuzaklar kitap kapağı">
+        <div class="bk">
+          <h3>Bellek ve Başka Tuzaklar</h3>
+          <p class="meta"><span class="tr">2020 · 128 sayfa</span><span class="en" lang="en">2020 · 128 pages</span></p>
+          <div class="blurb tr"><p>Bellek nedir? Belki insanoğlunun bütün hevesi ve doymak bilmez keşif iştahına rağmen sırrını hâlâ koruyan gizemli bir labirenttir. Belki de içine düşüldükçe derinleşen, ilerledikçe yabanıllaşan bir tuzak. Peki içinde keşif ve tuzakları aynı yoğunlukta barındıran bir insan tekinin “hatırlama” yolculuğu, aynı zamanda yaşanılan zamanın ve dünyanın hafızasından süzülenler değil midir?</p><p>Öyleyse Bellek ve Başka Tuzaklar'da, hapishane duvarlarından şehrin sokaklarına, çay ocaklarından sınır karakollarına, torununa Şehrazat'ın nefesini üfleyen babaannelerden uykusuz yatılı okul öğrencilerine; iyilik, kötülük, aşk ve savaştan, hatırlamak ve unutmaya dair okuyacaklarınız yalnızca Aykut Ertuğrul'un değil, sizin de hikâyeniz sayılmaz mı? Belki öyle.</p></div><div class="blurb en" lang="en"><p>What is memory? Perhaps a mysterious labyrinth that still keeps its secret despite all of humankind's eagerness and its insatiable appetite for discovery. Or perhaps a trap that deepens the further one falls into it and grows wilder the further one goes. And is the journey of “remembering” made by a single person, who holds discovery and traps in equal measure, not also what filters down from the memory of the time and the world they live in?</p><p>Then what you will read in Bellek ve Başka Tuzaklar, from prison walls to city streets, from tea houses to border posts, from grandmothers who breathe Scheherazade's breath into their grandchildren to sleepless boarding-school pupils, about good and evil, love and war, remembering and forgetting: is it not your story too, and not only Aykut Ertuğrul's? Perhaps it is.</p></div>
+          <p class="more"><a href="https://www.ketebe.com/bellek-ve-baska-tuzaklar"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/mogolluklar.jpg" width="440" height="686" alt="Moğolluklar kitap kapağı">
+        <div class="bk">
+          <h3>Moğolluklar: Edebiyat Ülkesine Bir Saldırı</h3>
+          <p class="meta"><span class="tr">2025 · 240 sayfa</span><span class="en" lang="en">2025 · 240 pages</span></p>
+          <div class="blurb tr"><p>Nedir Moğolluk? Bir yakıp yıkma biçimi mi, söze karşı bir saldırı mı? Zihinden geçen yıkıcı bir düşünce, yakıcı bir itiraz sözcüklere dökülmezse yazılan şey yine de Moğolluk olur mu? Moğolluk, önce kendine doğru yapılmış bir taarruzdur. Söylenmezse yok olacak o düşünceyi kurtarmaktır. Yazarın Moğolluklar'da aradığı şey; yaşamın ve edebiyatın büyüsünü, hayretini ve coşkusunu yeniden hatırlatmaktır. Belki yine bir büyüyle; arzuyla, öfkeyle, niyazla, yazıyla, daima yazıyla…</p><p>Moğolluklar, Aykut Ertuğrul'un yaklaşık on yıldır farklı zaman ve mekânlarda kaleme aldığı denemelerden oluşuyor. Türlerarası özellikler de gösteren bu kitap, yazarın edebiyat dünyasına yönelttiği eleştirileri bir araya getiriyor. Bunu yaparken okurunu tetikte tutuyor, rahat ettirmiyor; onu edebiyat ülkesine saldırılarında suç ortağı kılıyor.</p></div><div class="blurb en" lang="en"><p>What is Moğolluk? A way of burning and razing, an assault on speech? If a destructive thought passing through the mind, a scorching objection, is never put into words, is what gets written still Moğolluk? Moğolluk is an offensive aimed first at oneself. It is the rescue of a thought that would vanish if left unsaid. What the author seeks in Moğolluklar is to recall once more the magic, the wonder and the exhilaration of life and literature. Perhaps, again, through a spell: with desire, with anger, with prayer, with writing, always with writing…</p><p>Moğolluklar gathers essays Aykut Ertuğrul has written in different times and places over some ten years. Moving across genres, the book brings together his criticism of the literary world. Along the way it keeps the reader on guard, never lets them settle, and makes them an accomplice in its attacks on the land of literature.</p></div>
+          <p class="bnote"><span class="tr">Pasaj dizisi</span><span class="en" lang="en">Pasaj series</span></p>
+          <p class="more"><a href="https://www.ketebe.com/mogolluklar-aykut-ertugrul"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+    </div>
+    <div class="shelf">
+      <h2><span class="tr">Çocuk kitabı</span><span class="en" lang="en">For children</span></h2>
+      <article class="book">
+        <img class="cover" src="/covers/sonoyuncak.jpg" width="440" height="685" alt="Son Oyuncak Mağarası kitap kapağı">
+        <div class="bk">
+          <h3>Son Oyuncak Mağarası</h3>
+          <p class="meta"><span class="tr">2023 · 108 sayfa</span><span class="en" lang="en">2023 · 108 pages</span></p>
+          <div class="blurb tr"><p class="hook">Ömer, uçmaya bir kere başladı mı tüm mahalleyi, hatta tüm şehri dolaşmadan yere inmek bilmiyor. “İyi de insanlar uçamaz ki,” mi dediniz?</p><p>Evet, insanlar uçamaz. Ama Ömer için bu kural bir süredir geçerli değil. Çünkü o, bir oyuncak mağarası gören, Çikola'yla, Bisküvi'yle, son oyuncak mağarasının sultanıyla ve maharetiyle meşhur oyuncak ustalarıyla tanışan az sayıda çocuktan biri.</p><p>Belki de dünyada tektir, kim bilir? Şimdi siz Ömer'in oyuncak mağarasına nasıl gittiğini de merak etmişsinizdir. Hepsi ve daha fazlası bu kitapta…</p><p>Aykut Ertuğrul'un ilk çocuk kitabı Son Oyuncak Mağarası, ödüllü çizer Nadia Romero Marchesini'nin illüstrasyonlarıyla renklendi.</p></div><div class="blurb en" lang="en"><p class="hook">Once Ömer starts flying, he never lands before he has toured the whole neighbourhood, even the whole city. “But people can't fly,” did you say?</p><p>True, people can't fly. But for some time now that rule hasn't applied to Ömer. Because he is one of the few children who have seen a cave of toys and met Çikola, Bisküvi, the sultan of the last toy cave and its toymakers, famous for their skill.</p><p>Perhaps he is the only one in the world, who knows? Now you must be wondering how Ömer got to the cave of toys. All that and more is in this book…</p><p>Son Oyuncak Mağarası, Aykut Ertuğrul's first children's book, is brought to colour by the illustrations of award-winning artist Nadia Romero Marchesini.</p></div>
+          <p class="bnote"><span class="tr">8 yaş ve üzeri · Arapçaya ve Bengalceye çevrildi</span><span class="en" lang="en">Ages 8 and up · Translated into Arabic and Bengali</span></p>
+          <p class="more"><a href="https://www.ketebe.com/son-oyuncak-magarasi-aykut-ertugrul"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+    </div>
+    <div class="shelf">
+      <h2><span class="tr">Ortak öykü kitapları</span><span class="en" lang="en">Collective story anthologies</span></h2>
+      <article class="book">
+        <img class="cover" src="/covers/korkutata.jpg" width="440" height="685" alt="Korkut Ata Ne Söyledi? kitap kapağı">
+        <div class="bk">
+          <h3>Korkut Ata Ne Söyledi?</h3>
+          <p class="meta"><span class="tr">2016 · 324 sayfa</span><span class="en" lang="en">2016 · 324 pages</span></p>
+          <div class="blurb tr"><p class="hook">Korkut Ata bize ne söyledi? Ve biz onun söylediklerini bugün kime, nasıl söyleriz?</p><p>Bu soruyla yola çıkan öykücüler, Dede Korkut hikâyelerinden birer tanesini seçip kendi öykü anlayışlarıyla yeniden yazdı. Ortaya Oğuz bozkırından bugüne uzanan bir anlatı zinciri çıktı.</p><p>Ketebe'deki yeni edisyonda ilk baskının on iki öyküsüne on iki yeni öykü eklendi.</p></div><div class="blurb en" lang="en"><p class="hook">What did Korkut Ata tell us? And to whom, and how, do we tell it today?</p><p>Starting from that question, story writers each chose one of the Dede Korkut tales and rewrote it in their own way. The result is a chain of stories that runs from the Oghuz steppe to the present.</p><p>The new Ketebe edition adds twelve new stories to the twelve of the first printing.</p></div>
+          <p class="bnote"><span class="tr">Güray Süngü ile birlikte hazırladı</span><span class="en" lang="en">Edited with Güray Süngü</span></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/acaibul.jpg" width="440" height="690" alt="Acâibü'l Mahlûkât kitap kapağı">
+        <div class="bk">
+          <h3>Acâibü'l Mahlûkât</h3>
+          <p class="meta"><span class="tr">2018 · 200 sayfa</span><span class="en" lang="en">2018 · 200 pages</span></p>
+          <div class="blurb tr"><p class="hook">Kazvînî'nin acayip yaratıklar kitabından bu yana devler, ejderhalar, peri kızları ve gulyabaniler hep oradaydı. Şimdi bugünün öykülerine yerleşiyorlar.</p><p>Acâibü'l Mahlûkât, masal ve destan geleneğinin çağdaş kurmacanın içinde nasıl yaşamaya devam ettiğini gösteren bir ortak öykü kitabı.</p><p>Masal anlatıcısının sıcaklığını taşıyan bir dille yazılmış, tekinsiz ve büyülü bir yaratıklar kitabı.</p></div><div class="blurb en" lang="en"><p class="hook">Ever since al-Qazwini's book of marvellous creatures, the giants, dragons, fairies and ghouls have been there. Now they are moving into the stories of today.</p><p>Acâibü'l Mahlûkât is a collective book that shows how the tradition of tale and epic goes on living inside contemporary fiction.</p><p>An uncanny, enchanted bestiary, told with the warmth of the old storytellers.</p></div>
+          <p class="bnote"><span class="tr">Hazırlayan: Aykut Ertuğrul</span><span class="en" lang="en">Edited by Aykut Ertuğrul</span></p>
+          <p class="more"><a href="https://www.ketebe.com/acaibul-mahlukat-aykut-ertugrul"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/seyyahlar.jpg" width="440" height="686" alt="Seyyahlar ve Kâşifler Kitabı kitap kapağı">
+        <div class="bk">
+          <h3>Seyyahlar ve Kâşifler Kitabı</h3>
+          <p class="meta"><span class="tr">2021 · 256 sayfa</span><span class="en" lang="en">2021 · 256 pages</span></p>
+          <div class="blurb tr"><p class="hook">Dünyanın haritası, onu yürüyerek, yelken açarak, kervanlarla aşanların hikâyeleriyle çizildi.</p><p>Seyyahlar ve Kâşifler Kitabı'nda yirmiyi aşkın öykücü, tarihin ünlü gezginlerinin ve kâşiflerinin izine düşüyor. Her öykü başka bir yolculuk.</p><p>Kitap hem geçmişe duyulan bir özlem, hem de okura yapılmış bir çağrı: Yola çık.</p></div><div class="blurb en" lang="en"><p class="hook">The map of the world was drawn from the stories of those who crossed it on foot, under sail and with caravans.</p><p>In Seyyahlar ve Kâşifler Kitabı more than twenty story writers follow the tracks of history's famous travellers and explorers. Every story is another journey.</p><p>The book is both a longing for the past and a call to the reader: set out.</p></div>
+          <p class="bnote"><span class="tr">Hazırlayan: Aykut Ertuğrul</span><span class="en" lang="en">Edited by Aykut Ertuğrul</span></p>
+          <p class="more"><a href="https://www.ketebe.com/seyyahlar-ve-kasifler-kitabi"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+      <article class="book">
+        <img class="cover" src="/covers/anlat.jpg" width="440" height="688" alt="Anlat Onlara kitap kapağı">
+        <div class="bk">
+          <h3>Anlat Onlara: Yeni Masallar Kitabı</h3>
+          <p class="meta"><span class="tr">2025 · 264 sayfa</span><span class="en" lang="en">2025 · 264 pages</span></p>
+          <div class="blurb tr"><p class="hook">Herkesin bildiği masallar, bir kez daha anlatılmayı bekliyor.</p><p>Anlat Onlara'da on altı yazar, bilinen bir masaldan yola çıkıp onu bugünün diliyle, bugünün dertleriyle yeniden kuruyor. Arketipler, imgeler ve metaforlar eski anlatıdan yeni hikâyelere taşınıyor.</p><p>Düşünceyi, hayal gücünü ve hafızayı yeniden biçimlendiren yeni masallar.</p></div><div class="blurb en" lang="en"><p class="hook">The tales everyone knows are waiting to be told once more.</p><p>In Anlat Onlara sixteen writers each start from a well-known tale and rebuild it in the language, and with the worries, of the present. Archetypes, images and metaphors are carried from the old telling into new stories.</p><p>New tales that reshape thought, imagination and memory.</p></div>
+          <p class="bnote"><span class="tr">Hazırlayan: Aykut Ertuğrul</span><span class="en" lang="en">Edited by Aykut Ertuğrul</span></p>
+          <p class="more"><a href="https://www.ketebe.com/anlat-onlara-aykut-ertugrul"><span class="tr">Ketebe Yayınları sayfası</span><span class="en" lang="en">Publisher's page</span></a></p>
+        </div>
+      </article>
+    </div>
+    <div class="shelf">
+      <h2>Çeviriler</h2>
+      <ul class="rows">
+        <li><span class="tr yr">Farsça</span><span class="en yr" lang="en">Persian</span><div><span class="t">İki Dünyanın Ustası</span></div></li>
+        <li><span class="tr yr">Farsça</span><span class="en yr" lang="en">Persian</span><div><span class="t">Mümkün Öykülerin En İyisi</span></div></li>
+        <li><span class="tr yr">Arapça</span><span class="en yr" lang="en">Arabic</span><div><span class="t">Son Oyuncak Mağarası</span></div></li>
+        <li><span class="tr yr">Bengalce</span><span class="en yr" lang="en">Bengali</span><div><span class="t">Son Oyuncak Mağarası</span></div></li>
+        <li><span class="tr yr">Azerbaycan Türkçesi</span><span class="en yr" lang="en">Azerbaijani</span><div><span class="t">Dağın Ardında Ne Var</span><span class="tr n">Öykülerinden bir seçki.</span><span class="en n" lang="en">A selection of his stories.</span></div></li>
+      </ul>
+    </div>
+    <p class="note">Kitapları Ketebe Yayınları'ndan çıkmaktadır.</p>
+</section>
+
+<footer class="foot">
+  <span>© Aykut Ertuğrul</span>
+  <span><span class="star">*</span> Henüz değil.</span>
+</footer>
+</main>
+</div>
+
+<script>
+(function () {
+  var map = {"biyografi": "/", "english": "/english/", "kitaplar": "/kitaplar/", "programlar": "/programlar/", "postoyku": "/post-oyku/", "yazilanlar": "/hakkinda-yazilanlar/", "basin": "/basin-dosyasi/", "sehirler": "/sehirler-ve-seyler/", "resimli": "/resimli-hikayeler/", "seyir": "/seyir-gunlugu/", "iletisim": "/iletisim/", "s-telif": "/sehirler-ve-seyler/sebeb-i-telif/", "s-nedir": "/sehirler-ve-seyler/nedir-ama-nedir/", "s-urfa": "/sehirler-ve-seyler/sonsuz-dans-urfa/", "s-hazir": "/sehirler-ve-seyler/hazir-sehir/", "s-istanbul": "/sehirler-ve-seyler/fethedilen-sehir-istanbul/", "s-maras": "/sehirler-ve-seyler/ugultular-sehri-maras/", "s-kasira": "/sehirler-ve-seyler/helak-edilen-sehir-kasira/", "s-halep": "/sehirler-ve-seyler/tukenmeyen-sehir-halep/", "s-yol": "/sehirler-ve-seyler/sehirler-arasi-sehir-yol/", "s-harmonis": "/sehirler-ve-seyler/sarki-sehir-harmonis/", "s-ruyalar": "/sehirler-ve-seyler/ruyalar-sehri/", "s-reyhan": "/sehirler-ve-seyler/kokular-sehri-reyhan/", "s-isimsiz": "/sehirler-ve-seyler/isimsiz-sehir/", "s-satranc": "/sehirler-ve-seyler/satranc-sehri/", "s-sutbalik": "/sehirler-ve-seyler/suskun-sehir-sut-balik/", "s-seffaf": "/sehirler-ve-seyler/seffaf-sehir/", "r-vahsi": "/resimli-hikayeler/bir-vahsinin-aniden-yon-degistiren-savunmasi/", "r-bu": "/resimli-hikayeler/boyutlararasinda-kaybolan-bunun-hikayesi/", "r-cevahir": "/resimli-hikayeler/cevahirin-kalbi/", "r-katipler": "/resimli-hikayeler/dunyanin-butun-katipleri/", "r-guzel": "/resimli-hikayeler/guzel-yeni-dunya/", "r-kafes": "/resimli-hikayeler/kafesin-biri-kendine/", "r-kayitlar": "/resimli-hikayeler/kayitlar-elimizde-olsaydi/", "r-okuyucu": "/resimli-hikayeler/okuyucu/", "r-olan": "/resimli-hikayeler/olan-olmustur-olacak-olan-da/", "r-hikayeci": "/resimli-hikayeler/on-dorduncu-hikayecinin-kayitlara-gecmeyen-notlari/", "r-perde": "/resimli-hikayeler/perde/", "r-pygmalion": "/resimli-hikayeler/pygmalion-kartpostali/", "r-tuhaf": "/resimli-hikayeler/tuhaf-olan-onlar/", "r-uskudar": "/resimli-hikayeler/uskudarda-siradan-bir-ogleden-sonra/"};
+  var h = decodeURIComponent((location.hash || '').slice(1));
+  if (h && map[h] && location.pathname === '/') { location.replace(map[h]); return; }
+  var cur = document.querySelector('.toc a[aria-current]');
+  if (cur && cur.scrollIntoView && window.innerWidth <= 900) cur.scrollIntoView({block: 'nearest', inline: 'center'});
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-copy]'); if (!b) return;
+    var t = document.getElementById(b.getAttribute('data-copy')).textContent, label = b.textContent;
+    function done(ok) { b.textContent = ok ? (b.closest('[lang="en"]') ? 'Copied' : 'Kopyalandı') : '—'; b.classList.toggle('ok', ok); setTimeout(function () { b.textContent = label; b.classList.remove('ok'); }, 1800); }
+    try { navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); }); } catch (err) { done(false); }
+  });
+})();
+</script>
+</body>
+</html>
