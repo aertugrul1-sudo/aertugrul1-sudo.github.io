@@ -448,18 +448,19 @@ h2::before{content:"— ";color:var(--accent)}
 .plate svg{display:block;width:100%;height:auto}
 .r-toc{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:clamp(1.5rem,4vw,2.5rem) clamp(1.25rem,3vw,2rem)}
 .r-toc a{display:grid;grid-template-columns:auto 1fr;gap:.7rem .75rem;align-items:baseline;text-decoration:none;font-size:1.22rem;line-height:1.22}
-.r-toc .th{grid-column:1/-1;display:block;aspect-ratio:4/3;background:var(--panel)}
+.r-toc .th{grid-column:1/-1;display:block;aspect-ratio:4/3;padding:.5rem;background:var(--panel);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:3px;margin:4px}
 .r-toc img{display:block;width:100%;height:100%;object-fit:contain}
 .r-toc .no{font-family:var(--ui);font-size:.72rem;letter-spacing:.06em;color:var(--accent)}
 .r-toc a:hover .lb{font-style:italic}
 .photo{margin:0 0 clamp(1.75rem,4vw,2.75rem);max-width:46rem}
-.photo img{display:block;width:100%;height:auto}
+.photo .mat{display:block;padding:clamp(.6rem,1.6vw,1rem);background:var(--panel);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:4px;margin:5px}
+.photo img{display:block;width:100%;height:auto;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .photo.tall{max-width:25rem}
 .prose h3.sub{margin:2.2em 0 1em;font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 .prose h3.sub:first-child{margin-top:0}
 .prose p.verse{padding-left:1.6em;font-style:italic}
 .photo.end{margin-top:clamp(1.25rem,3vw,2rem);margin-bottom:0}
-.photo figcaption{margin-top:.6rem;font-family:var(--ui);font-size:.74rem;line-height:1.45;color:var(--muted)}
+.photo figcaption{margin-top:.95rem;font-family:var(--ui);font-size:.74rem;line-height:1.45;color:var(--muted)}
 .pt .fm{font-style:normal;font-size:.5em;vertical-align:.75em;margin-left:.08em;color:var(--accent);text-decoration:none}
 .fnote{max-width:38rem;margin:clamp(1.5rem,4vw,2.25rem) 0 0;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.8rem;line-height:1.55;color:var(--muted)}
 .fnote::before{content:"* ";color:var(--accent)}
@@ -1393,7 +1394,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Bir Vahşi’nin Aniden Yön Değiştiren Savunması<span class="fm">*</span></h2>
     </header>
     <figure class="photo">
-      <img src="resimli/bir-vahsinin-savunmasi.jpg" width="1322" height="883" alt="Siyah beyaz fotoğraf: başı sargılı, gözlüklü yaşlı bir adam koltukta oturuyor, elinde beyaz bir güvercin tutuyor; önündeki kafesin üstünde üç beyaz güvercin, arkada kuş kafesleri ve bir kilim var.">
+      <span class="mat"><img src="resimli/bir-vahsinin-savunmasi.jpg" width="1322" height="883" alt="Siyah beyaz fotoğraf: başı sargılı, gözlüklü yaşlı bir adam koltukta oturuyor, elinde beyaz bir güvercin tutuyor; önündeki kafesin üstünde üç beyaz güvercin, arkada kuş kafesleri ve bir kilim var."></span>
       <figcaption>Henri Cartier-Bresson, <i>Henri Matisse, “Le Rêve” villasındaki evinde</i>, Vence, Şubat 1944. © Fondation Henri Cartier-Bresson / Magnum Photos</figcaption>
     </figure>
     <div class="prose">
@@ -1425,7 +1426,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <p>Elindeki resim tahmin edeceğiniz gibi kendi resmiydi. Mizah duygusunu sonradan edinmiş her yapay zekâ gibi şakanın dozunu asla bilemeyen bilinç sahibi tılsım, Bu’nun eline kendi resmini ve boynundaki mührün resmini vesikalık gibi vermişti. Resim şuydu:</p>
     </div>
     <figure class="photo end tall">
-      <img src="resimli/bunun-hikayesi.webp" width="1100" height="1546" alt="Eski, kahverengi bir kâğıdın üstüne boyanmış, uzanmış bir kaplan; kâğıdın üst yarısında büyük, lacivert, yuvarlak bir damga ve el yazısı satırlar var.">
+      <span class="mat"><img src="resimli/bunun-hikayesi.webp" width="1100" height="1546" alt="Eski, kahverengi bir kâğıdın üstüne boyanmış, uzanmış bir kaplan; kâğıdın üst yarısında büyük, lacivert, yuvarlak bir damga ve el yazısı satırlar var."></span>
       <figcaption>Anonim, eski bir Jaipur damga kâğıdı (“Jeypoor Government”) üzerine kaplan resmi, Hindistan, tarihsiz.</figcaption>
     </figure>
     <nav class="pn" aria-label="Hikâyeler arasında"><a class="up" href="#resimli">Resimli Hikâyeler Antolojisi</a><a class="pv" href="#r-vahsi"><span>Önceki</span>Bir Vahşi’nin Aniden Yön Değiştiren Savunması</a><a class="nx" href="#r-cevahir"><span>Sonraki</span>Cevahir’in Kalbi</a></nav>
@@ -1436,7 +1437,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Cevahir’in Kalbi</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/cevahirin-kalbi.jpg" width="1280" height="898" alt="Siyah beyaz fotoğraf: taş bir duvarın önünde, koyu takım elbiseli ve fötr şapkalı iki adam yan yana oturuyor; iki yanlarında üç ayaklı sehpalar üstünde sandık biçimli fotoğraf makineleri duruyor.">
+      <span class="mat"><img src="resimli/cevahirin-kalbi.jpg" width="1280" height="898" alt="Siyah beyaz fotoğraf: taş bir duvarın önünde, koyu takım elbiseli ve fötr şapkalı iki adam yan yana oturuyor; iki yanlarında üç ayaklı sehpalar üstünde sandık biçimli fotoğraf makineleri duruyor."></span>
       <figcaption>Fotoğrafçısı ve tarihi belirlenemedi.</figcaption>
     </figure>
     <div class="prose">
@@ -1463,7 +1464,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Dünyanın Bütün Kâtipleri</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/dunyanin-butun-katipleri.jpg" width="1600" height="1067" alt="Siyah beyaz fotoğraf: eski bir duvarın dibinde alçak taburelere oturmuş üç adam konuşuyor; sağda semaverli bir çay ocağı ve elinde askılı tepsiyle bekleyen bir çırak var.">
+      <span class="mat"><img src="resimli/dunyanin-butun-katipleri.jpg" width="1600" height="1067" alt="Siyah beyaz fotoğraf: eski bir duvarın dibinde alçak taburelere oturmuş üç adam konuşuyor; sağda semaverli bir çay ocağı ve elinde askılı tepsiyle bekleyen bir çırak var."></span>
       <figcaption>Ara Güler, <i>Beyoğlu’nda bir çay ocağının yanında konuşanlar</i>, İstanbul, 1958. © Ara Güler Müzesi</figcaption>
     </figure>
     <div class="prose">
@@ -1491,7 +1492,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Güzel Yeni Dünya</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/guzel-yeni-dunya.jpg" width="1024" height="785" alt="Yağlıboya resim: kızıl tonlarda bir kasaba; solda siyah giysili, şapkalı bir genç öne doğru eğiliyor, sağda açık renk paltolu ve şapkalı iki kadın yürüyor, biri omzunun üstünden bakıyor.">
+      <span class="mat"><img src="resimli/guzel-yeni-dunya.jpg" width="1024" height="785" alt="Yağlıboya resim: kızıl tonlarda bir kasaba; solda siyah giysili, şapkalı bir genç öne doğru eğiliyor, sağda açık renk paltolu ve şapkalı iki kadın yürüyor, biri omzunun üstünden bakıyor."></span>
       <figcaption>Bruno Schulz, <i>Spotkanie. Żydowski młodzieniec i dwie kobiety w zaułku miejskim</i> (Karşılaşma: Bir kasaba sokağında Yahudi genç ve iki kadın), 1920, yağlıboya. Muzeum Literatury im. Adama Mickiewicza, Varşova.</figcaption>
     </figure>
     <div class="prose">
@@ -1517,7 +1518,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Kafesin Biri Kendine…</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/kafesin-biri.jpg" width="900" height="606" alt="Renkli fotoğraf: kerpiç bir duvara asılı hasır ve tel kuş kafesleri; solda bir kapının önünde konuşan iki adam, sağda kafeslerin altında yere çömelmiş, sarıklı, ak sakallı yaşlı bir adam.">
+      <span class="mat"><img src="resimli/kafesin-biri.jpg" width="900" height="606" alt="Renkli fotoğraf: kerpiç bir duvara asılı hasır ve tel kuş kafesleri; solda bir kapının önünde konuşan iki adam, sağda kafeslerin altında yere çömelmiş, sarıklı, ak sakallı yaşlı bir adam."></span>
       <figcaption>Steve McCurry, <i>Kuş satıcısı</i>, Kabil, Afganistan, 2002. © Steve McCurry / Magnum Photos</figcaption>
     </figure>
     <div class="prose">
@@ -1536,7 +1537,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Kayıtlar Elimizde Olsaydı</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/kayitlar-elimizde-olsaydi.jpg" width="800" height="701" alt="Yağlıboya resim: sarı ve siyah eşkenar dörtgenlerden oluşan bir yüzey; parçalar birlikte, ağzı açık bir kaplan başını oluşturuyor.">
+      <span class="mat"><img src="resimli/kayitlar-elimizde-olsaydi.jpg" width="800" height="701" alt="Yağlıboya resim: sarı ve siyah eşkenar dörtgenlerden oluşan bir yüzey; parçalar birlikte, ağzı açık bir kaplan başını oluşturuyor."></span>
       <figcaption>Salvador Dalí, <i>İki metreden bakınca Çinli kılığına girmiş üç Lenin’e dönüşen, altı metreden bakınca bir kral kaplanının başını oluşturan 50 soyut resim</i>, 1962, tuval üzerine yağlıboya, 200 × 229 cm. Fundació Gala-Salvador Dalí, Figueres. © Salvador Dalí, Fundació Gala-Salvador Dalí</figcaption>
     </figure>
     <div class="prose">
@@ -1556,7 +1557,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Okuyucu<span class="fm">*</span></h2>
     </header>
     <figure class="photo">
-      <img src="resimli/okuyucu.jpg" width="1000" height="642" alt="Oryantalist resim: çini kaplı bir odada, kilim örtülü sedire uzanmış bir kadın ve sedirin dibinde yere oturmuş, elindeki kitabı okuyan başörtülü genç bir kadın.">
+      <span class="mat"><img src="resimli/okuyucu.jpg" width="1000" height="642" alt="Oryantalist resim: çini kaplı bir odada, kilim örtülü sedire uzanmış bir kadın ve sedirin dibinde yere oturmuş, elindeki kitabı okuyan başörtülü genç bir kadın."></span>
       <figcaption>Rudolf Ernst (1854–1932), <i>The Reader</i> (Okuyan Kadın), tarihsiz.</figcaption>
     </figure>
     <div class="prose">
@@ -1590,7 +1591,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Olan Olmuştur Olacak Olan da</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/olan-olmustur.jpg" width="1280" height="1016" alt="Sepya fotoğraf: kesme taş duvarda sivri kemerli bir çeşme; solda elleri arkasında, sarıklı, sakallı bir adam, ortada çeşmeye eğilmiş bir adam, sağda elinde kovayla bekleyen çarşaflı bir kadın.">
+      <span class="mat"><img src="resimli/olan-olmustur.jpg" width="1280" height="1016" alt="Sepya fotoğraf: kesme taş duvarda sivri kemerli bir çeşme; solda elleri arkasında, sarıklı, sakallı bir adam, ortada çeşmeye eğilmiş bir adam, sağda elinde kovayla bekleyen çarşaflı bir kadın."></span>
       <figcaption>Sébah &amp; Joaillier, <i>Ancienne Fontaine à Scutari</i> (Üsküdar’da eski çeşme), no. 562, İstanbul, 19. yüzyıl sonu.</figcaption>
     </figure>
     <div class="prose">
@@ -1607,7 +1608,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">On Dördüncü Hikâyecinin Kayıtlara Geçmeyen Notları</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/on-dorduncu-hikayeci.jpg" width="1600" height="1063" alt="Siyah beyaz fotoğraf: beyaz bir duvardaki büyük bir gediğin ardında, yıkıntılar arasında oynayan çocuklar; önde koltuk değnekli bir çocuk gülerek yürüyor.">
+      <span class="mat"><img src="resimli/on-dorduncu-hikayeci.jpg" width="1600" height="1063" alt="Siyah beyaz fotoğraf: beyaz bir duvardaki büyük bir gediğin ardında, yıkıntılar arasında oynayan çocuklar; önde koltuk değnekli bir çocuk gülerek yürüyor."></span>
       <figcaption>Henri Cartier-Bresson, <i>Sevilla, İspanya</i>, 1933. © Fondation Henri Cartier-Bresson / Magnum Photos</figcaption>
     </figure>
     <div class="prose">
@@ -1628,7 +1629,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Perde</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/perde.jpg" width="1402" height="662" alt="Eski bir albüm yaprağı: ellerinde uzun kumaş şeritlerle dans eden koyu tenli, boynuzlu devler; sağda oturmuş bir dev def çalıyor.">
+      <span class="mat"><img src="resimli/perde.jpg" width="1402" height="662" alt="Eski bir albüm yaprağı: ellerinde uzun kumaş şeritlerle dans eden koyu tenli, boynuzlu devler; sağda oturmuş bir dev def çalıyor."></span>
       <figcaption>Mehmed Siyah Kalem’e atfedilir, <i>Dans eden devler</i>, 14. yüzyıl sonu – 15. yüzyıl başı. Topkapı Sarayı Müzesi Kütüphanesi, Hazine 2153.</figcaption>
     </figure>
     <div class="prose">
@@ -1658,7 +1659,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Pygmalion Kartpostalı</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/pygmalion-kartpostali.jpg" width="1366" height="768" alt="Oryantalist resim: çölde bir su kıyısında, doru atının üstünde tüfeğini havaya doğrultmuş beyaz giysili bir süvari; karşısında biri beyaz biri doru iki atı sulayan kırmızı başlıklı bir çocuk, uzakta kubbeli beyaz yapılar.">
+      <span class="mat"><img src="resimli/pygmalion-kartpostali.jpg" width="1366" height="768" alt="Oryantalist resim: çölde bir su kıyısında, doru atının üstünde tüfeğini havaya doğrultmuş beyaz giysili bir süvari; karşısında biri beyaz biri doru iki atı sulayan kırmızı başlıklı bir çocuk, uzakta kubbeli beyaz yapılar."></span>
       <figcaption>John Alexander Harrington Bird (1846–1936), adı ve tarihi belirlenemedi.</figcaption>
     </figure>
     <div class="prose">
@@ -1678,7 +1679,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Tuhaf Olan Onlar</h2>
     </header>
     <figure class="photo">
-      <img src="resimli/tuhaf-olan-onlar.jpg" width="960" height="960" alt="Siyah beyaz fotoğraf: karlı bir sokakta, üstünde bir adamın oturduğu yüklü bir deve; önde kameraya bakan paltolu bir çocuk, sağda deveye bakan başka bir çocuk, kaldırımda seyreden adamlar.">
+      <span class="mat"><img src="resimli/tuhaf-olan-onlar.jpg" width="960" height="960" alt="Siyah beyaz fotoğraf: karlı bir sokakta, üstünde bir adamın oturduğu yüklü bir deve; önde kameraya bakan paltolu bir çocuk, sağda deveye bakan başka bir çocuk, kaldırımda seyreden adamlar."></span>
       <figcaption>Foto Hayri (Abdülhalim Durmuş) arşivi, Beykoz, 1970’ler.</figcaption>
     </figure>
     <div class="prose">
@@ -1698,7 +1699,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
       <h2 class="pt">Üsküdar’da Sıradan Bir Öğleden Sonra</h2>
     </header>
     <figure class="photo tall">
-      <img src="resimli/uskudarda-siradan-bir-ogleden-sonra.jpg" width="1443" height="1900" alt="Sepya fotoğraf: serviler altında bir mezarlık; başında çiçek sepeti oyması olan uzun, yazılı bir mezar taşına yaslanıp oturmuş, yüzü örtülü, bastonlu yaşlı bir kadın.">
+      <span class="mat"><img src="resimli/uskudarda-siradan-bir-ogleden-sonra.jpg" width="1443" height="1900" alt="Sepya fotoğraf: serviler altında bir mezarlık; başında çiçek sepeti oyması olan uzun, yazılı bir mezar taşına yaslanıp oturmuş, yüzü örtülü, bastonlu yaşlı bir kadın."></span>
       <figcaption>Fotoğrafçısı belirlenemedi. Karacaahmet Mezarlığı, Üsküdar, 1895.</figcaption>
     </figure>
     <div class="prose">
