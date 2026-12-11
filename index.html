@@ -463,6 +463,18 @@ h2::before{content:"— ";color:var(--accent)}
 .pt .fm{font-style:normal;font-size:.5em;vertical-align:.75em;margin-left:.08em;color:var(--accent);text-decoration:none}
 .fnote{max-width:38rem;margin:clamp(1.5rem,4vw,2.25rem) 0 0;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.8rem;line-height:1.55;color:var(--muted)}
 .fnote::before{content:"* ";color:var(--accent)}
+.po-intro{margin-bottom:clamp(2rem,5vw,3rem)}
+.po-h{margin:0 0 1rem;padding-bottom:.6rem;border-bottom:1px solid var(--rule);font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.po-h::before{content:none}
+.po-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:clamp(1.5rem,4vw,2.5rem)}
+.po-list li{display:grid;grid-template-columns:8.5rem 1fr;gap:1.1rem;align-items:start}
+.po-cv img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.po-meta{display:grid;gap:.25rem;align-content:start}
+.po-no{font-size:1.3rem;line-height:1.2}
+.po-dt{font-family:var(--ui);font-size:.74rem;letter-spacing:.06em;color:var(--accent)}
+.po-n{margin-top:.35rem;font-size:.98rem;line-height:1.45;color:var(--muted)}
+.po-dl{margin-top:.6rem;font-family:var(--ui);font-size:.82rem}
+.po-sz{font-family:var(--ui);font-size:.7rem;color:var(--muted)}
 .prose{max-width:38rem;font-size:1.2rem;line-height:1.68}
 .prose p{margin:0 0 1.05em;hanging-punctuation:first}
 .prose p.sms{font-family:var(--ui);font-size:.82rem;line-height:1.5;letter-spacing:.02em;padding:.7rem .9rem;background:var(--panel);margin-bottom:.6rem}
@@ -572,12 +584,13 @@ h2::before{content:"— ";color:var(--accent)}
       <li><a href="#english" data-view="english"><span class="no">02</span><span class="lb">English</span></a></li>
       <li><a href="#kitaplar" data-view="kitaplar"><span class="no">03</span><span class="lb">Kitaplar</span></a></li>
       <li><a href="#programlar" data-view="programlar"><span class="no">04</span><span class="lb">Programlar</span></a></li>
-      <li><a href="#yazilanlar" data-view="yazilanlar"><span class="no">05</span><span class="lb">Hakkında yazılanlar</span></a></li>
-      <li><a href="#basin" data-view="basin"><span class="no">06</span><span class="lb">Basın dosyası</span></a></li>
-      <li><a href="#sehirler" data-view="sehirler"><span class="no">07</span><span class="lb">Şehirler ve Şeyler</span></a></li>
-      <li><a href="#resimli" data-view="resimli"><span class="no">08</span><span class="lb">Resimli Hikâyeler Antolojisi</span></a></li>
-      <li><a href="#seyir" data-view="seyir"><span class="no">09</span><span class="lb">Seyir Günlüğü</span></a></li>
-      <li><a href="#iletisim" data-view="iletisim"><span class="no">10</span><span class="lb">İletişim</span></a></li>
+      <li><a href="#postoyku" data-view="postoyku"><span class="no">05</span><span class="lb">Post Öykü</span></a></li>
+      <li><a href="#yazilanlar" data-view="yazilanlar"><span class="no">06</span><span class="lb">Hakkında yazılanlar</span></a></li>
+      <li><a href="#basin" data-view="basin"><span class="no">07</span><span class="lb">Basın dosyası</span></a></li>
+      <li><a href="#sehirler" data-view="sehirler"><span class="no">08</span><span class="lb">Şehirler ve Şeyler</span></a></li>
+      <li><a href="#resimli" data-view="resimli"><span class="no">09</span><span class="lb">Resimli Hikâyeler Antolojisi</span></a></li>
+      <li><a href="#seyir" data-view="seyir"><span class="no">10</span><span class="lb">Seyir Günlüğü</span></a></li>
+      <li><a href="#iletisim" data-view="iletisim"><span class="no">11</span><span class="lb">İletişim</span></a></li>
     </ol>
   </nav>
   <p class="mark"><span style="color:var(--accent)">*</span> Mümkün sayfaların en iyisi.<br>İstanbul, 2026</p>
@@ -782,7 +795,7 @@ h2::before{content:"— ";color:var(--accent)}
 
 <section class="view" id="seyir" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;09</span>
+      <span class="sec">§&#8202;10</span>
       <h1>Seyir Günlüğü</h1>
       
     </header>
@@ -794,7 +807,7 @@ h2::before{content:"— ";color:var(--accent)}
 <section class="view" id="sehirler" hidden>
   <div class="s-index">
     <header class="vh">
-      <span class="sec">§&#8202;07</span>
+      <span class="sec">§&#8202;08</span>
       <h1>Şehirler ve Şeyler</h1>
       <p class="sub">Nedir ama nedir Şehir?</p>
     </header>
@@ -1353,7 +1366,7 @@ Başka şehirlerin özelliklerini dile getirmek için, dile gelmemiş, kalan bir
 <section class="view" id="resimli" hidden>
   <div class="s-index">
     <header class="vh">
-      <span class="sec">§&#8202;08</span>
+      <span class="sec">§&#8202;09</span>
       <h1>Resimli Hikâyeler Antolojisi</h1>
       
     </header>
@@ -1741,9 +1754,34 @@ Ah!”</p>
   </ul>
 </section>
 
-<section class="view" id="yazilanlar" hidden>
+<section class="view" id="postoyku" hidden>
     <header class="vh">
       <span class="sec">§&#8202;05</span>
+      <h1>Post Öykü</h1>
+      <p class="sub">İki aylık öykü dergisi. Kasım 2014’ten beri.</p>
+    </header>
+  <div class="prose po-intro">
+    <p>Post Öykü, ilk sayısı Kasım–Aralık 2014’te çıkan iki aylık öykü dergisi. Aykut Ertuğrul ilk sayıdan beri derginin yayın yönetmeni. Bugüne kadar 70 sayı yayımlandı.</p>
+    <p>Dergi yeni öykülerin yanında çeviri öykülere, söyleşilere, öykü üzerine yazılara ve dosyalara yer veriyor. İlk sayıda Şule Gürbüz söyleşisi, “Elli Karakter” öykü atölyesi ve <em>A’mâk-ı Hayâl</em> dosyası vardı.</p>
+    <p>İlk sayının sunuş yazısı “Postumuzu Serdik…” derginin tek iddiasını şöyle koyar: “iyi öyküye, iyi yazıya, iyi dergiye, iyi kitaba, iyi fikre yüz çevirme gücümüz yok.”</p>
+  </div>
+  <h2 class="po-h">Sayılar</h2>
+  <ol class="po-list">
+    <li>
+      <span class="po-cv"><img src="postoyku/post-oyku-01.jpg" width="520" height="716" alt="Post Öykü 1. sayının kapağı" loading="lazy"></span>
+      <div class="po-meta">
+        <span class="po-no">Sayı 1</span>
+        <span class="po-dt">Kasım–Aralık 2014</span>
+        <span class="po-n">154 sayfa. Dosya: <em>A’mâk-ı Hayâl</em>. Söyleşi: Şule Gürbüz.</span>
+        <span class="po-sz">PDF yakında.</span>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="view" id="yazilanlar" hidden>
+    <header class="vh">
+      <span class="sec">§&#8202;06</span>
       <h1>Hakkında yazılanlar</h1>
       <p class="sub">Ansiklopedi maddesi, kitap bölümleri, tezler, makaleler, eleştiriler, söyleşiler ve haberler: 59 kayıt.</p>
     </header>
@@ -1845,7 +1883,7 @@ Ah!”</p>
 
 <section class="view" id="basin" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;06</span>
+      <span class="sec">§&#8202;07</span>
       <h1>Basın dosyası</h1>
       <p class="sub">Biyografi metinleri, fotoğraflar ve kitap kapakları. Serbestçe kullanılabilir; fotoğraflarda yazarın adını anmanız yeterli.</p>
     </header>
@@ -1883,7 +1921,7 @@ Ah!”</p>
         <li><a href="press/kapak-anlat.jpg" download><img src="covers/anlat.jpg" width="440" height="688" alt="" loading="lazy"><span>Anlat Onlara</span></a></li>
       </ul>
     </div>
-    <p class="note">Uzun biyografi için <a href="#biyografi">§&#8202;01</a>; söyleşi ve etkinlik talepleri için <a href="#iletisim">§&#8202;10</a>.</p>
+    <p class="note">Uzun biyografi için <a href="#biyografi">§&#8202;01</a>; söyleşi ve etkinlik talepleri için <a href="#iletisim">§&#8202;11</a>.</p>
   </div>
 </section>
 
@@ -1958,12 +1996,12 @@ Ah!”</p>
       </ul>
     </div>
   </div>
-  <p class="note">Translation rights and festival invitations: <a href="mailto:aertugrul1@gmail.com">aertugrul1@gmail.com</a>. A press kit with photographs and covers is in <a href="#basin">§&#8202;06</a>.</p>
+  <p class="note">Translation rights and festival invitations: <a href="mailto:aertugrul1@gmail.com">aertugrul1@gmail.com</a>. A press kit with photographs and covers is in <a href="#basin">§&#8202;07</a>.</p>
 </section>
 
 <section class="view wide" id="iletisim" hidden>
     <header class="vh">
-      <span class="sec">§&#8202;10</span>
+      <span class="sec">§&#8202;11</span>
       <h1>İletişim</h1>
       
     </header>
