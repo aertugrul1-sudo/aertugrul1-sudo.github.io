@@ -142,6 +142,20 @@ h2::before{content:"— ";color:var(--accent)}
 .pt .fm{font-style:normal;font-size:.5em;vertical-align:.75em;margin-left:.08em;color:var(--accent);text-decoration:none}
 .fnote{max-width:38rem;margin:clamp(1.5rem,4vw,2.25rem) 0 0;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.8rem;line-height:1.55;color:var(--muted)}
 .fnote::before{content:"* ";color:var(--accent)}
+.o-toc .mt{margin-left:auto;flex:none;font-family:var(--ui);font-size:.72rem;letter-spacing:.04em;color:var(--muted)}
+.story .epi{margin:0 0 2.2em;padding:0 0 0 1.2em;border-left:2px solid var(--accent);font-style:italic}
+.story .epi p{margin:0}.story .epi footer{margin-top:.35em;font-style:normal;font-family:var(--ui);font-size:.8rem;color:var(--muted)}
+.story p.ded{font-style:italic;color:var(--muted);margin-bottom:2em}
+.story p.ind{padding-left:2.4em}
+.story h3.sec{margin:2.4em 0 1.1em;font-family:var(--ui);font-weight:500;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);display:flex;gap:.8em;align-items:baseline}
+.story h3.sec span{color:var(--accent);font-variant-numeric:tabular-nums}
+.story .notice{margin:1.6em 0 1.8em;padding:1rem 1.1rem;background:var(--panel);border:1px solid var(--rule);font-family:var(--ui);font-size:.8rem;line-height:1.55;letter-spacing:.02em}
+.story .notice p{margin:0 0 .35em}.story .notice hr{border:0;border-top:1px dashed var(--rule);margin:.7em 0}
+.story .hv{margin:1.4em 0 1.8em;padding-left:1.2em;border-left:1px solid var(--rule)}
+.story .hv p{margin:0 0 .45em}
+.story p.scr{font-family:var(--ui);font-size:.82rem;letter-spacing:.04em;line-height:1.55;margin-bottom:.5em}
+.fnote.pub::before{content:none}
+
 .po-intro{margin-bottom:clamp(2rem,5vw,3rem)}
 .po-h{margin:0 0 1rem;padding-bottom:.6rem;border-bottom:1px solid var(--rule);font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .po-h::before{content:none}
@@ -267,11 +281,12 @@ h2::before{content:"— ";color:var(--accent)}
       <li><a href="/programlar/" data-view="programlar"><span class="no">04</span><span class="lb">Programlar</span></a></li>
       <li><a href="/post-oyku/" data-view="postoyku"><span class="no">05</span><span class="lb">Post Öykü</span></a></li>
       <li><a href="/hakkinda-yazilanlar/" data-view="yazilanlar"><span class="no">06</span><span class="lb">Hakkında yazılanlar</span></a></li>
-      <li><a href="/basin-dosyasi/" data-view="basin"><span class="no">07</span><span class="lb">Basın dosyası</span></a></li>
+      <li><a href="/oykuler/" data-view="oykuler"><span class="no">07</span><span class="lb">Öyküler</span></a></li>
       <li><a href="/sehirler-ve-seyler/" data-view="sehirler" aria-current="page"><span class="no">08</span><span class="lb">Şehirler ve Şeyler</span></a></li>
       <li><a href="/resimli-hikayeler/" data-view="resimli"><span class="no">09</span><span class="lb">Resimli Hikâyeler Antolojisi</span></a></li>
       <li><a href="/seyir-gunlugu/" data-view="seyir"><span class="no">10</span><span class="lb">Seyir Günlüğü</span></a></li>
-      <li><a href="/iletisim/" data-view="iletisim"><span class="no">11</span><span class="lb">İletişim</span></a></li>
+      <li><a href="/basin-dosyasi/" data-view="basin"><span class="no">11</span><span class="lb">Basın dosyası</span></a></li>
+      <li><a href="/iletisim/" data-view="iletisim"><span class="no">12</span><span class="lb">İletişim</span></a></li>
     </ol>
   </nav>
   <p class="mark"><span style="color:var(--accent)">*</span> Mümkün sayfaların en iyisi.<br>İstanbul, 2026</p>
@@ -336,7 +351,7 @@ h2::before{content:"— ";color:var(--accent)}
 
 <script>
 (function () {
-  var map = {"biyografi": "/", "english": "/english/", "kitaplar": "/kitaplar/", "programlar": "/programlar/", "postoyku": "/post-oyku/", "yazilanlar": "/hakkinda-yazilanlar/", "basin": "/basin-dosyasi/", "sehirler": "/sehirler-ve-seyler/", "resimli": "/resimli-hikayeler/", "seyir": "/seyir-gunlugu/", "iletisim": "/iletisim/", "s-telif": "/sehirler-ve-seyler/sebeb-i-telif/", "s-nedir": "/sehirler-ve-seyler/nedir-ama-nedir/", "s-urfa": "/sehirler-ve-seyler/sonsuz-dans-urfa/", "s-hazir": "/sehirler-ve-seyler/hazir-sehir/", "s-istanbul": "/sehirler-ve-seyler/fethedilen-sehir-istanbul/", "s-maras": "/sehirler-ve-seyler/ugultular-sehri-maras/", "s-kasira": "/sehirler-ve-seyler/helak-edilen-sehir-kasira/", "s-halep": "/sehirler-ve-seyler/tukenmeyen-sehir-halep/", "s-yol": "/sehirler-ve-seyler/sehirler-arasi-sehir-yol/", "s-harmonis": "/sehirler-ve-seyler/sarki-sehir-harmonis/", "s-ruyalar": "/sehirler-ve-seyler/ruyalar-sehri/", "s-reyhan": "/sehirler-ve-seyler/kokular-sehri-reyhan/", "s-isimsiz": "/sehirler-ve-seyler/isimsiz-sehir/", "s-satranc": "/sehirler-ve-seyler/satranc-sehri/", "s-sutbalik": "/sehirler-ve-seyler/suskun-sehir-sut-balik/", "s-seffaf": "/sehirler-ve-seyler/seffaf-sehir/", "r-vahsi": "/resimli-hikayeler/bir-vahsinin-aniden-yon-degistiren-savunmasi/", "r-bu": "/resimli-hikayeler/boyutlararasinda-kaybolan-bunun-hikayesi/", "r-cevahir": "/resimli-hikayeler/cevahirin-kalbi/", "r-katipler": "/resimli-hikayeler/dunyanin-butun-katipleri/", "r-guzel": "/resimli-hikayeler/guzel-yeni-dunya/", "r-kafes": "/resimli-hikayeler/kafesin-biri-kendine/", "r-kayitlar": "/resimli-hikayeler/kayitlar-elimizde-olsaydi/", "r-okuyucu": "/resimli-hikayeler/okuyucu/", "r-olan": "/resimli-hikayeler/olan-olmustur-olacak-olan-da/", "r-hikayeci": "/resimli-hikayeler/on-dorduncu-hikayecinin-kayitlara-gecmeyen-notlari/", "r-perde": "/resimli-hikayeler/perde/", "r-pygmalion": "/resimli-hikayeler/pygmalion-kartpostali/", "r-tuhaf": "/resimli-hikayeler/tuhaf-olan-onlar/", "r-uskudar": "/resimli-hikayeler/uskudarda-siradan-bir-ogleden-sonra/"};
+  var map = {"biyografi": "/", "english": "/english/", "kitaplar": "/kitaplar/", "programlar": "/programlar/", "postoyku": "/post-oyku/", "yazilanlar": "/hakkinda-yazilanlar/", "basin": "/basin-dosyasi/", "sehirler": "/sehirler-ve-seyler/", "resimli": "/resimli-hikayeler/", "seyir": "/seyir-gunlugu/", "iletisim": "/iletisim/", "oykuler": "/oykuler/", "s-telif": "/sehirler-ve-seyler/sebeb-i-telif/", "s-nedir": "/sehirler-ve-seyler/nedir-ama-nedir/", "s-urfa": "/sehirler-ve-seyler/sonsuz-dans-urfa/", "s-hazir": "/sehirler-ve-seyler/hazir-sehir/", "s-istanbul": "/sehirler-ve-seyler/fethedilen-sehir-istanbul/", "s-maras": "/sehirler-ve-seyler/ugultular-sehri-maras/", "s-kasira": "/sehirler-ve-seyler/helak-edilen-sehir-kasira/", "s-halep": "/sehirler-ve-seyler/tukenmeyen-sehir-halep/", "s-yol": "/sehirler-ve-seyler/sehirler-arasi-sehir-yol/", "s-harmonis": "/sehirler-ve-seyler/sarki-sehir-harmonis/", "s-ruyalar": "/sehirler-ve-seyler/ruyalar-sehri/", "s-reyhan": "/sehirler-ve-seyler/kokular-sehri-reyhan/", "s-isimsiz": "/sehirler-ve-seyler/isimsiz-sehir/", "s-satranc": "/sehirler-ve-seyler/satranc-sehri/", "s-sutbalik": "/sehirler-ve-seyler/suskun-sehir-sut-balik/", "s-seffaf": "/sehirler-ve-seyler/seffaf-sehir/", "r-vahsi": "/resimli-hikayeler/bir-vahsinin-aniden-yon-degistiren-savunmasi/", "r-bu": "/resimli-hikayeler/boyutlararasinda-kaybolan-bunun-hikayesi/", "r-cevahir": "/resimli-hikayeler/cevahirin-kalbi/", "r-katipler": "/resimli-hikayeler/dunyanin-butun-katipleri/", "r-guzel": "/resimli-hikayeler/guzel-yeni-dunya/", "r-kafes": "/resimli-hikayeler/kafesin-biri-kendine/", "r-kayitlar": "/resimli-hikayeler/kayitlar-elimizde-olsaydi/", "r-okuyucu": "/resimli-hikayeler/okuyucu/", "r-olan": "/resimli-hikayeler/olan-olmustur-olacak-olan-da/", "r-hikayeci": "/resimli-hikayeler/on-dorduncu-hikayecinin-kayitlara-gecmeyen-notlari/", "r-perde": "/resimli-hikayeler/perde/", "r-pygmalion": "/resimli-hikayeler/pygmalion-kartpostali/", "r-tuhaf": "/resimli-hikayeler/tuhaf-olan-onlar/", "r-uskudar": "/resimli-hikayeler/uskudarda-siradan-bir-ogleden-sonra/", "o-savas": "/oykuler/sonsuza-kadar-savas/"};
   var h = decodeURIComponent((location.hash || '').slice(1));
   if (h && map[h] && location.pathname === '/') { location.replace(map[h]); return; }
   var cur = document.querySelector('.toc a[aria-current]');
