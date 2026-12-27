@@ -298,6 +298,16 @@ h2::before{content:"— ";color:var(--accent)}
 .more a{display:block;padding:.7rem 0;text-decoration:none;font-size:1.08rem;line-height:1.3}
 .more a span{display:block;font-family:var(--ui);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
 .more a:hover{color:var(--accent)}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.1rem;margin-top:clamp(1.8rem,4vw,2.5rem);max-width:38rem;font-family:var(--ui);font-size:.78rem;letter-spacing:.04em}
+.share .sh-cap{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.share .sh-list{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem}
+.share a,.share button{font:inherit;letter-spacing:inherit;color:var(--ink);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.3em}
+.share a:hover,.share button:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.share .sh-native{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.1rem;border:1px solid var(--ink);border-radius:2px;text-decoration:none;font-size:.82rem}
+.share .sh-native svg{width:1rem;height:1rem;flex:none}
+.share.native .sh-cap,.share.native .sh-list{display:none}
+.share .sh-copy.ok{color:var(--accent)}
+.entry .share{padding-top:0}
 </style>
 </head>
 <body>
@@ -375,6 +385,11 @@ b.addEventListener('click',function(){set(!n.classList.contains('open'));});
 n.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
 window.addEventListener('hashchange',function(){setTimeout(cur,0);});
 cur();b.classList.toggle('has-new',!!n.querySelector('.new'));})();</script>
+<script>(function(){var coarse=window.matchMedia&&matchMedia('(pointer:coarse)').matches,can=!!navigator.share&&coarse;
+document.querySelectorAll('.share').forEach(function(s){var u=s.dataset.url,t=s.dataset.title,n=s.querySelector('.sh-native'),c=s.querySelector('.sh-copy');
+if(can){s.classList.add('native');n.hidden=false;n.addEventListener('click',function(){navigator.share({title:t,url:u}).catch(function(){});});}
+c.addEventListener('click',function(){var l=c.textContent;function d(){c.textContent='Kopyalandı';c.classList.add('ok');setTimeout(function(){c.textContent=l;c.classList.remove('ok')},1800)}
+if(navigator.clipboard)navigator.clipboard.writeText(u).then(d,function(){prompt('Bağlantı:',u)});else prompt('Bağlantı:',u);});});})();</script>
 <script data-goatcounter="https://aykutertugrul.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
