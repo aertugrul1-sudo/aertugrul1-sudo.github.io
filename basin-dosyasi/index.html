@@ -12,10 +12,12 @@
 <meta property="og:title" content="Basın dosyası · Aykut Ertuğrul">
 <meta property="og:description" content="Biyografi metinleri, fotoğraflar ve kitap kapakları. Serbestçe kullanılabilir; fotoğraflarda yazarın adını anmanız yeterli. Aykut Ertuğrul (d. 1981, Gifhorn)…">
 <meta property="og:url" content="https://aykutertugrul.com/basin-dosyasi/">
-<meta property="og:image" content="https://aykutertugrul.com/aykut-ertugrul.jpg">
+<meta property="og:image" content="https://aykutertugrul.com/og/basin-dosyasi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:locale:alternate" content="en_GB">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 
 <style>
 @font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -49,6 +51,7 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .name sup{color:var(--accent);font-size:.6em;margin-left:.06em;font-style:normal}
 .role{margin:.55rem 0 0;font-family:var(--ui);font-size:.78rem;line-height:1.4;color:var(--muted);font-stretch:88%}
 .toc{margin-top:clamp(2.25rem,7vh,4.5rem)}
+.tocbtn{display:none}
 .toc .cap{display:block;font-family:var(--ui);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
 .toc ol{margin:0;padding:0;list-style:none}
 .toc a{display:flex;align-items:baseline;gap:.6rem;padding:.28rem 0;text-decoration:none;font-size:1.02rem;line-height:1.3}
@@ -245,11 +248,20 @@ h2::before{content:"— ";color:var(--accent)}
  .side{position:static;height:auto;padding-bottom:0}
  .toc{margin:1.5rem calc(-1*clamp(1.15rem,4vw,3rem)) 0;border-block:1px solid var(--ink)}
  .toc .cap,.side .mark{display:none}
- .toc ol{display:flex;overflow-x:auto;scrollbar-width:none;padding-inline:clamp(1.15rem,4vw,3rem);gap:1.25rem}
- .toc ol::-webkit-scrollbar{display:none}
- .toc a{white-space:nowrap;padding:.7rem 0;font-size:.98rem;gap:.35rem}
- .toc .no{width:auto}
- .toc a::after{display:none}
+ .tocbtn{display:flex;align-items:center;gap:.7rem;width:100%;margin:0;padding:.85rem clamp(1.15rem,4vw,3rem);background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+ .tb-cap{font-family:var(--ui);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+ .tb-cur{flex:1;font-style:italic;font-size:1.02rem;line-height:1.2}
+ .tb-cur .no{font-family:var(--ui);font-style:normal;font-size:.72rem;color:var(--accent);margin-right:.45rem}
+ .tb-ic{position:relative;width:1.1rem;height:.75rem;flex:none}
+ .tb-ic::before,.tb-ic::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:var(--ink);transition:transform .2s}
+ .tb-ic::before{top:0;box-shadow:0 calc(.375rem - .75px) 0 var(--ink)}
+ .tb-ic::after{bottom:0}
+ .toc.open .tb-ic::before{top:50%;box-shadow:none;transform:translateY(-50%) rotate(45deg)}
+ .toc.open .tb-ic::after{bottom:50%;transform:translateY(50%) rotate(-45deg)}
+ .tocbtn.has-new .tb-cap::after{content:"";display:inline-block;width:.42rem;height:.42rem;margin-left:.4rem;border-radius:50%;background:var(--accent);vertical-align:.08em}
+ .toc ol{display:none;padding:.2rem clamp(1.15rem,4vw,3rem) 1rem;border-top:1px solid var(--rule)}
+ .toc.open ol{display:block}
+ .toc a{padding:.55rem 0;font-size:1.05rem}
  main{padding-top:2rem}
  .bio,.contact{grid-template-columns:minmax(0,1fr)}
  .bio .fig{max-width:16rem;order:-1}
@@ -279,6 +291,13 @@ h2::before{content:"— ";color:var(--accent)}
 .latest a:hover .t{color:var(--accent)}
 @media (max-width:600px){.latest a{grid-template-columns:1fr}.latest .m b{display:inline;margin-right:.5em}}
 .toc .new{display:inline-block;margin-left:.45em;font-family:var(--ui);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--accent);padding:.05em .4em;border-radius:2px;vertical-align:.15em}
+.more{margin-top:clamp(2rem,5vw,3rem);max-width:38rem;background:var(--panel);border-radius:3px;padding:1.1rem clamp(1rem,2.5vw,1.6rem) .5rem}
+.more h2{margin:0 0 .3rem;font-family:var(--ui);font-weight:400;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.more ul{list-style:none;margin:0;padding:0}
+.more li+li{border-top:1px solid var(--rule)}
+.more a{display:block;padding:.7rem 0;text-decoration:none;font-size:1.08rem;line-height:1.3}
+.more a span{display:block;font-family:var(--ui);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+.more a:hover{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -289,7 +308,8 @@ h2::before{content:"— ";color:var(--accent)}
   <p class="role">Öykü yazarı, editör, yayıncı.</p>
   <nav class="toc" aria-label="İçindekiler">
     <span class="cap">İçindekiler</span>
-    <ol>
+    <button class="tocbtn" type="button" aria-expanded="false" aria-controls="toc-list"><span class="tb-cap">İçindekiler</span><span class="tb-cur"></span><span class="tb-ic" aria-hidden="true"></span></button>
+    <ol id="toc-list">
       <li><a href="/" data-view="biyografi"><span class="no">01</span><span class="lb">Biyografi</span></a></li>
       <li><a href="/english/" data-view="english"><span class="no">02</span><span class="lb">English</span></a></li>
       <li><a href="/kitaplar/" data-view="kitaplar"><span class="no">03</span><span class="lb">Kitaplar</span></a></li>
@@ -368,8 +388,6 @@ h2::before{content:"— ";color:var(--accent)}
   var map = {"biyografi": "/", "english": "/english/", "kitaplar": "/kitaplar/", "programlar": "/programlar/", "postoyku": "/post-oyku/", "yazilanlar": "/hakkinda-yazilanlar/", "basin": "/basin-dosyasi/", "sehirler": "/sehirler-ve-seyler/", "resimli": "/resimli-hikayeler/", "seyir": "/seyir-gunlugu/", "iletisim": "/iletisim/", "oykuler": "/oykuler/", "s-telif": "/sehirler-ve-seyler/sebeb-i-telif/", "s-nedir": "/sehirler-ve-seyler/nedir-ama-nedir/", "s-urfa": "/sehirler-ve-seyler/sonsuz-dans-urfa/", "s-hazir": "/sehirler-ve-seyler/hazir-sehir/", "s-istanbul": "/sehirler-ve-seyler/fethedilen-sehir-istanbul/", "s-maras": "/sehirler-ve-seyler/ugultular-sehri-maras/", "s-kasira": "/sehirler-ve-seyler/helak-edilen-sehir-kasira/", "s-halep": "/sehirler-ve-seyler/tukenmeyen-sehir-halep/", "s-yol": "/sehirler-ve-seyler/sehirler-arasi-sehir-yol/", "s-harmonis": "/sehirler-ve-seyler/sarki-sehir-harmonis/", "s-ruyalar": "/sehirler-ve-seyler/ruyalar-sehri/", "s-reyhan": "/sehirler-ve-seyler/kokular-sehri-reyhan/", "s-isimsiz": "/sehirler-ve-seyler/isimsiz-sehir/", "s-satranc": "/sehirler-ve-seyler/satranc-sehri/", "s-sutbalik": "/sehirler-ve-seyler/suskun-sehir-sut-balik/", "s-seffaf": "/sehirler-ve-seyler/seffaf-sehir/", "r-vahsi": "/resimli-hikayeler/bir-vahsinin-aniden-yon-degistiren-savunmasi/", "r-bu": "/resimli-hikayeler/boyutlararasinda-kaybolan-bunun-hikayesi/", "r-cevahir": "/resimli-hikayeler/cevahirin-kalbi/", "r-katipler": "/resimli-hikayeler/dunyanin-butun-katipleri/", "r-guzel": "/resimli-hikayeler/guzel-yeni-dunya/", "r-kafes": "/resimli-hikayeler/kafesin-biri-kendine/", "r-kayitlar": "/resimli-hikayeler/kayitlar-elimizde-olsaydi/", "r-okuyucu": "/resimli-hikayeler/okuyucu/", "r-olan": "/resimli-hikayeler/olan-olmustur-olacak-olan-da/", "r-hikayeci": "/resimli-hikayeler/on-dorduncu-hikayecinin-kayitlara-gecmeyen-notlari/", "r-perde": "/resimli-hikayeler/perde/", "r-pygmalion": "/resimli-hikayeler/pygmalion-kartpostali/", "r-tuhaf": "/resimli-hikayeler/tuhaf-olan-onlar/", "r-uskudar": "/resimli-hikayeler/uskudarda-siradan-bir-ogleden-sonra/", "o-savas": "/oykuler/sonsuza-kadar-savas/"};
   var h = decodeURIComponent((location.hash || '').slice(1));
   if (h && map[h] && location.pathname === '/') { location.replace(map[h]); return; }
-  var cur = document.querySelector('.toc a[aria-current]');
-  if (cur && cur.scrollIntoView && window.innerWidth <= 900) cur.scrollIntoView({block: 'nearest', inline: 'center'});
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-copy]'); if (!b) return;
     var t = document.getElementById(b.getAttribute('data-copy')).textContent, label = b.textContent;
@@ -379,6 +397,13 @@ h2::before{content:"— ";color:var(--accent)}
 })();
 </script>
 <script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".new[data-until]").forEach(function(e){if(e.dataset.until<d)e.remove()})})();</script>
+<script>(function(){var n=document.querySelector('.toc'),b=n&&n.querySelector('.tocbtn');if(!b)return;
+function cur(){var a=n.querySelector('a[aria-current]');var c=b.querySelector('.tb-cur');c.textContent='';if(!a)return;var s=document.createElement('span');s.className='no';s.textContent=a.querySelector('.no').textContent;c.appendChild(s);c.appendChild(document.createTextNode(a.querySelector('.lb').firstChild.textContent));}
+function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+b.addEventListener('click',function(){set(!n.classList.contains('open'));});
+n.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+window.addEventListener('hashchange',function(){setTimeout(cur,0);});
+cur();b.classList.toggle('has-new',!!n.querySelector('.new'));})();</script>
 <script data-goatcounter="https://aykutertugrul.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
